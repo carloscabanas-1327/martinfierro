@@ -72,7 +72,7 @@ const menu={
 }[linguaCorrente];
 // Datos estructurados (schema.org) en un solo @graph: sitio, editor, página y ruta de navegación.
 const inicio=new URL('/',Astro.site).toString();
-const imagenCompartir='https://martinfierro.org/media/compartir/gaucho-a-caballo-1200x630.jpg';
+const imagenCompartir='https://martinfierro.org/img/sitio/portada-og-1200x630.jpg';
 // Imagen propia de la página (prop image), además de la imagen general para compartir.
 const imagenes=image?[new URL(image,Astro.site).toString(),imagenCompartir]:imagenCompartir;
 // Titular sin el sufijo de sección («… | Revista MARTINFIERRO.ORG»).
@@ -123,18 +123,18 @@ import AvisoRecreacion from '../components/AvisoRecreacion.astro';
  <meta property="og:description" content={description}/>
  <meta property="og:url" content={canonical}/>
  <meta property="og:locale" content={lang.replace("-", "_")}/>
- <meta property="og:image" content="https://martinfierro.org/media/compartir/gaucho-a-caballo-1200x630.jpg"/>
- <meta property="og:image:secure_url" content="https://martinfierro.org/media/compartir/gaucho-a-caballo-1200x630.jpg"/>
+ <meta property="og:image" content="https://martinfierro.org/img/sitio/portada-og-1200x630.jpg"/>
+ <meta property="og:image:secure_url" content="https://martinfierro.org/img/sitio/portada-og-1200x630.jpg"/>
  <meta property="og:image:type" content="image/jpeg"/>
  <meta property="og:image:width" content="1200"/>
  <meta property="og:image:height" content="630"/>
- <meta property="og:image:alt" content="Recreación digital de un gaucho a caballo en la pampa al atardecer"/>
+ <meta property="og:image:alt" content="Gaucho a caballo en la pampa al atardecer"/>
  <meta name="twitter:card" content="summary_large_image"/>
  <meta name="twitter:title" content={`${title} | Martín Fierro`}/>
  <meta name="twitter:description" content={description}/>
- <meta name="twitter:image" content="https://martinfierro.org/media/compartir/gaucho-a-caballo-1200x630.jpg"/>
- <meta name="twitter:image:alt" content="Recreación digital de un gaucho a caballo en la pampa al atardecer"/>
- <link rel="image_src" href="https://martinfierro.org/media/compartir/gaucho-a-caballo-1200x630.jpg"/>
+ <meta name="twitter:image" content="https://martinfierro.org/img/sitio/portada-og-1200x630.jpg"/>
+ <meta name="twitter:image:alt" content="Gaucho a caballo en la pampa al atardecer"/>
+ <link rel="image_src" href="https://martinfierro.org/img/sitio/portada-og-1200x630.jpg"/>
  <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g,'\\u003c')}/>
  <title>{title} | Martín Fierro</title>
 </head>

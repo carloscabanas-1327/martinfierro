@@ -8,7 +8,7 @@ interface Props {
   heroLabel?:string;
   credit?:string;
 }
-const {kind='category',image='/media/fotografias-v3/revista-cultural.webp',imageAlt='Escena recreada digitalmente del mundo cultural rioplatense',label='MARTÍN FIERRO · REVISTA CULTURAL',heroLabel='Ambientación visual de la sección',credit='Imagen de ambientación: recreación digital contemporánea, no fotografía histórica.'}=Astro.props;
+const {kind='category',image='/img/revista-cultural/revista-cultural-hero.webp',imageAlt='Escena del mundo cultural rioplatense',label='MARTÍN FIERRO · REVISTA CULTURAL',heroLabel='Ambientación visual de la sección',credit='Imagen de ambientación: recreación digital contemporánea, no fotografía histórica.'}=Astro.props;
 ---
 <div class={`mf-section-page mf-section-page--${kind}`}>
  <div class="mf-section-hero" aria-label={heroLabel}>

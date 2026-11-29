@@ -16,7 +16,7 @@ const {tema}=Astro.props as {tema:typeof temas[number]};
 const estiloImagen=`--sprite-x:${tema.imagenIndice%3*50}%;--sprite-y:${Math.floor(tema.imagenIndice/3)*100}%`;
 ---
 <Base pageType="Article" migas={[{label:"Temas",href:"/temas/"},{label:tema.titulo}]} title={`${tema.titulo} en Martín Fierro: significado, contexto y pasajes`} description={`${tema.descripcion} Guía editorial con explicaciones, fuentes y enlaces a cantos originales de El gaucho Martín Fierro y La vuelta.`} adKind="transition">
-<EditorialSection kind="transition" image="/media/fotografias-v3/exegesis.webp" label={`RECORRIDO TEMÁTICO · ${tema.titulo.toUpperCase()}`}>
+<EditorialSection kind="transition" image="/img/exegesis/exegesis-hero.webp" label={`RECORRIDO TEMÁTICO · ${tema.titulo.toUpperCase()}`}>
  <section class="section-intro mf-tema-detail-intro">
   <p class="eyebrow">Guía temática · Lectura contextualizada</p>
   <h1>{tema.titulo} en Martín Fierro</h1>

@@ -1,4 +1,5 @@
 ---
+import {img} from '../../lib/img';
 import Base from '../../layouts/Base.astro';
 import EditorialSection from '../../components/EditorialSection.astro';
 import AdSlot from '../../components/AdSlot.astro';
@@ -34,7 +35,7 @@ const preguntas=[
 ];
 ---
 <Base sobre={["el-gaucho-martin-fierro", "la-vuelta-de-martin-fierro"]} menciona={["jose-hernandez", "payada"]} faq={preguntas} migas={[{label:"Para estudiantes",href:"/estudiantes/"},{label:"Personajes"}]} title="Personajes principales de Martín Fierro: quién es quién en La ida y La vuelta" description="Guía de 11 personajes de Martín Fierro, Cruz, sus hijos, Vizcacha, Picardía, la cautiva, el Moreno y el juez; perfiles, relaciones y versos originales por canto." adKind="article">
-<EditorialSection kind="article" image="/media/fotografias-v3/exegesis.webp" label="PERSONAJES PRINCIPALES · GUÍA DE LECTURA">
+<EditorialSection kind="article" image="/img/exegesis/exegesis-hero.webp" label="PERSONAJES PRINCIPALES · GUÍA DE LECTURA">
 <section class="section-intro"><p class="eyebrow">JOSÉ HERNÁNDEZ · 1872 / 1879</p><h1>Personajes principales de Martín Fierro: quién es quién</h1><p class="lead">Un mapa de las personas que dan forma a <em>El gaucho Martín Fierro</em> y <em>La vuelta de Martín Fierro</em>. Quiénes son, qué relación tienen con Fierro y por qué importan en el relato. Cada ficha conduce a los cantos originales para comprobar sus palabras.</p></section>
 <div class="mf-personajes-alert"><strong>Identidad literaria, no biografía histórica:</strong> los personajes pertenecen a la obra de José Hernández. Se distinguen figuras sin nombre propio, narradores distintos, el hombre muerto en la pulpería y el Moreno que canta en La vuelta. Los comentarios son interpretaciones de esta edición; el poema se conserva intacto.</div>
 <nav class="mf-personajes-nav" aria-label="Ir a un personaje">{fichas.map(p=><a href={`#${p.id}`}>{p.nombre}</a>)}</nav>
@@ -43,7 +44,7 @@ const preguntas=[
 <section class="mf-personajes-grid" aria-label="Fichas de los personajes">
 {fichas.map((p,i)=><article class="mf-personaje" id={p.id}>
 <div class="mf-personaje-top"><span class="mf-personaje-number">{String(i+1).padStart(2,'0')}</span><div><p class="eyebrow">{p.tipo} · {p.parte}</p><h2>{p.nombre}</h2></div></div>
-{fotosPersonajes[p.id] && <figure class="mf-personaje-foto"><img src={`/media/fotografias-v3/${fotosPersonajes[p.id]}`} alt={`Recreación digital del personaje literario ${p.nombre}`} width="1024" height="680" loading="lazy" decoding="async"/><figcaption>Recreación digital de personaje literario; no es un retrato histórico.</figcaption></figure>}
+{fotosPersonajes[p.id] && <figure class="mf-personaje-foto"><img src={img(fotosPersonajes[p.id])} alt={`${p.nombre}, personaje del Martín Fierro`} width="1024" height="680" loading="lazy" decoding="async"/><figcaption>Recreación digital de personaje literario; no es un retrato histórico.</figcaption></figure>}
 <h3>Quién es y qué hace</h3><p>{p.resumen}</p>
 <div class="mf-personaje-quote"><p class="eyebrow">PASO ORIGINAL · {p.estrofa.parte==='ida'?'LA IDA':'LA VUELTA'} · CANTO {p.estrofa.canto} · ESTROFA {p.estrofa.numero}</p>
 {p.estrofaTexto && <blockquote>{p.fragmento.map(v=><span>{v.texto}</span>)}</blockquote>}

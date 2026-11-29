@@ -7,10 +7,10 @@ import {boutouJa} from '../../data/ja-gakushu';
 const saisho=estrofasDeCanto('ida',1)[0];
 const kyoudai=estrofasDeCanto('vuelta',32).find(e=>e.numero===1160)!;
 const kouna=[
- {n:'01',midashi:'スペイン語の原詩を読む',naiyou:'日本語の読者のための読書ガイド。ガウチョ方言のつづりの規則、まぎらわしい言葉、そして全46歌への入り口。',href:'/ja/yomu/',gazou:'/media/fotografias-v3/la-ida.webp',alt:'デジタル再現：アルゼンチンの草原のガウチョ'},
- {n:'02',midashi:'父の教え',naiyou:'第三十二歌の全文を、一連ごとに日本語の学習訳と読みのポイントつきで。',href:'/ja/oshie/',gazou:'/media/fotografias-v3/consejos-fogon-hijos.webp',alt:'デジタル再現：火のそばで息子たちに助言するマルティン・フィエロ'},
- {n:'03',midashi:'マテ茶、パンパの飲み物',naiyou:'グアラニーの人々からイエズス会の伝道村へ、器からたき火のそばへ。マテ茶の歴史と、詩の中での役割。',href:'/ja/zasshi/mate/',gazou:'/media/fotografias-v3/mate-pava-yerba.webp',alt:'デジタル再現：火のそばのやかんとマテ茶'},
- {n:'04',midashi:'文化マガジン',naiyou:'日本の読者に向けて語るパンパの伝統。すべての記事に出典を記しています。',href:'/ja/zasshi/',gazou:'/media/fotografias-v3/revista-cultural.webp',alt:'デジタル再現：十九世紀のパンパの田園の暮らし'},
+ {n:'01',midashi:'スペイン語の原詩を読む',naiyou:'日本語の読者のための読書ガイド。ガウチョ方言のつづりの規則、まぎらわしい言葉、そして全46歌への入り口。',href:'/ja/yomu/',gazou:'/img/la-ida/la-ida-hero.webp',alt:'アルゼンチンの草原のガウチョ'},
+ {n:'02',midashi:'父の教え',naiyou:'第三十二歌の全文を、一連ごとに日本語の学習訳と読みのポイントつきで。',href:'/ja/oshie/',gazou:'/img/consejos-fogon-hijos/consejos-fogon-hijos-hero.webp',alt:'火のそばで息子たちに助言するマルティン・フィエロ'},
+ {n:'03',midashi:'マテ茶、パンパの飲み物',naiyou:'グアラニーの人々からイエズス会の伝道村へ、器からたき火のそばへ。マテ茶の歴史と、詩の中での役割。',href:'/ja/zasshi/mate/',gazou:'/img/mate-pava-yerba/mate-pava-yerba-hero.webp',alt:'火のそばのやかんとマテ茶'},
+ {n:'04',midashi:'文化マガジン',naiyou:'日本の読者に向けて語るパンパの伝統。すべての記事に出典を記しています。',href:'/ja/zasshi/',gazou:'/img/revista-cultural/revista-cultural-hero.webp',alt:'十九世紀のパンパの田園の暮らし'},
 ];
 ---
 <Base lang="ja-JP" pageType="CollectionPage" title="『マルティン・フィエロ』日本語版：アルゼンチンのガウチョ叙事詩を読む" description="ホセ・エルナンデス『マルティン・フィエロ』の日本語ガイド：スペイン語の原文の詩句と日本語の学習訳、息子たちへの教え、46枚の学習カード、そしてガウチョの世界。">
@@ -18,7 +18,7 @@ const kouna=[
  <div class="mf-editionline"><span>文化版 · アルゼンチンと日本の読者</span><span>ホセ・エルナンデス · 1872 / 1879</span><a href="/ja/yomu/">この版の読み方 ↗</a></div>
  <section class="en-hero" aria-labelledby="ja-midashi">
   <div class="en-visual">
-   <img src="/media/fotografias-v3/hero-gaucho-pampa.webp" width="1440" height="850" fetchpriority="high" alt="デジタル再現：夕暮れのパンパの草原を馬で行くガウチョ"/>
+   <img src="/img/gaucho-pampa/gaucho-pampa-hero.webp" width="1440" height="850" fetchpriority="high" alt="夕暮れのパンパの草原を馬で行くガウチョ"/>
    <p>編集部による再現画像 · 歴史的な写真ではありません</p>
   </div>
   <div class="en-hero-copy">
@@ -30,7 +30,7 @@ const kouna=[
   </div>
  </section>
 
- <ConsejosPortada id="ja-oshie" lang="ja" kicker="LA VUELTA · 第三十二歌 · 1879 · 信仰 · 労働 · 友情" titulo="マルティン・フィエロの息子たちへの教え" texto="年老いたガウチョは、人生が教えてくれたすべてをまとめます。信仰、自制、まっとうな労働、友情、そして兄弟の団結。この歌を原文で、一連ごとに日本語の学習訳つきで読んでみてください。" llamado="教えを読む" href="/ja/oshie/" alt="デジタル再現：マテ茶を手元に、火のそばでマルティン・フィエロの教えに耳を傾ける二人の息子とクルスの息子"/>
+ <ConsejosPortada id="ja-oshie" lang="ja" kicker="LA VUELTA · 第三十二歌 · 1879 · 信仰 · 労働 · 友情" titulo="マルティン・フィエロの息子たちへの教え" texto="年老いたガウチョは、人生が教えてくれたすべてをまとめます。信仰、自制、まっとうな労働、友情、そして兄弟の団結。この歌を原文で、一連ごとに日本語の学習訳つきで読んでみてください。" llamado="教えを読む" href="/ja/oshie/" alt="マテ茶を手元に、火のそばでマルティン・フィエロの教えに耳を傾ける二人の息子とクルスの息子"/>
 
  <section class="ja-boutou" aria-labelledby="ja-boutou-midashi">
   <p class="en-kicker">詩はこう始まる</p>
@@ -53,7 +53,7 @@ const kouna=[
   <div class="en-grid">{kouna.map(s=><article class="en-card"><a href={s.href}><div class="en-image"><img src={s.gazou} alt={s.alt} loading="lazy" decoding="async"/></div><div class="en-card-copy"><span>{s.n} / この版</span><h3>{s.midashi}</h3><p>{s.naiyou}</p><strong>コーナーへ <span aria-hidden="true">↗</span></strong></div></a></article>)}</div>
  </section>
 
- <section class="en-translation" aria-labelledby="ja-honyaku"><div><p class="en-kicker">『マルティン・フィエロ』の日本語訳</p><h2 id="ja-honyaku">二つの日本語訳があり、どちらも著作権で保護されています。</h2><p>興村禎吉訳『マルティンフィエロ』（協同組合通信社、1962年）と、大林文彦・玉井礼一郎訳『マルティン・フィエロ：パンパスの吟遊ガウチョ』（たまいらぼ、1981年）です。どちらも著作権で保護されているため、本版では転載しません。私たちが提供するのは、原文、散文の学習訳、そして解説です。図書館にある翻訳と並べて読むことができます。</p><div class="en-actions"><a class="en-button" href="/ja/yomu/#ja-honyaku-shousai">くわしく見る ↗</a><a class="en-outline" href="/traducciones/" lang="es">翻訳の一覧（スペイン語）↗</a></div></div><img src="/media/archivo/ejemplar-corregido-martin-fierro-1872-portada.webp" alt="『El gaucho Martín Fierro』1872年初版の扉" loading="lazy"/></section>
+ <section class="en-translation" aria-labelledby="ja-honyaku"><div><p class="en-kicker">『マルティン・フィエロ』の日本語訳</p><h2 id="ja-honyaku">二つの日本語訳があり、どちらも著作権で保護されています。</h2><p>興村禎吉訳『マルティンフィエロ』（協同組合通信社、1962年）と、大林文彦・玉井礼一郎訳『マルティン・フィエロ：パンパスの吟遊ガウチョ』（たまいらぼ、1981年）です。どちらも著作権で保護されているため、本版では転載しません。私たちが提供するのは、原文、散文の学習訳、そして解説です。図書館にある翻訳と並べて読むことができます。</p><div class="en-actions"><a class="en-button" href="/ja/yomu/#ja-honyaku-shousai">くわしく見る ↗</a><a class="en-outline" href="/traducciones/" lang="es">翻訳の一覧（スペイン語）↗</a></div></div><img src="/img/ejemplar-corregido-martin-fierro-1872-portada/ejemplar-corregido-martin-fierro-1872-portada.webp" alt="『El gaucho Martín Fierro』1872年初版の扉" loading="lazy"/></section>
 
  <section class="en-final" aria-labelledby="ja-owari"><p class="en-kicker">文献ライブラリー</p><h2 id="ja-owari">九つの言語で、ひとつの叙事詩。</h2><p>MARTINFIERRO.ORG は独立したデジタル版です。スペイン語、英語、イタリア語、ポルトガル語、フランス語、ドイツ語、ロシア語、中国語の版があり、いま日本語版が加わりました。どの版も同じ原文を使い、歴史資料と現代の解釈をいつも区別しています。</p><p><a href="/" lang="es">Edición en español</a> · <a href="/en/" lang="en">English edition</a> · <a href="/it/" lang="it">Edizione italiana</a> · <a href="/pt/" lang="pt-BR">Edição brasileira</a> · <a href="/fr/" lang="fr">Édition française</a> · <a href="/de/" lang="de">Deutsche Ausgabe</a> · <a href="/ru/" lang="ru">Русское издание</a> · <a href="/zh/" lang="zh-CN">中文版</a></p></section>
 </div>

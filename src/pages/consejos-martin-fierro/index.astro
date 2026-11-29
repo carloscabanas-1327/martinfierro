@@ -31,7 +31,7 @@ const structuredData={
  inLanguage:'es-AR',
  author:{'@type':'Person',name:'José Hernández'},
  isPartOf:{'@type':'Book',name:'La vuelta de Martín Fierro',datePublished:'1879',author:{'@type':'Person',name:'José Hernández'}},
- image:new URL('/media/fotografias-v3/consejos-fogon-hijos.webp',Astro.site).toString(),
+ image:new URL('/img/consejos-fogon-hijos/consejos-fogon-hijos-hero.webp',Astro.site).toString(),
  description:'Texto íntegro del canto XXXII de La vuelta de Martín Fierro, con 31 estrofas, introducción, comentarios y ayuda de lectura.'
 };
 import PreguntasFrecuentes from '../../components/PreguntasFrecuentes.astro';
@@ -48,7 +48,7 @@ const preguntas=[
 <article class="mf-consejos">
  <script type="application/ld+json" set:html={JSON.stringify(structuredData).replace(/</g,'\\u003c')}/>
  <header class="mf-consejos-hero">
-  <img src="/media/fotografias-v3/consejos-fogon-hijos.webp" alt="Recreación digital de Martín Fierro aconsejando a tres jóvenes junto al fogón" width="1280" height="853" fetchpriority="high" decoding="async"/>
+  <img src="/img/consejos-fogon-hijos/consejos-fogon-hijos-hero.webp" alt="Martín Fierro aconsejando a tres jóvenes junto al fogón" width="1280" height="853" fetchpriority="high" decoding="async"/>
   <div class="mf-consejos-shade" aria-hidden="true"></div>
   <div class="mf-consejos-hero-copy">
    <p>UNA LECTURA ESPECIAL · LA VUELTA · 1879</p>

@@ -5,13 +5,13 @@ import { idiomas } from '../data/idiomas';
 import '../styles/revista-v2.css';
 const simbolosIdioma:Record<string,string>={es:'🇦🇷',en:'🇬🇧',it:'🇮🇹',pt:'🇧🇷',fr:'🇫🇷',de:'🇩🇪',ru:'🇷🇺',zh:'🇨🇳',ja:'🇯🇵',la:'LAT',pms:'PMT'};
 const rutas = [
- {numero:'01',titulo:'La obra',sub:'El poema íntegro',url:'/leer/',imagen:'/media/fotografias-v3/la-ida.webp',alt:'Recreación digital de la vida gauchesca en la pampa'},
+ {numero:'01',titulo:'La obra',sub:'El poema íntegro',url:'/leer/',imagen:'/img/la-ida/la-ida-hero.webp',alt:'La vida gauchesca en la pampa'},
  {numero:'02',titulo:'José Hernández',sub:'El autor y su época',url:'/jose-hernandez/',imagen:'https://upload.wikimedia.org/wikipedia/commons/d/de/Jos%C3%A9_Hern%C3%A1ndez.jpg',alt:'Fotografía histórica original de José Hernández, hacia 1875'},
- {numero:'03',titulo:'Exégesis',sub:'Claves de lectura',url:'/exegesis/',imagen:'/media/fotografias-v3/exegesis.webp',alt:'Escena de lectura e investigación literaria recreada digitalmente'},
- {numero:'04',titulo:'Biblioteca crítica',sub:'Estudios y ediciones',url:'/biblioteca-critica/',imagen:'/media/fotografias-v3/biblioteca-critica.webp',alt:'Libros y estudios literarios en una recreación digital'},
- {numero:'05',titulo:'Revista cultural',sub:'Historia y literatura',url:'/revista/',imagen:'/media/fotografias-v3/revista-cultural.webp',alt:'Escena recreada de la vida rural argentina'},
- {numero:'06',titulo:'Archivo',sub:'Fuentes documentales',url:'/archivo/',imagen:'/media/fotografias-v3/archivo-documental-recreacion.webp',alt:'Recreación digital de un archivo de investigación'},
- {numero:'07',titulo:'Personajes principales',sub:'Quién es quién',url:'/personajes/',imagen:'/media/fotografias-v3/la-vuelta.webp',alt:'Recreación digital contemporánea de una escena de la vida gauchesca'}
+ {numero:'03',titulo:'Exégesis',sub:'Claves de lectura',url:'/exegesis/',imagen:'/img/exegesis/exegesis-hero.webp',alt:'Escena de lectura e investigación literaria recreada digitalmente'},
+ {numero:'04',titulo:'Biblioteca crítica',sub:'Estudios y ediciones',url:'/biblioteca-critica/',imagen:'/img/biblioteca-critica/biblioteca-critica-hero.webp',alt:'Libros y estudios literarios en una recreación digital'},
+ {numero:'05',titulo:'Revista cultural',sub:'Historia y literatura',url:'/revista/',imagen:'/img/revista-cultural/revista-cultural-hero.webp',alt:'Escena de la vida rural argentina'},
+ {numero:'06',titulo:'Archivo',sub:'Fuentes documentales',url:'/archivo/',imagen:'/img/archivo-documental/archivo-documental-hero.webp',alt:'Un archivo de investigación'},
+ {numero:'07',titulo:'Personajes principales',sub:'Quién es quién',url:'/personajes/',imagen:'/img/la-vuelta/la-vuelta-hero.webp',alt:'Una escena de la vida gauchesca'}
 ];
 ---
 <Base title="Martín Fierro de José Hernández: poema completo y guías de estudio" description="Martín Fierro de José Hernández completo: los 46 cantos y 7.210 versos de La ida y La vuelta, guías de estudio, personajes, consejos, el gaucho y revista cultural." adKind="category">
@@ -19,7 +19,7 @@ const rutas = [
   <div class="mf-editionline"><span>EDICIÓN CULTURAL · ARGENTINA</span><span>JOSÉ HERNÁNDEZ · 1872 / 1879</span><a href="/acerca/">ACERCA DE ESTA EDICIÓN ↗</a></div>
   <section class="mf-lead" aria-labelledby="mf-headline">
     <div class="mf-lead-art">
-      <img src="/media/fotografias-v3/hero-gaucho-pampa.webp" width="1440" height="850" alt="Recreación digital fotorrealista de un gaucho a caballo en la pampa al atardecer" fetchpriority="high"/>
+      <img src="/img/gaucho-pampa/gaucho-pampa-hero.webp" width="1440" height="850" alt="Un gaucho a caballo en la pampa al atardecer" fetchpriority="high"/>
       <p>RECREACIÓN DIGITAL · NO ES UNA FOTOGRAFÍA HISTÓRICA</p>
     </div>
     <div class="mf-lead-copy">
@@ -36,12 +36,12 @@ const rutas = [
   <section class="mf-storyline" aria-labelledby="mf-story-title">
     <div class="mf-section-header"><span class="mf-section-number">01 / BIBLIOTECA</span><h2 id="mf-story-title">La obra, de principio a fin</h2><a href="/leer/">Ver índice completo ↗</a></div>
     <div class="mf-story-grid">
-      <a class="mf-feature-story" href="/leer/ida/"><div class="mf-story-img"><img loading="lazy" src="/media/fotografias-v3/la-ida.webp" alt="Recreación digital de una partida del mundo gauchesco" width="900" height="550"/></div><div class="mf-story-copy"><span class="mf-kicker">PRIMERA PARTE · 1872 · 13 CANTOS</span><h3>El gaucho Martín Fierro</h3><p>La ida: la vida en el pago, la leva, los abusos del fortín, la deserción y la amistad con Cruz, hasta que los dos se van a vivir entre los indios.</p><span class="mf-textlink">Explorar La ida ↗</span></div></a>
-      <a class="mf-side-story" href="/leer/vuelta/"><div class="mf-story-img"><img loading="lazy" src="/media/fotografias-v3/la-vuelta.webp" alt="Recreación digital del regreso de un gaucho a su hogar" width="650" height="430"/></div><div class="mf-story-copy"><span class="mf-kicker">SEGUNDA PARTE · 1879 · 33 CANTOS</span><h3>La vuelta de Martín Fierro</h3><p>Fierro vuelve de las tolderías, reencuentra a sus hijos, escucha sus historias, paya con el Moreno y les deja sus consejos.</p><span class="mf-textlink">Explorar La vuelta ↗</span></div></a>
+      <a class="mf-feature-story" href="/leer/ida/"><div class="mf-story-img"><img loading="lazy" src="/img/la-ida/la-ida-hero.webp" alt="Una partida del mundo gauchesco" width="900" height="550"/></div><div class="mf-story-copy"><span class="mf-kicker">PRIMERA PARTE · 1872 · 13 CANTOS</span><h3>El gaucho Martín Fierro</h3><p>La ida: la vida en el pago, la leva, los abusos del fortín, la deserción y la amistad con Cruz, hasta que los dos se van a vivir entre los indios.</p><span class="mf-textlink">Explorar La ida ↗</span></div></a>
+      <a class="mf-side-story" href="/leer/vuelta/"><div class="mf-story-img"><img loading="lazy" src="/img/la-vuelta/la-vuelta-hero.webp" alt="El regreso de un gaucho a su hogar" width="650" height="430"/></div><div class="mf-story-copy"><span class="mf-kicker">SEGUNDA PARTE · 1879 · 33 CANTOS</span><h3>La vuelta de Martín Fierro</h3><p>Fierro vuelve de las tolderías, reencuentra a sus hijos, escucha sus historias, paya con el Moreno y les deja sus consejos.</p><span class="mf-textlink">Explorar La vuelta ↗</span></div></a>
       <div class="mf-story-aside" aria-label="Recorridos complementarios">
         <div class="mf-quote"><span class="mf-kicker">COMENZAR POR EL PRINCIPIO · CANTO I</span><blockquote>«Aquí me pongo a cantar<br/>al compás de la vigüela…»</blockquote><p>Las palabras originales, con el contexto y la navegación de la edición digital.</p><a href="/leer/ida/1/">Leer el primer canto ↗</a></div>
         <a class="mf-advice-story" href="/consejos-martin-fierro/" aria-label="Leer Consejos de Martín Fierro a sus hijos, canto XXXII">
-          <div class="mf-advice-photo"><img src="/media/fotografias-v3/consejos-fogon-hijos.webp" width="1280" height="853" alt="Recreación digital de Martín Fierro, sus dos hijos jóvenes y el hijo de Cruz, con barba incipiente, escuchando sus consejos junto a un fogón y un mate" loading="lazy" decoding="async"/></div>
+          <div class="mf-advice-photo"><img src="/img/consejos-fogon-hijos/consejos-fogon-hijos-hero.webp" width="1280" height="853" alt="Martín Fierro, sus dos hijos jóvenes y el hijo de Cruz, con barba incipiente, escuchando sus consejos junto a un fogón y un mate" loading="lazy" decoding="async"/></div>
           <div class="mf-advice-copy"><span class="mf-kicker">LA VUELTA · CANTO XXXII · 1879</span><h3>Consejos de Martín Fierro a sus hijos</h3><p>Las palabras de un padre nacidas de la experiencia.</p><span class="mf-textlink">Leer los consejos ↗</span></div>
         </a>
       </div>

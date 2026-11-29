@@ -1,4 +1,5 @@
 ---
+import {img} from '../../../lib/img';
 import Base from '../../../layouts/Base.astro';
 import {personajes} from '../../../data/personajes';
 const kartochki:Record<string,{imya:string;rol:string;opisanie:string;chtenie:string}>={
@@ -29,7 +30,7 @@ const preguntasFaq=[
 <article class="personazhi-ru">
 <header><p class="eyebrow">ПУТЕВОДИТЕЛЬ ДЛЯ ЧТЕНИЯ · ПЕРСОНАЖИ</p><h1>Персонажи <em>«Мартина Фьерро»</em></h1><p class="lid">Беглый гаучо, верный друг, двое сыновей, которые пытаются понять свои утраты, беззастенчивый опекун и голоса, оттеснённые на обочину. Познакомьтесь с фигурами, которые придают поэме нравственную сложность.</p></header>
 <nav class="perehody" aria-label="Перейти к персонажу">{personajes.map(p=><a href={`#${p.id}`}>{kartochki[p.id].imya}</a>)}</nav>
-<div class="kartochki">{personajes.map(p=><section class="kartochka" id={p.id} aria-labelledby={`t-${p.id}`}><figure><img src={`/media/fotografias-v3/${kartinka(p.id)}.webp`} alt={`Цифровое редакционное толкование: ${kartochki[p.id].imya}; не исторический портрет`} loading="lazy"/><figcaption>Современная цифровая реконструкция</figcaption></figure><div><p class="eyebrow">{kartochki[p.id].rol}</p><h2 id={`t-${p.id}`}>{kartochki[p.id].imya}</h2><p>{kartochki[p.id].opisanie}</p><p><strong>Критическое чтение:</strong> {kartochki[p.id].chtenie}</p><p class="ssylki"><strong>В учебных карточках:</strong> {p.referencias.map(r=><a href={karta(r)}>{r.parte==='ida'?'Первая часть':'Вторая часть'} · песнь {r.canto}</a>)}</p></div></section>)}</div>
+<div class="kartochki">{personajes.map(p=><section class="kartochka" id={p.id} aria-labelledby={`t-${p.id}`}><figure><img src={img(kartinka(p.id))} alt={`${kartochki[p.id].imya}, персонаж «Мартина Фьерро»`} loading="lazy"/><figcaption>Современная цифровая реконструкция</figcaption></figure><div><p class="eyebrow">{kartochki[p.id].rol}</p><h2 id={`t-${p.id}`}>{kartochki[p.id].imya}</h2><p>{kartochki[p.id].opisanie}</p><p><strong>Критическое чтение:</strong> {kartochki[p.id].chtenie}</p><p class="ssylki"><strong>В учебных карточках:</strong> {p.referencias.map(r=><a href={karta(r)}>{r.parte==='ida'?'Первая часть':'Вторая часть'} · песнь {r.canto}</a>)}</p></div></section>)}</div>
 <section class="metod"><h2>Как пользоваться этим путеводителем</h2><p>Эти карточки объясняют роль одиннадцати персонажей и отсылают к учебным карточкам по отдельным песням, где приведены строфы оригинала. Это толкующие пересказы, а не цитаты и не переводы стихов Эрнандеса. Иллюстрации — современные реконструкции, а не исторические документы.</p></section>
 <PreguntasFrecuentes preguntas={preguntasFaq} titulo="Частые вопросы"/>
 </article>

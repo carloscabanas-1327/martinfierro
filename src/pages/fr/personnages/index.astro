@@ -1,4 +1,5 @@
 ---
+import {img} from '../../../lib/img';
 import Base from '../../../layouts/Base.astro';
 import {personajes} from '../../../data/personajes';
 const fiches:Record<string,{nom:string;role:string;description:string;lecture:string}>={
@@ -29,7 +30,7 @@ const preguntasFaq=[
 <article class="personnages-fr">
 <header><p class="eyebrow">GUIDE DE LECTURE · PERSONNAGES</p><h1>Les personnages de <em>Martín Fierro</em></h1><p class="chapo">Un gaucho fugitif, un ami loyal, deux fils qui tentent de comprendre leurs pertes, un tuteur sans scrupules et des voix reléguées aux marges. Découvrez les figures qui donnent au poème sa complexité morale.</p></header>
 <nav class="sauts" aria-label="Aller à un personnage">{personajes.map(p=><a href={`#${p.id}`}>{fiches[p.id].nom}</a>)}</nav>
-<div class="cartes">{personajes.map(p=><section class="carte" id={p.id} aria-labelledby={`t-${p.id}`}><figure><img src={`/media/fotografias-v3/${image(p.id)}.webp`} alt={`Interprétation éditoriale numérique : ${fiches[p.id].nom} ; ce n’est pas un portrait historique`} loading="lazy"/><figcaption>Reconstitution éditoriale contemporaine</figcaption></figure><div><p class="eyebrow">{fiches[p.id].role}</p><h2 id={`t-${p.id}`}>{fiches[p.id].nom}</h2><p>{fiches[p.id].description}</p><p><strong>Lecture critique :</strong> {fiches[p.id].lecture}</p><p class="refs"><strong>Dans les fiches :</strong> {p.referencias.map(r=><a href={fiche(r)}>{r.parte==='ida'?'Première partie':'Seconde partie'} · chant {r.canto}</a>)}</p></div></section>)}</div>
+<div class="cartes">{personajes.map(p=><section class="carte" id={p.id} aria-labelledby={`t-${p.id}`}><figure><img src={img(image(p.id))} alt={`${fiches[p.id].nom}, personnage de Martín Fierro`} loading="lazy"/><figcaption>Reconstitution éditoriale contemporaine</figcaption></figure><div><p class="eyebrow">{fiches[p.id].role}</p><h2 id={`t-${p.id}`}>{fiches[p.id].nom}</h2><p>{fiches[p.id].description}</p><p><strong>Lecture critique :</strong> {fiches[p.id].lecture}</p><p class="refs"><strong>Dans les fiches :</strong> {p.referencias.map(r=><a href={fiche(r)}>{r.parte==='ida'?'Première partie':'Seconde partie'} · chant {r.canto}</a>)}</p></div></section>)}</div>
 <section class="methode"><h2>Comment utiliser ce guide</h2><p>Ces fiches expliquent le rôle de onze personnages et renvoient aux fiches d’étude de chaque chant, où figurent les strophes originales. Ce sont des résumés interprétatifs, non des citations ni des traductions des vers de Hernández. Les illustrations sont des reconstitutions modernes, non des documents historiques.</p></section>
 <PreguntasFrecuentes preguntas={preguntasFaq} titulo="Questions fréquentes"/>
 </article>

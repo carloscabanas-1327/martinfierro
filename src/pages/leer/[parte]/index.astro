@@ -8,7 +8,7 @@ const {parte}=Astro.props as {parte:keyof typeof partes};
 const libro=partes[parte];
 ---
 <Base migas={[{label:"Leer",href:"/leer/"},{label:libro.nombre}]} title={`Índice de ${libro.nombre}`} adKind="category">
-<EditorialSection kind="category" image={parte==='ida'?'/media/fotografias-v3/la-ida.webp':'/media/fotografias-v3/la-vuelta.webp'} label="ÍNDICE DE CANTOS · EDICIÓN LITERARIA">
+<EditorialSection kind="category" image={parte==='ida'?'/img/la-ida/la-ida-hero.webp':'/img/la-vuelta/la-vuelta-hero.webp'} label="ÍNDICE DE CANTOS · EDICIÓN LITERARIA">
  <p class="eyebrow">{libro.anio} · {libro.cantos.length} cantos</p>
  <h1>{libro.nombre}</h1><p class="lead">Elegí un canto para leerlo, o comenzá por el primero. Los enlaces a las estrofas y versos son permanentes.</p>
  <p><a class="btn" href={enlaceCanto(parte,1)}>Comenzar</a></p>

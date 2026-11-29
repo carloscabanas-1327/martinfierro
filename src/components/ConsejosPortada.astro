@@ -14,7 +14,7 @@ interface Props {
 const {id, kicker, titulo, texto, llamado, href, alt, lang} = Astro.props;
 ---
 <section class="mf-consejos" aria-labelledby={id} lang={lang}>
-  <a class="mf-consejos-foto" href={href} tabindex="-1" aria-hidden="true"><img src="/media/fotografias-v3/consejos-fogon-hijos.webp" width="1280" height="853" alt={alt} loading="lazy" decoding="async"/></a>
+  <a class="mf-consejos-foto" href={href} tabindex="-1" aria-hidden="true"><img src="/img/consejos-fogon-hijos/consejos-fogon-hijos-hero.webp" width="1280" height="853" alt={alt} loading="lazy" decoding="async"/></a>
   <div class="mf-consejos-copia">
     <p class="mf-consejos-kicker">{kicker}</p>
     <h2 id={id}><a href={href}>{titulo}</a></h2>

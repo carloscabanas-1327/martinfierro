@@ -10,7 +10,7 @@ const libro=partiIt[parte];
 ---
 <Base migas={[{label:"Lettore",href:"/it/lettore/"},{label:libro.titolo}]} lang="it-IT" pageType="CollectionPage" title={`${libro.titolo}: indice dei canti in italiano`}
  description={`${libro.titolo} (${libro.anno}) di José Hernández nella traduzione italiana di Folco Testena: ${libro.canti.length} canti, ciascuno con l’originale spagnolo e il facsimile.`}>
-<EditorialSection kind="category" image={parte==='andata'?'/media/fotografias-v3/la-ida.webp':'/media/fotografias-v3/la-vuelta.webp'} imageAlt="Ricostruzione digitale della pampa argentina" label="INDICE DEI CANTI · TRADUZIONE ITALIANA" heroLabel="Immagine di ambientazione" credit="Immagine di ambientazione: ricostruzione digitale contemporanea, non fotografia storica.">
+<EditorialSection kind="category" image={parte==='andata'?'/img/la-ida/la-ida-hero.webp':'/img/la-vuelta/la-vuelta-hero.webp'} imageAlt="La pampa argentina" label="INDICE DEI CANTI · TRADUZIONE ITALIANA" heroLabel="Immagine di ambientazione" credit="Immagine di ambientazione: ricostruzione digitale contemporanea, non fotografia storica.">
  <p class="eyebrow">{libro.etichetta} · {libro.anno} · {libro.canti.length} canti · {versiDiParte(parte).toLocaleString('it-IT')} versi</p>
  <h1>{libro.titolo}</h1>
  <p class="lead">{libro.descrizione} Titolo originale: <em lang="es">{libro.titolo_originale}</em>.</p>

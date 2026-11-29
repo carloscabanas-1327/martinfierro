@@ -1,4 +1,5 @@
 ---
+import {img} from '../../../lib/img';
 import Base from '../../../layouts/Base.astro';
 import {personajes} from '../../../data/personajes';
 const karten:Record<string,{name:string;rolle:string;beschreibung:string;lektuere:string}>={
@@ -29,7 +30,7 @@ const preguntasFaq=[
 <article class="figuren-de">
 <header><p class="eyebrow">LESELEITFADEN · FIGUREN</p><h1>Die Figuren von <em>Martín Fierro</em></h1><p class="vorspann">Ein flüchtiger Gaucho, ein treuer Freund, zwei Söhne, die ihre Verluste zu verstehen suchen, ein skrupelloser Vormund und Stimmen, die an den Rand gedrängt sind. Lernen Sie die Gestalten kennen, die dem Gedicht seine moralische Vielschichtigkeit geben.</p></header>
 <nav class="spruenge" aria-label="Zu einer Figur springen">{personajes.map(p=><a href={`#${p.id}`}>{karten[p.id].name}</a>)}</nav>
-<div class="karten">{personajes.map(p=><section class="karte" id={p.id} aria-labelledby={`t-${p.id}`}><figure><img src={`/media/fotografias-v3/${bild(p.id)}.webp`} alt={`Digitale redaktionelle Deutung: ${karten[p.id].name}; kein historisches Porträt`} loading="lazy"/><figcaption>Zeitgenössische digitale Nachbildung</figcaption></figure><div><p class="eyebrow">{karten[p.id].rolle}</p><h2 id={`t-${p.id}`}>{karten[p.id].name}</h2><p>{karten[p.id].beschreibung}</p><p><strong>Kritische Lektüre:</strong> {karten[p.id].lektuere}</p><p class="verweise"><strong>In den Studienblättern:</strong> {p.referencias.map(r=><a href={blatt(r)}>{r.parte==='ida'?'Erster Teil':'Zweiter Teil'} · Gesang {r.canto}</a>)}</p></div></section>)}</div>
+<div class="karten">{personajes.map(p=><section class="karte" id={p.id} aria-labelledby={`t-${p.id}`}><figure><img src={img(bild(p.id))} alt={`${karten[p.id].name}, Figur aus Martín Fierro`} loading="lazy"/><figcaption>Zeitgenössische digitale Nachbildung</figcaption></figure><div><p class="eyebrow">{karten[p.id].rolle}</p><h2 id={`t-${p.id}`}>{karten[p.id].name}</h2><p>{karten[p.id].beschreibung}</p><p><strong>Kritische Lektüre:</strong> {karten[p.id].lektuere}</p><p class="verweise"><strong>In den Studienblättern:</strong> {p.referencias.map(r=><a href={blatt(r)}>{r.parte==='ida'?'Erster Teil':'Zweiter Teil'} · Gesang {r.canto}</a>)}</p></div></section>)}</div>
 <section class="methode"><h2>Wie man diesen Leitfaden nutzt</h2><p>Diese Karten erklären die Rolle von elf Figuren und verweisen auf die Studienblätter zu den einzelnen Gesängen, wo die Originalstrophen stehen. Es sind deutende Zusammenfassungen, keine Zitate und keine Übersetzungen der Verse von Hernández. Die Illustrationen sind moderne Rekonstruktionen, keine historischen Dokumente.</p></section>
 <PreguntasFrecuentes preguntas={preguntasFaq} titulo="Häufige Fragen"/>
 </article>
