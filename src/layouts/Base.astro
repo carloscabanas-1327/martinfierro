@@ -111,6 +111,9 @@ import AvisoRecreacion from '../components/AvisoRecreacion.astro';
  <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
  <link rel="shortcut icon" href="/favicon.ico?v=20261030-original-2"/>
  <link rel="canonical" href={canonical}/>
+ {['/', '/novedades/'].includes(Astro.url.pathname) && (
+  <link rel="alternate" type="application/rss+xml" title="Novedades de Martín Fierro" href="/rss.xml"/>
+ )}
  {alternates.map(a=><link rel="alternate" hreflang={a.hreflang} href={a.href}/>)}
  {xDefault && <link rel="alternate" hreflang="x-default" href={new URL(xDefault,Astro.site).toString()}/>}
  {robotsBlocked ? <meta name="robots" content="noindex,nofollow"/> : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>}
@@ -526,6 +529,9 @@ import AvisoRecreacion from '../components/AvisoRecreacion.astro';
    <p>© {new Date().getFullYear()} MARTINFIERRO.ORG · Edición digital independiente · Gracias al profesor Robertino Ferro.</p>
    <p>Texto original de José Hernández, de dominio público · <a href="/fuentes-y-derechos/">Créditos y procedencia</a></p>
    <p>Lectura gratuita financiada con publicidad: los anuncios se rotulan «Publicidad» y no influyen en el contenido · <a href="/publicidad-y-afiliados/">Anunciantes</a></p>
+   {Astro.url.pathname === '/' && (
+    <p><a href="/rss.xml">RSS</a> · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">Sitemap</a></p>
+   )}
   </div>
  </footer>}
 <AvisoRecreacion/>
