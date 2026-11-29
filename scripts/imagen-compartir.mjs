@@ -45,7 +45,9 @@ async function copiaCompartir(src){
  // Directiva 15: si la imagen tiene su versión para compartir ya hecha (/img/<nombre>/<nombre>-og-1200x630.jpg), se usa esa.
  const carpeta=(src.match(/^\/img\/([^/]+)\//)||[])[1];
  if(carpeta&&carpeta!=='sitio'&&await existe(path.join(root,'img',carpeta,carpeta+'-og-1200x630.jpg'))){
-  r={url:origin+'/img/'+carpeta+'/'+carpeta+'-og-1200x630.jpg',width:1200,height:630};
+  const og=path.join(root,'img',carpeta,carpeta+'-og-1200x630.jpg');
+  const d=sharp?await sharp(og).metadata():{width:1200,height:630}; // puede ser más chica si el original no llega a 1200 px
+  r={url:origin+'/img/'+carpeta+'/'+carpeta+'-og-1200x630.jpg',width:d.width,height:d.height};
  }else if(sharp){
   const nombre=path.basename(src).replace(/\.[^.]+$/,'')+'-1200x630.jpg';
   const destino=path.join(root,'media/compartir/auto',nombre);

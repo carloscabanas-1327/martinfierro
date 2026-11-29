@@ -32,7 +32,8 @@ for(const f of archivos){
    const b=await ajustar(base.clone().resize(vw,vh),fmt,MAX[suf]);
    await writeFile(path.join(dir,`${nombre}-${suf}.${fmt}`),b); out.push(`${suf} ${vw}x${vh} ${b.length}`);
   }
-  const og=await ajustar(src.clone().resize(1200,630,{fit:'cover',position:sharp.strategy.attention}),'jpg',MAX.og);
+  const OW=Math.min(w,1200), OH=Math.round(OW*630/1200); // nunca se agranda: si el original es más angosto, queda más chica
+  const og=await ajustar(src.clone().resize(OW,OH,{fit:'cover',position:sharp.strategy.attention}),'jpg',MAX.og);
   await writeFile(path.join(dir,`${nombre}-og-1200x630.jpg`),og); out.push(`og ${og.length}`);
  }else{
   const b=await ajustar(src.clone(),'webp',MAX.chica);
