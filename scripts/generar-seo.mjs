@@ -3,6 +3,7 @@ import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 const root=path.resolve('dist');
 const origin='https://martinfierro.org';
+const adsenseScript='<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2894588092621140" crossorigin="anonymous"></script>';
 const excludes=new Set(['/404/']);
 async function walk(dir){
  const entries=await readdir(dir,{withFileTypes:true});
@@ -24,6 +25,10 @@ for(const file of files){
  const urlPath=rel?'/'+rel+'/':'/';
  if(excludes.has(urlPath))continue;
  const html=await readFile(file,'utf8');
+ // Astro ya agregó sus estilos. El script de AdSense debe cerrar el head.
+ if(!html.includes(adsenseScript)){
+  await writeFile(file,html.replace('</head>',adsenseScript+'</head>'),'utf8');
+ }
  if(/<meta\s+name=["']robots["'][^>]*noindex/i.test(html))continue;
  const canonical=(html.match(/<link\s+rel=["']canonical["']\s+href=["']([^"']+)/i)||[])[1];
  const expected=origin+urlPath;
