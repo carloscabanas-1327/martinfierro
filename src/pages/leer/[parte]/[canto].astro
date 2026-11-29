@@ -33,7 +33,7 @@ const anterior=canto>1?enlaceCanto(parte,canto-1):parte==='vuelta'?enlaceCanto('
 <Base migas={[{label:"Leer",href:"/leer/"},{label:libro.nombre,href:`/leer/${parte}/`},{label:`Canto ${canto}`}]} title={`Canto ${canto} de ${nombreParte}: ${sinopsis.titulo}`} description={`Texto completo del canto ${canto} de ${libro.nombre}, de José Hernández. ${sinopsis.resumen.split('. ')[0].replace(/\.$/,'')}.`}>
 <div class="mf-reader-page">
  <div class="mf-reader-hero">
-  <img src={parte==='ida'?'/media/fotografias-v3/la-ida.webp':'/media/fotografias-v3/la-vuelta.webp'} alt="" width="1600" height="1000" decoding="async" fetchpriority="high"/>
+  <img src={parte==='ida'?'/img/la-ida/la-ida-hero.webp':'/img/la-vuelta/la-vuelta-hero.webp'} alt="" width="1600" height="1000" decoding="async" fetchpriority="high"/>
   <div class="mf-reader-hero-label">{libro.nombre} · {libro.anio} · Edición literaria</div>
  </div>
  <div class="mf-reader-frame">

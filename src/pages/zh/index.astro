@@ -7,10 +7,10 @@ import {kaitouZh} from '../../data/zh-xuexi';
 const diyi=estrofasDeCanto('ida',1)[0];
 const xiongdi=estrofasDeCanto('vuelta',32).find(e=>e.numero===1160)!;
 const lanmu=[
- {n:'01',biaoti:'阅读西班牙语原诗',neirong:'写给中文读者的阅读指南：高乔乡音的拼写规律、容易误解的“假朋友”，以及通往全部 46 歌的入口。',href:'/zh/yuedu/',tu:'/media/fotografias-v3/la-ida.webp',alt:'数字重现：阿根廷草原上的高乔人'},
- {n:'02',biaoti:'父亲的教诲',neirong:'第三十二歌全文，逐节对照中文学习译文，并附阅读说明。',href:'/zh/jiaohui/',tu:'/media/fotografias-v3/consejos-fogon-hijos.webp',alt:'数字重现：马丁·菲耶罗在火边给儿子们忠告'},
- {n:'03',biaoti:'马黛茶，潘帕斯的饮品',neirong:'从瓜拉尼人到耶稣会传教区，从茶具到篝火：马黛茶的历史和它在诗中的位置。',href:'/zh/zazhi/mate/',tu:'/media/fotografias-v3/mate-pava-yerba.webp',alt:'数字重现：火边的水壶和马黛茶'},
- {n:'04',biaoti:'文化杂志',neirong:'为中文读者讲述的潘帕斯传统，每篇都注明来源。',href:'/zh/zazhi/',tu:'/media/fotografias-v3/revista-cultural.webp',alt:'数字重现：十九世纪潘帕斯的乡村生活'},
+ {n:'01',biaoti:'阅读西班牙语原诗',neirong:'写给中文读者的阅读指南：高乔乡音的拼写规律、容易误解的“假朋友”，以及通往全部 46 歌的入口。',href:'/zh/yuedu/',tu:'/img/la-ida/la-ida-hero.webp',alt:'阿根廷草原上的高乔人'},
+ {n:'02',biaoti:'父亲的教诲',neirong:'第三十二歌全文，逐节对照中文学习译文，并附阅读说明。',href:'/zh/jiaohui/',tu:'/img/consejos-fogon-hijos/consejos-fogon-hijos-hero.webp',alt:'马丁·菲耶罗在火边给儿子们忠告'},
+ {n:'03',biaoti:'马黛茶，潘帕斯的饮品',neirong:'从瓜拉尼人到耶稣会传教区，从茶具到篝火：马黛茶的历史和它在诗中的位置。',href:'/zh/zazhi/mate/',tu:'/img/mate-pava-yerba/mate-pava-yerba-hero.webp',alt:'火边的水壶和马黛茶'},
+ {n:'04',biaoti:'文化杂志',neirong:'为中文读者讲述的潘帕斯传统，每篇都注明来源。',href:'/zh/zazhi/',tu:'/img/revista-cultural/revista-cultural-hero.webp',alt:'十九世纪潘帕斯的乡村生活'},
 ];
 ---
 <Base lang="zh-CN" pageType="CollectionPage" title="《马丁·菲耶罗》中文版：阿根廷高乔史诗导读" description="何塞·埃尔南德斯的《马丁·菲耶罗》中文导读：西班牙语原文诗句配中文学习译文，父亲对儿子们的教诲，46 张学习卡片，以及高乔人的世界。">
@@ -18,7 +18,7 @@ const lanmu=[
  <div class="mf-editionline"><span>文化版 · 阿根廷与中文读者</span><span>何塞·埃尔南德斯 · 1872 / 1879</span><a href="/zh/yuedu/">如何阅读本版 ↗</a></div>
  <section class="en-hero" aria-labelledby="zh-biaoti">
   <div class="en-visual">
-   <img src="/media/fotografias-v3/hero-gaucho-pampa.webp" width="1440" height="850" fetchpriority="high" alt="数字重现：夕阳下潘帕斯草原上骑马的高乔人"/>
+   <img src="/img/gaucho-pampa/gaucho-pampa-hero.webp" width="1440" height="850" fetchpriority="high" alt="夕阳下潘帕斯草原上骑马的高乔人"/>
    <p>编辑部重现图像 · 并非历史照片</p>
   </div>
   <div class="en-hero-copy">
@@ -30,7 +30,7 @@ const lanmu=[
   </div>
  </section>
 
- <ConsejosPortada id="zh-jiaohui" lang="zh-CN" kicker="LA VUELTA · 第三十二歌 · 1879 · 信念 · 劳动 · 友谊" titulo="马丁·菲耶罗对儿子们的教诲" texto="老高乔人总结了生活教给他的一切：信念、自制、诚实的劳动、友谊和兄弟团结。阅读这一歌的原文，每一节都附有中文学习译文。" llamado="阅读教诲" href="/zh/jiaohui/" alt="数字重现：马丁·菲耶罗、他的两个儿子和克鲁斯的儿子在火边听他的教诲，手边有马黛茶"/>
+ <ConsejosPortada id="zh-jiaohui" lang="zh-CN" kicker="LA VUELTA · 第三十二歌 · 1879 · 信念 · 劳动 · 友谊" titulo="马丁·菲耶罗对儿子们的教诲" texto="老高乔人总结了生活教给他的一切：信念、自制、诚实的劳动、友谊和兄弟团结。阅读这一歌的原文，每一节都附有中文学习译文。" llamado="阅读教诲" href="/zh/jiaohui/" alt="马丁·菲耶罗、他的两个儿子和克鲁斯的儿子在火边听他的教诲，手边有马黛茶"/>
 
  <section class="zh-kaitou" aria-labelledby="zh-kaitou-biaoti">
   <p class="en-kicker">全诗就这样开始</p>
@@ -53,7 +53,7 @@ const lanmu=[
   <div class="en-grid">{lanmu.map(s=><article class="en-card"><a href={s.href}><div class="en-image"><img src={s.tu} alt={s.alt} loading="lazy" decoding="async"/></div><div class="en-card-copy"><span>{s.n} / 本版</span><h3>{s.biaoti}</h3><p>{s.neirong}</p><strong>进入栏目 <span aria-hidden="true">↗</span></strong></div></a></article>)}</div>
  </section>
 
- <section class="en-translation" aria-labelledby="zh-yiben"><div><p class="en-kicker">《马丁·菲耶罗》的中文译本</p><h2 id="zh-yiben">一部中文全译本，仍受版权保护。</h2><p>北京大学教授、翻译家赵振江（1940 年生）在墨西哥进修期间译出全诗；译本 1984 年由湖南人民出版社出版，正值埃尔南德斯诞辰 150 周年，1999 年译林出版社出版了修订版。译本受版权保护，因此本版不加转载。我们提供原文、散文体学习译文和评注，可以与图书馆里的译本对照阅读。</p><div class="en-actions"><a class="en-button" href="/zh/yuedu/#zh-yiben-xiangqing">了解更多 ↗</a><a class="en-outline" href="/traducciones/" lang="es">译本目录（西班牙语）↗</a></div></div><img src="/media/archivo/ejemplar-corregido-martin-fierro-1872-portada.webp" alt="《El gaucho Martín Fierro》1872 年初版扉页" loading="lazy"/></section>
+ <section class="en-translation" aria-labelledby="zh-yiben"><div><p class="en-kicker">《马丁·菲耶罗》的中文译本</p><h2 id="zh-yiben">一部中文全译本，仍受版权保护。</h2><p>北京大学教授、翻译家赵振江（1940 年生）在墨西哥进修期间译出全诗；译本 1984 年由湖南人民出版社出版，正值埃尔南德斯诞辰 150 周年，1999 年译林出版社出版了修订版。译本受版权保护，因此本版不加转载。我们提供原文、散文体学习译文和评注，可以与图书馆里的译本对照阅读。</p><div class="en-actions"><a class="en-button" href="/zh/yuedu/#zh-yiben-xiangqing">了解更多 ↗</a><a class="en-outline" href="/traducciones/" lang="es">译本目录（西班牙语）↗</a></div></div><img src="/img/ejemplar-corregido-martin-fierro-1872-portada/ejemplar-corregido-martin-fierro-1872-portada.webp" alt="《El gaucho Martín Fierro》1872 年初版扉页" loading="lazy"/></section>
 
  <section class="en-final" aria-labelledby="zh-jiewei"><p class="en-kicker">文献图书馆</p><h2 id="zh-jiewei">八种语言，一部史诗。</h2><p>MARTINFIERRO.ORG 是一个独立的数字版本，有西班牙语、英语、意大利语、葡萄牙语、法语、德语、俄语版，现在又有了中文版。所有版本使用同一份原文，并始终把历史资料和当代解读区分开来。</p><p><a href="/" lang="es">Edición en español</a> · <a href="/en/" lang="en">English edition</a> · <a href="/it/" lang="it">Edizione italiana</a> · <a href="/pt/" lang="pt-BR">Edição brasileira</a> · <a href="/fr/" lang="fr">Édition française</a> · <a href="/de/" lang="de">Deutsche Ausgabe</a> · <a href="/ru/" lang="ru">Русское издание</a></p></section>
 </div>

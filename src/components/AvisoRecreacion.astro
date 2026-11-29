@@ -1,12 +1,12 @@
 ---
 // Etiqueta visible «Recreación digital» sobre cada imagen creada para el sitio
-// (carpetas fotografias-v3, cultura-gauchesca, revista y la lámina de temas).
+// (todo /img/ salvo /img/sitio/ y los documentos históricos escaneados).
 // Las fotografías y los documentos históricos (archivo, documentos) no la llevan.
 // Se coloca en la esquina superior izquierda de la imagen, sin mover el diseño.
 ---
 <script is:inline>
 (()=>{
- const sel='img[src*="/media/fotografias-v3/"],img[src*="/media/cultura-gauchesca/"],img[src*="/media/revista/"],.mf-temas-thumb,.mf-tema-figure-image';
+ const sel='img[src*="/img/"]:not([src*="/img/sitio/"]):not([src*="/img/ejemplar-corregido-"]):not([src*="/img/mansilla-ranqueles-"]),.mf-temas-thumb,.mf-tema-figure-image';
  const textos={
   es:['Recreación digital','Recreación digital del sitio; no es una fotografía histórica.'],
   en:['Digital recreation','Digital recreation made for this site; not a historical photograph.'],

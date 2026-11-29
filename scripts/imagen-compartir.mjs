@@ -4,14 +4,14 @@
 // (hreflang). Si tampoco, la mejor general:
 // la de su parte del poema (la ida / la vuelta) en las guías de cantos, o el gaucho a caballo.
 // Cuando una página reciba su foto propia, la toma sola en el próximo build: no hay que tocar nada.
-// Para redes genera una copia JPG de 1200×630 (recorte centrado) en /media/compartir/auto/.
+// Para redes usa /img/<nombre>/<nombre>-og-1200x630.jpg (Directiva 15); si no existe, genera una copia JPG de 1200×630 en /media/compartir/auto/.
 import { readdir, readFile, writeFile, mkdir, access } from 'node:fs/promises';
 import path from 'node:path';
 const root=path.resolve('dist');
 const origin='https://martinfierro.org';
-const GENERAL='/media/compartir/gaucho-a-caballo-1200x630.jpg';
-const IDA='/media/fotografias-v3/la-ida.webp';
-const VUELTA='/media/fotografias-v3/la-vuelta.webp';
+const GENERAL='/img/sitio/portada-og-1200x630.jpg';
+const IDA='/img/la-ida/la-ida-hero.webp';
+const VUELTA='/img/la-vuelta/la-vuelta-hero.webp';
 let sharp=null;
 try{sharp=(await import('sharp')).default;}catch{console.warn('Imagen al compartir: sin sharp, se usa la imagen original (sin copia JPG).');}
 async function walk(dir){
@@ -42,7 +42,13 @@ const copias=new Map();
 async function copiaCompartir(src){
  if(copias.has(src))return copias.get(src);
  let r={url:origin+src};
- if(sharp){
+ // Directiva 15: si la imagen tiene su versión para compartir ya hecha (/img/<nombre>/<nombre>-og-1200x630.jpg), se usa esa.
+ const carpeta=(src.match(/^\/img\/([^/]+)\//)||[])[1];
+ if(carpeta&&carpeta!=='sitio'&&await existe(path.join(root,'img',carpeta,carpeta+'-og-1200x630.jpg'))){
+  const og=path.join(root,'img',carpeta,carpeta+'-og-1200x630.jpg');
+  const d=sharp?await sharp(og).metadata():{width:1200,height:630}; // puede ser más chica si el original no llega a 1200 px
+  r={url:origin+'/img/'+carpeta+'/'+carpeta+'-og-1200x630.jpg',width:d.width,height:d.height};
+ }else if(sharp){
   const nombre=path.basename(src).replace(/\.[^.]+$/,'')+'-1200x630.jpg';
   const destino=path.join(root,'media/compartir/auto',nombre);
   await mkdir(path.dirname(destino),{recursive:true});

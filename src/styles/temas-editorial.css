@@ -4,7 +4,7 @@
 .mf-temas-note{max-width:960px;padding:16px 22px;margin:14px auto 34px;border-left:4px solid #a06140;background:#ede0cb;color:#58483b;font:.94rem/1.7 system-ui,sans-serif}
 .mf-temas-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,24px);margin:20px 0 44px}
 .mf-temas-card{min-width:0;background:#fffaf2;border:1px solid #dac5b1;display:flex;flex-direction:column;box-shadow:0 4px 16px rgba(42,26,15,.05)}
-.mf-temas-thumb,.mf-tema-figure-image{display:block;background-image:url('/media/temas/escenas-tematicas.webp');background-repeat:no-repeat;background-size:300% 200%;background-position:var(--sprite-x) var(--sprite-y);background-color:#c8a986}
+.mf-temas-thumb,.mf-tema-figure-image{display:block;background-image:url('/img/escenas-tematicas/escenas-tematicas.webp');background-repeat:no-repeat;background-size:300% 200%;background-position:var(--sprite-x) var(--sprite-y);background-color:#c8a986}
 .mf-temas-thumb{aspect-ratio:2.36/1;width:100%;outline-offset:3px}
 .mf-temas-card-body{padding:clamp(19px,2vw,27px);flex:1;display:flex;flex-direction:column}
 .mf-temas-kicker{font:800 .68rem/1.5 system-ui,sans-serif;letter-spacing:.11em;color:#98513a;margin:0 0 10px}

@@ -1,4 +1,5 @@
 ---
+import {img} from '../../../lib/img';
 import Base from '../../../layouts/Base.astro';
 import {personajes} from '../../../data/personajes';
 const kaado:Record<string,{namae:string;yakuwari:string;shoukai:string;yomikata:string}>={
@@ -29,7 +30,7 @@ const preguntasFaq=[
 <article class="jinbutsu-ja">
 <header><p class="eyebrow">読書ガイド · 登場人物</p><h1><em>『マルティン・フィエロ』</em>の登場人物</h1><p class="lid">お尋ね者のガウチョ、忠実な友、失ったものを理解しようとする二人の息子、厚かましい後見人、そして片隅に追いやられた声たち。この詩に道徳的な複雑さを与えている人物たちを紹介します。</p></header>
 <nav class="tobu" aria-label="人物へ移動">{personajes.map(p=><a href={`#${p.id}`}>{kaado[p.id].namae}</a>)}</nav>
-<div class="kaadogun">{personajes.map(p=><section class="kaado" id={p.id} aria-labelledby={`t-${p.id}`}><figure><img src={`/media/fotografias-v3/${gazou(p.id)}.webp`} alt={`編集部によるデジタルの解釈：${kaado[p.id].namae}。歴史的な肖像ではありません`} loading="lazy"/><figcaption>現代のデジタル再現</figcaption></figure><div><p class="eyebrow">{kaado[p.id].yakuwari}</p><h2 id={`t-${p.id}`}>{kaado[p.id].namae}</h2><p>{kaado[p.id].shoukai}</p><p><strong>批判的に読む：</strong>{kaado[p.id].yomikata}</p><p class="link"><strong>学習カード：</strong>{p.referencias.map(r=><a href={link(r)}>{r.parte==='ida'?'第一部':'第二部'} · 第{r.canto}歌</a>)}</p></div></section>)}</div>
+<div class="kaadogun">{personajes.map(p=><section class="kaado" id={p.id} aria-labelledby={`t-${p.id}`}><figure><img src={img(gazou(p.id))} alt={`『マルティン・フィエロ』の登場人物：${kaado[p.id].namae}`} loading="lazy"/><figcaption>現代のデジタル再現</figcaption></figure><div><p class="eyebrow">{kaado[p.id].yakuwari}</p><h2 id={`t-${p.id}`}>{kaado[p.id].namae}</h2><p>{kaado[p.id].shoukai}</p><p><strong>批判的に読む：</strong>{kaado[p.id].yomikata}</p><p class="link"><strong>学習カード：</strong>{p.referencias.map(r=><a href={link(r)}>{r.parte==='ida'?'第一部':'第二部'} · 第{r.canto}歌</a>)}</p></div></section>)}</div>
 <section class="tsukaikata"><h2>このガイドの使い方</h2><p>これらのカードは十一人の人物の役割を説明し、原文の連を載せた各歌の学習カードにつながっています。解釈をまじえた要約であって、エルナンデスの詩句の引用や翻訳ではありません。挿絵は現代の再現であり、歴史資料ではありません。</p></section>
 <PreguntasFrecuentes preguntas={preguntasFaq} titulo="よくある質問"/>
 </article>

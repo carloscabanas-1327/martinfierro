@@ -12,16 +12,16 @@ interface Props {
 }
 const {title,description,sections=[],image,imageAlt,migas} = Astro.props;
 const imageByPath:Record<string,string>={
- '/proyecto/':'/media/fotografias-v3/hero-gaucho-pampa.webp',
- '/contacto/':'/media/fotografias-v3/revista-cultural.webp',
- '/privacidad/':'/media/fotografias-v3/archivo-documental-recreacion.webp',
- '/terminos/':'/media/fotografias-v3/biblioteca-critica.webp',
- '/fuentes-y-derechos/':'/media/fotografias-v3/archivo-documental-recreacion.webp',
- '/publicidad-y-afiliados/':'/media/fotografias-v3/exegesis.webp',
- '/aviso-legal/':'/media/fotografias-v3/biblioteca-critica.webp',
- '/acerca/':'/media/fotografias-v3/biblioteca-critica.webp'
+ '/proyecto/':'/img/gaucho-pampa/gaucho-pampa-hero.webp',
+ '/contacto/':'/img/revista-cultural/revista-cultural-hero.webp',
+ '/privacidad/':'/img/archivo-documental/archivo-documental-hero.webp',
+ '/terminos/':'/img/biblioteca-critica/biblioteca-critica-hero.webp',
+ '/fuentes-y-derechos/':'/img/archivo-documental/archivo-documental-hero.webp',
+ '/publicidad-y-afiliados/':'/img/exegesis/exegesis-hero.webp',
+ '/aviso-legal/':'/img/biblioteca-critica/biblioteca-critica-hero.webp',
+ '/acerca/':'/img/biblioteca-critica/biblioteca-critica-hero.webp'
 };
-const heroImage=image || imageByPath[Astro.url.pathname] || '/media/fotografias-v3/revista-cultural.webp';
+const heroImage=image || imageByPath[Astro.url.pathname] || '/img/revista-cultural/revista-cultural-hero.webp';
 ---
 <Base title={title} description={description} migas={migas}>
   <div class="mf-static-editorial">

@@ -7,10 +7,10 @@ import {ouvertureFr} from '../../data/fr-etude';
 const premiere=estrofasDeCanto('ida',1)[0];
 const basque=estrofasDeCanto('ida',8).find(e=>e.numero===225)!;
 const sections=[
- {n:'01',titre:'Lire le poème dans l’original',texte:'Un guide pour les francophones : l’orthographe de l’espagnol des campagnes, les faux amis et le chemin vers chacun des 46 chants.',href:'/fr/lire-le-poeme/',img:'/media/fotografias-v3/la-ida.webp',alt:'Reconstitution numérique d’un gaucho dans la campagne argentine'},
- {n:'02',titre:'Les conseils à ses fils',texte:'Le chant XXXII en entier, strophe par strophe, avec une traduction d’étude en français et des notes de lecture.',href:'/fr/conseils-de-martin-fierro/',img:'/media/fotografias-v3/consejos-fogon-hijos.webp',alt:'Reconstitution numérique de Martín Fierro conseillant ses fils près du feu'},
- {n:'03',titre:'Le maté, boisson de la pampa',texte:'Des Guaranis aux missions jésuites, de la calebasse au feu de camp : l’histoire du maté et sa place dans les vers du poème.',href:'/fr/revue/mate/',img:'/media/fotografias-v3/mate-pava-yerba.webp',alt:'Reconstitution numérique d’une bouilloire et d’un maté près du feu'},
- {n:'04',titre:'Revue culturelle',texte:'Les traditions de la pampa racontées aux lecteurs francophones, toujours avec leurs sources.',href:'/fr/revue/',img:'/media/fotografias-v3/revista-cultural.webp',alt:'Reconstitution numérique de la vie rurale dans la pampa au XIXe siècle'},
+ {n:'01',titre:'Lire le poème dans l’original',texte:'Un guide pour les francophones : l’orthographe de l’espagnol des campagnes, les faux amis et le chemin vers chacun des 46 chants.',href:'/fr/lire-le-poeme/',img:'/img/la-ida/la-ida-hero.webp',alt:'Un gaucho dans la campagne argentine'},
+ {n:'02',titre:'Les conseils à ses fils',texte:'Le chant XXXII en entier, strophe par strophe, avec une traduction d’étude en français et des notes de lecture.',href:'/fr/conseils-de-martin-fierro/',img:'/img/consejos-fogon-hijos/consejos-fogon-hijos-hero.webp',alt:'Martín Fierro conseillant ses fils près du feu'},
+ {n:'03',titre:'Le maté, boisson de la pampa',texte:'Des Guaranis aux missions jésuites, de la calebasse au feu de camp : l’histoire du maté et sa place dans les vers du poème.',href:'/fr/revue/mate/',img:'/img/mate-pava-yerba/mate-pava-yerba-hero.webp',alt:'Une bouilloire et un maté près du feu'},
+ {n:'04',titre:'Revue culturelle',texte:'Les traditions de la pampa racontées aux lecteurs francophones, toujours avec leurs sources.',href:'/fr/revue/',img:'/img/revista-cultural/revista-cultural-hero.webp',alt:'La vie rurale dans la pampa au XIXe siècle'},
 ];
 ---
 <Base lang="fr-FR" pageType="CollectionPage" title="Martín Fierro en français : le poème du gaucho argentin" description="Martín Fierro, de José Hernández, pour les lecteurs francophones : les vers dans l’original espagnol avec des traductions d’étude, les conseils à ses fils, 46 fiches pour les étudiants et le monde du gaucho.">
@@ -18,7 +18,7 @@ const sections=[
  <div class="mf-editionline"><span>ÉDITION CULTURELLE · ARGENTINE ET FRANCE</span><span>JOSÉ HERNÁNDEZ · 1872 / 1879</span><a href="/fr/lire-le-poeme/">COMMENT LIRE CETTE ÉDITION ↗</a></div>
  <section class="en-hero" aria-labelledby="fr-titre">
   <div class="en-visual">
-   <img src="/media/fotografias-v3/hero-gaucho-pampa.webp" width="1440" height="850" fetchpriority="high" alt="Reconstitution numérique d’un gaucho à cheval dans la pampa au coucher du soleil"/>
+   <img src="/img/gaucho-pampa/gaucho-pampa-hero.webp" width="1440" height="850" fetchpriority="high" alt="Un gaucho à cheval dans la pampa au coucher du soleil"/>
    <p>RECONSTITUTION ÉDITORIALE · CE N’EST PAS UNE PHOTOGRAPHIE HISTORIQUE</p>
   </div>
   <div class="en-hero-copy">
@@ -30,7 +30,7 @@ const sections=[
   </div>
  </section>
 
- <ConsejosPortada id="fr-conseils" lang="fr-FR" kicker="LA VUELTA · CHANT XXXII · 1879 · FOI · TRAVAIL · AMITIÉ" titulo="Les conseils de Martín Fierro à ses fils" texto="Un vieil homme de la campagne rassemble ce que la vie lui a appris : la foi, la maîtrise de soi, le travail honnête, l’amitié et l’union entre frères. Lisez le chant entier dans l’original, avec une traduction d’étude pour chaque strophe." llamado="Lire les conseils" href="/fr/conseils-de-martin-fierro/" alt="Reconstitution numérique de Martín Fierro, de ses deux fils et du fils de Cruz écoutant ses conseils près du feu et du maté"/>
+ <ConsejosPortada id="fr-conseils" lang="fr-FR" kicker="LA VUELTA · CHANT XXXII · 1879 · FOI · TRAVAIL · AMITIÉ" titulo="Les conseils de Martín Fierro à ses fils" texto="Un vieil homme de la campagne rassemble ce que la vie lui a appris : la foi, la maîtrise de soi, le travail honnête, l’amitié et l’union entre frères. Lisez le chant entier dans l’original, avec une traduction d’étude pour chaque strophe." llamado="Lire les conseils" href="/fr/conseils-de-martin-fierro/" alt="Martín Fierro, ses deux fils et le fils de Cruz écoutant ses conseils près du feu et du maté"/>
 
  <section class="fr-ouverture" aria-labelledby="fr-ouverture-titre">
   <p class="en-kicker">AINSI COMMENCE LE POÈME</p>
@@ -53,7 +53,7 @@ const sections=[
   <div class="en-grid">{sections.map(s=><article class="en-card"><a href={s.href}><div class="en-image"><img src={s.img} alt={s.alt} loading="lazy" decoding="async"/></div><div class="en-card-copy"><span>{s.n} / L’ÉDITION</span><h3>{s.titre}</h3><p>{s.texte}</p><strong>Découvrir la rubrique <span aria-hidden="true">↗</span></strong></div></a></article>)}</div>
  </section>
 
- <section class="en-translation" aria-labelledby="fr-traductions"><div><p class="en-kicker">MARTÍN FIERRO EN FRANÇAIS</p><h2 id="fr-traductions">La traduction de Paul Verdevoye (1955).</h2><p>La traduction française de référence est celle de l’hispaniste Paul Verdevoye, avec introduction et notes, publiée à Paris en 1955 chez Nagel dans la Collection UNESCO d’œuvres représentatives. Verdevoye étant mort en 2001, sa traduction est encore protégée par le droit d’auteur : cette édition ne la reproduit pas. Elle propose l’original, des traductions d’étude en prose et un commentaire, à lire à côté de l’exemplaire que vous trouverez en bibliothèque.</p><div class="en-actions"><a class="en-button" href="/fr/lire-le-poeme/#fr-traductions">En savoir plus ↗</a><a class="en-outline" href="/traducciones/" lang="es">Catalogue des traductions (en espagnol) ↗</a></div></div><img src="/media/archivo/ejemplar-corregido-martin-fierro-1872-portada.webp" alt="Couverture de la première édition de El gaucho Martín Fierro, 1872" loading="lazy"/></section>
+ <section class="en-translation" aria-labelledby="fr-traductions"><div><p class="en-kicker">MARTÍN FIERRO EN FRANÇAIS</p><h2 id="fr-traductions">La traduction de Paul Verdevoye (1955).</h2><p>La traduction française de référence est celle de l’hispaniste Paul Verdevoye, avec introduction et notes, publiée à Paris en 1955 chez Nagel dans la Collection UNESCO d’œuvres représentatives. Verdevoye étant mort en 2001, sa traduction est encore protégée par le droit d’auteur : cette édition ne la reproduit pas. Elle propose l’original, des traductions d’étude en prose et un commentaire, à lire à côté de l’exemplaire que vous trouverez en bibliothèque.</p><div class="en-actions"><a class="en-button" href="/fr/lire-le-poeme/#fr-traductions">En savoir plus ↗</a><a class="en-outline" href="/traducciones/" lang="es">Catalogue des traductions (en espagnol) ↗</a></div></div><img src="/img/ejemplar-corregido-martin-fierro-1872-portada/ejemplar-corregido-martin-fierro-1872-portada.webp" alt="Couverture de la première édition de El gaucho Martín Fierro, 1872" loading="lazy"/></section>
 
  <section class="en-final" aria-labelledby="fr-final"><p class="en-kicker">UNE BIBLIOTHÈQUE DOCUMENTAIRE</p><h2 id="fr-final">Cinq langues, un seul poème.</h2><p>MARTINFIERRO.ORG est une édition numérique indépendante en espagnol, en anglais, en italien, en portugais et désormais en français. Toutes les éditions partagent le même texte original et séparent toujours les sources historiques des interprétations modernes.</p><p><a href="/" lang="es">Edición en español</a> · <a href="/en/" lang="en">English edition</a> · <a href="/it/" lang="it">Edizione italiana</a> · <a href="/pt/" lang="pt-BR">Edição brasileira</a></p></section>
 </div>

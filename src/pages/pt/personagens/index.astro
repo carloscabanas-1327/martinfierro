@@ -1,4 +1,5 @@
 ---
+import {img} from '../../../lib/img';
 import Base from '../../../layouts/Base.astro';
 import {personajes} from '../../../data/personajes';
 const fichas:Record<string,{nome:string;papel:string;descricao:string;leitura:string}>={
@@ -29,7 +30,7 @@ const preguntasFaq=[
 <article class="personagens-pt">
 <header><p class="eyebrow">GUIA DE LEITURA · PERSONAGENS</p><h1>Os personagens de <em>Martín Fierro</em></h1><p class="deck">Um gaúcho fugitivo, um amigo leal, dois filhos tentando entender as próprias perdas, um tutor irreverente e vozes empurradas para a margem. Conheça as pessoas que dão ao poema a sua complexidade moral.</p></header>
 <nav class="saltos" aria-label="Ir para um personagem">{personajes.map(p=><a href={`#${p.id}`}>{fichas[p.id].nome}</a>)}</nav>
-<div class="cartoes">{personajes.map(p=><section class="cartao" id={p.id} aria-labelledby={`t-${p.id}`}><figure><img src={`/media/fotografias-v3/${imagem(p.id)}.webp`} alt={`Interpretação editorial digital de ${fichas[p.id].nome}; não é retrato histórico`} loading="lazy"/><figcaption>Recriação editorial contemporânea</figcaption></figure><div><p class="eyebrow">{fichas[p.id].papel}</p><h2 id={`t-${p.id}`}>{fichas[p.id].nome}</h2><p>{fichas[p.id].descricao}</p><p><strong>Leitura crítica:</strong> {fichas[p.id].leitura}</p><p class="refs"><strong>Nos guias:</strong> {p.referencias.map(r=><a href={guia(r)}>{r.parte==='ida'?'Primeira parte':'Segunda parte'} · canto {r.canto}</a>)}</p></div></section>)}</div>
+<div class="cartoes">{personajes.map(p=><section class="cartao" id={p.id} aria-labelledby={`t-${p.id}`}><figure><img src={img(imagem(p.id))} alt={`${fichas[p.id].nome}, personagem de Martín Fierro`} loading="lazy"/><figcaption>Recriação editorial contemporânea</figcaption></figure><div><p class="eyebrow">{fichas[p.id].papel}</p><h2 id={`t-${p.id}`}>{fichas[p.id].nome}</h2><p>{fichas[p.id].descricao}</p><p><strong>Leitura crítica:</strong> {fichas[p.id].leitura}</p><p class="refs"><strong>Nos guias:</strong> {p.referencias.map(r=><a href={guia(r)}>{r.parte==='ida'?'Primeira parte':'Segunda parte'} · canto {r.canto}</a>)}</p></div></section>)}</div>
 <section class="metodo"><h2>Como usar este guia</h2><p>As fichas explicam o papel de onze personagens e levam aos guias de estudo de cada canto, onde estão as estrofes originais. São resumos interpretativos, não citações nem traduções dos versos de Hernández. As ilustrações são recriações modernas, não documentos históricos.</p></section>
 <PreguntasFrecuentes preguntas={preguntasFaq} titulo="Perguntas frequentes"/>
 </article>
