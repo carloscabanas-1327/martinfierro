@@ -1,0 +1,22 @@
+# Martín Fierro
+
+> Biblioteca documental y revista cultural argentina dedicada a José Hernández y a su poema Martín Fierro.
+
+## La obra
+
+- [El gaucho Martín Fierro](https://martinfierro.org/leer/ida/): primera parte del poema, publicada en 1872.
+- [La vuelta de Martín Fierro](https://martinfierro.org/leer/vuelta/): segunda parte, publicada en 1879.
+
+## Estudio y documentación
+
+- [Para estudiantes](https://martinfierro.org/estudiantes/): guías de lectura del poema.
+- [José Hernández](https://martinfierro.org/jose-hernandez/): el autor y su época.
+- [Revista cultural](https://martinfierro.org/revista/): artículos de historia, literatura y cultura gauchesca.
+- [Traducciones y otros idiomas](https://martinfierro.org/traducciones/): ediciones y traducciones documentadas.
+- [Fuentes y método](https://martinfierro.org/acerca/): procedencia del texto y criterios editoriales.
+
+## Índices
+
+- [Índice general](https://martinfierro.org/indice-general/): directorio de contenidos.
+- [Sitemap XML](https://martinfierro.org/sitemap.xml): páginas indexables del sitio.
+- [RSS de Novedades](https://martinfierro.org/rss.xml): noticias y páginas nuevas.
