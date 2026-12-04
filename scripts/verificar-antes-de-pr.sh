@@ -73,6 +73,22 @@ for destino in ['/leer/ida/','/leer/vuelta/','/buscar/','/personajes/','/exegesi
 print('Navegación ES: destinos, cobertura y buscador documental OK')
 PY
 
+echo "== Clave de ANUNCIANTES fuera del repo y del sitio publicado"
+clave="${GO_CLAVE:-}"
+for archivo in .anunciantes/clave-go /mnt/project-files/.anunciantes/clave-go; do
+  [[ -n "$clave" ]] && break
+  [[ -r "$archivo" ]] && clave="$(tr -d ' \r\n' < "$archivo")"
+done
+if [[ -n "$clave" ]]; then
+  if git grep -qF "$clave" -- . || grep -rqF "$clave" dist public; then
+    echo "ERROR: la clave de ANUNCIANTES aparece en un archivo versionado, en public/ o en dist/." >&2
+    exit 1
+  fi
+  echo "OK: la clave no está en el repo, public/ ni dist/"
+else
+  echo "AVISO: sin clave local (GO_CLAVE o .anunciantes/clave-go); no se pudo buscar filtraciones."
+fi
+
 echo "== Enlaces externos (no bloquea)"
 python3 scripts/auditar-externos.py || echo "AVISO: auditoría de enlaces externos con errores (no bloquea)"
 
