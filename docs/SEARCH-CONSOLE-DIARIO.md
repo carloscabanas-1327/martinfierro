@@ -38,7 +38,7 @@ Si este proyecto ya tiene su propia revisión diaria que funciona (por ejemplo d
 
 ## Si podés abrir tu dominio
 
-Con acceso web completo, también están https://martinfierro.org/sc/README y https://martinfierro.org/sc/este/informe (piden la clave KP_CLAVE, que se guarda como secreto y nunca en el repositorio). Desde la nube lo normal es que den 403: usá GitLab.
+Con acceso web completo, también están https://martinfierro.org/sc/README y https://martinfierro.org/sc/este/informe. Desde el 4/12/2026 `/sc/README` (como `/go/` y `/kp/README`) se lee con la clave de ANUNCIANTES en la cabecera `x-go-clave`: `bash scripts/leer-interno.sh sc/README`. Sin clave responde 404. La clave nunca va en el repositorio (ver [CLAUDE.md](../CLAUDE.md)). Desde la nube lo normal es que `/sc/` dé 403: usá GitLab.
 
 ## Directivas
 
