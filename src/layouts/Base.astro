@@ -120,6 +120,7 @@ import AvisoRecreacion from '../components/AvisoRecreacion.astro';
  {esArticulo && fechas && <meta property="article:modified_time" content={fechas.modificado}/>}
  <meta property="og:site_name" content="Martín Fierro"/>
  <meta property="fb:app_id" content="3523662211152554"/>
+ <link rel="alternate" type="application/rss+xml" title="Martín Fierro" href="https://martinfierro.org/rss.xml"/>
  <meta property="og:title" content={`${title} | Martín Fierro`}/>
  <meta property="og:description" content={description}/>
  <meta property="og:url" content={canonical}/>
@@ -203,6 +204,7 @@ import AvisoRecreacion from '../components/AvisoRecreacion.astro';
    <p>© {new Date().getFullYear()} MARTINFIERRO.ORG · 独立したデジタル版 · ロベルティーノ・フェロ教授に感謝します。</p>
    <p>ホセ・エルナンデスの原文はパブリックドメインです · 日本語の解説と学習訳：MARTINFIERRO.ORG · <a href="/ja/shutten-to-chosakuken/">出典</a></p>
    <p>広告収入により無料で読めます。広告は明示され、内容に影響しません。</p>
+   <nav class="mf-tecnicos" aria-label="技術ファイル"><a href="https://martinfierro.org/rss.xml">RSS</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/llms.txt">llms.txt</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/sitemap.xml">Sitemap XML</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/.well-known/security.txt">security.txt</a></nav>
   </div>
  </footer> : chinese ? <footer class="site-footer editorial-footer" aria-label="网站信息">
   <div class="container editorial-footer-grid">
@@ -247,6 +249,7 @@ import AvisoRecreacion from '../components/AvisoRecreacion.astro';
    <p>© {new Date().getFullYear()} MARTINFIERRO.ORG · 独立数字版 · 感谢罗贝蒂诺·费罗教授。</p>
    <p>何塞·埃尔南德斯的原文属于公有领域 · 中文评注与学习译文：MARTINFIERRO.ORG · <a href="/zh/laiyuan-yu-banquan/">来源</a></p>
    <p>免费阅读，由广告支持：广告均有标注，不影响内容。</p>
+   <nav class="mf-tecnicos" aria-label="技术文件"><a href="https://martinfierro.org/rss.xml">RSS</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/llms.txt">llms.txt</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/sitemap.xml">Sitemap XML</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/.well-known/security.txt">security.txt</a></nav>
   </div>
  </footer> : russian ? <footer class="site-footer editorial-footer" aria-label="Информация о сайте">
   <div class="container editorial-footer-grid">
@@ -290,6 +293,7 @@ import AvisoRecreacion from '../components/AvisoRecreacion.astro';
    <p>© {new Date().getFullYear()} MARTINFIERRO.ORG · Независимое цифровое издание · Благодарность профессору Робертино Ферро.</p>
    <p>Оригинальный текст Хосе Эрнандеса находится в общественном достоянии · Комментарии и учебные переводы на русский: MARTINFIERRO.ORG · <a href="/ru/istochniki-i-prava/">Источники</a></p>
    <p>Бесплатное чтение за счёт рекламы: объявления помечены и не влияют на содержание.</p>
+   <nav class="mf-tecnicos" aria-label="Технические файлы"><a href="https://martinfierro.org/rss.xml">RSS</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/llms.txt">llms.txt</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/sitemap.xml">Sitemap XML</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/.well-known/security.txt">security.txt</a></nav>
   </div>
  </footer> : german ? <footer class="site-footer editorial-footer" aria-label="Informationen zur Website">
   <div class="container editorial-footer-grid">
@@ -332,6 +336,7 @@ import AvisoRecreacion from '../components/AvisoRecreacion.astro';
    <p>© {new Date().getFullYear()} MARTINFIERRO.ORG · Unabhängige digitale Ausgabe · Dank an Professor Robertino Ferro.</p>
    <p>Originaltext von José Hernández, gemeinfrei · Kommentare und Studienübersetzungen auf Deutsch: MARTINFIERRO.ORG · <a href="/de/quellen-und-rechte/">Nachweise</a></p>
    <p>Kostenlos lesbar, finanziert durch Werbung: Anzeigen sind gekennzeichnet und beeinflussen die Inhalte nicht.</p>
+   <nav class="mf-tecnicos" aria-label="Technische Dateien"><a href="https://martinfierro.org/rss.xml">RSS</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/llms.txt">llms.txt</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/sitemap.xml">Sitemap XML</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/.well-known/security.txt">security.txt</a></nav>
   </div>
  </footer> : french ? <footer class="site-footer editorial-footer" aria-label="Informations sur le site">
   <div class="container editorial-footer-grid">
@@ -373,6 +378,7 @@ import AvisoRecreacion from '../components/AvisoRecreacion.astro';
    <p>© {new Date().getFullYear()} MARTINFIERRO.ORG · Édition numérique indépendante · Remerciements au professeur Robertino Ferro.</p>
    <p>Texte original de José Hernández, dans le domaine public · Commentaires et traductions d’étude en français : MARTINFIERRO.ORG · <a href="/fr/sources-et-droits/">Crédits</a></p>
    <p>Lecture gratuite financée par la publicité : les annonces sont signalées et n’influencent pas le contenu.</p>
+   <nav class="mf-tecnicos" aria-label="Fichiers techniques"><a href="https://martinfierro.org/rss.xml">RSS</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/llms.txt">llms.txt</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/sitemap.xml">Sitemap XML</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/.well-known/security.txt">security.txt</a></nav>
   </div>
  </footer> : portuguese ? <footer class="site-footer editorial-footer" aria-label="Informações do site">
   <div class="container editorial-footer-grid">
@@ -413,6 +419,7 @@ import AvisoRecreacion from '../components/AvisoRecreacion.astro';
    <p>© {new Date().getFullYear()} MARTINFIERRO.ORG · Edição digital independente · Agradecimentos ao professor Robertino Ferro.</p>
    <p>Texto original de José Hernández, em domínio público · Comentários e traduções de estudo em português: MARTINFIERRO.ORG · <a href="/pt/fontes-e-direitos/">Créditos</a></p>
    <p>Leitura gratuita financiada por publicidade: os anúncios são identificados e não influenciam o conteúdo.</p>
+   <nav class="mf-tecnicos" aria-label="Arquivos técnicos"><a href="https://martinfierro.org/rss.xml">RSS</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/llms.txt">llms.txt</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/sitemap.xml">Sitemap XML</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/.well-known/security.txt">security.txt</a></nav>
   </div>
  </footer> : italian ? <footer class="site-footer editorial-footer" aria-label="Informazioni sul sito">
   <div class="container editorial-footer-grid">
@@ -451,6 +458,7 @@ import AvisoRecreacion from '../components/AvisoRecreacion.astro';
    <p>© {new Date().getFullYear()} MARTINFIERRO.ORG · Edizione digitale indipendente · Grazie al professor Robertino Ferro.</p>
    <p>Testo originale di José Hernández e traduzione di Folco Testena, di pubblico dominio · <a href="/it/fonti-e-diritti/">Crediti e provenienza</a></p>
    <p>Lettura gratuita finanziata dalla pubblicità: gli annunci sono contrassegnati e non influiscono sui contenuti.</p>
+   <nav class="mf-tecnicos" aria-label="File tecnici"><a href="https://martinfierro.org/rss.xml">RSS</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/llms.txt">llms.txt</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/sitemap.xml">Sitemap XML</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/.well-known/security.txt">security.txt</a></nav>
   </div>
  </footer> : english ?  <footer class="site-footer editorial-footer" aria-label="Site information and footer">
   <div class="container editorial-footer-grid">
@@ -490,6 +498,7 @@ import AvisoRecreacion from '../components/AvisoRecreacion.astro';
    <p>© {new Date().getFullYear()} MARTINFIERRO.ORG · Independent digital edition · With thanks to Professor Robertino Ferro.</p>
    <p>Original text by José Hernández, in the public domain · <a href="/en/sources-and-rights/">Credits and provenance</a></p>
    <p>Free to read, funded by advertising: ads are labelled “Advertisement” and never influence the content · <a href="/en/advertising-and-affiliates/">Advertisers</a></p>
+   <nav class="mf-tecnicos" aria-label="Technical files"><a href="https://martinfierro.org/rss.xml">RSS</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/llms.txt">llms.txt</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/sitemap.xml">Sitemap XML</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/.well-known/security.txt">security.txt</a></nav>
   </div>
  </footer> :  <footer class="site-footer editorial-footer" aria-label="Pie de página institucional">
   <div class="container editorial-footer-grid">
@@ -527,6 +536,7 @@ import AvisoRecreacion from '../components/AvisoRecreacion.astro';
    <p>© {new Date().getFullYear()} MARTINFIERRO.ORG · Edición digital independiente · Gracias al profesor Robertino Ferro.</p>
    <p>Texto original de José Hernández, de dominio público · <a href="/fuentes-y-derechos/">Créditos y procedencia</a></p>
    <p>Lectura gratuita financiada con publicidad: los anuncios se rotulan «Publicidad» y no influyen en el contenido · <a href="/publicidad-y-afiliados/">Anunciantes</a></p>
+   <nav class="mf-tecnicos" aria-label="Archivos técnicos"><a href="https://martinfierro.org/rss.xml">RSS</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/llms.txt">llms.txt</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/sitemap.xml">Sitemap XML</a> <span aria-hidden="true">·</span> <a href="https://martinfierro.org/.well-known/security.txt">security.txt</a></nav>
   </div>
  </footer>}
 <AvisoRecreacion/>
