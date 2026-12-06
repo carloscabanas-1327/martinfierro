@@ -210,6 +210,8 @@ body .site-footer.editorial-footer {
  color:#f9e2cd;
  text-underline-offset:3px;
 }
+.site-footer.editorial-footer nav.mf-tecnicos{flex-basis:100%;display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:0 .35rem;color:#e9d6c2;font:500 .77rem/1.55 system-ui,sans-serif}
+.site-footer.editorial-footer nav.mf-tecnicos a{display:inline-block;padding:.6rem .2rem;font-size:.77rem;color:#f9e2cd;text-decoration:underline;text-underline-offset:3px}
 .mf-legal-page{
  width:min(850px,100%);
  margin:0 auto;
