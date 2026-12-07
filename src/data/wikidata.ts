@@ -1,7 +1,8 @@
 // Entidades de Wikidata para los datos estructurados (about/mentions con sameAs).
 // Cada número Q se verificó en wikidata.org el 2026-11-20 (wbgetentities). Nunca se adivina un Q.
 // wiki: título del artículo de Wikipedia en cada idioma, si existe.
-export type Entidad={qid:string;tipo:string;nombre:string;wiki:Partial<Record<'es'|'en'|'it'|'pt'|'fr'|'de'|'ru'|'zh'|'ja',string>>};
+// especies: título de la ficha en Wikispecies (especies vivas; verificada el 2026-12-07 para el ombú).
+export type Entidad={qid:string;tipo:string;nombre:string;wiki:Partial<Record<'es'|'en'|'it'|'pt'|'fr'|'de'|'ru'|'zh'|'ja',string>>;especies?:string};
 export const entidades={
  'jose-hernandez':{"qid": "Q377623", "tipo": "Person", "nombre": "José Hernández", "wiki": {"es": "José Hernández", "en": "José Hernández (writer)", "it": "José Hernández (scrittore)", "pt": "José Hernández", "fr": "José Hernández (poète)", "de": "José Hernández (Dichter)", "ru": "Эрнандес, Хосе", "zh": "何塞·埃尔南德斯", "ja": "ホセ・エルナンデス"}},
  'el-gaucho-martin-fierro':{"qid": "Q832330", "tipo": "Book", "nombre": "El Gaucho Martín Fierro", "wiki": {"es": "El Gaucho Martín Fierro", "en": "Martín Fierro", "it": "Martín Fierro", "pt": "Martín Fierro", "fr": "Martín Fierro", "de": "Martín Fierro", "zh": "馬丁斐野樂"}},
@@ -28,7 +29,7 @@ export const entidades={
  'hilario-ascasubi':{"qid": "Q961284", "tipo": "Person", "nombre": "Hilario Ascasubi", "wiki": {"es": "Hilario Ascasubi", "en": "Hilario Ascasubi", "it": "Hilario Ascásubi", "de": "Hilario Ascasubi", "ru": "Аскасуби, Иларио", "zh": "伊拉里奥·阿斯卡苏比"}},
  'estanislao-del-campo':{"qid": "Q559964", "tipo": "Person", "nombre": "Estanislao del Campo", "wiki": {"es": "Estanislao del Campo", "en": "Estanislao del Campo", "it": "Estanislao del Campo", "fr": "Estanislao del Campo", "de": "Estanislao del Campo", "zh": "埃斯塔尼斯劳·德尔坎波"}},
  'facon':{"qid": "Q3752584", "tipo": "Thing", "nombre": "Facón", "wiki": {"es": "Facón", "en": "Facón", "ru": "Факон (нож)"}},
- 'ombu':{"qid": "Q937654", "tipo": "Thing", "nombre": "Phytolacca dioica", "wiki": {"es": "Phytolacca dioica", "en": "Phytolacca dioica", "it": "Phytolacca dioica", "pt": "Phytolacca dioica", "fr": "Phytolacca dioica", "de": "Zweihäusige Kermesbeere", "ru": "Лаконос двудомный"}},
+ 'ombu':{"qid": "Q937654", "tipo": "Thing", "nombre": "Phytolacca dioica", "especies": "Phytolacca dioica", "wiki": {"es": "Phytolacca dioica", "en": "Phytolacca dioica", "it": "Phytolacca dioica", "pt": "Phytolacca dioica", "fr": "Phytolacca dioica", "de": "Zweihäusige Kermesbeere", "ru": "Лаконос двудомный"}},
 } satisfies Record<string,Entidad>;
 export type ClaveEntidad=keyof typeof entidades;
 // Nombres que se escriben distinto de como titula Wikipedia (orden invertido, chino tradicional).
@@ -49,6 +50,6 @@ export function nodoEntidad(clave:ClaveEntidad,idioma:string){
  const l=idioma.slice(0,2) as keyof Entidad['wiki'];
  const titulo=e.wiki[l];
  const nombre=nombresPropios[clave]?.[l]??(titulo?titulo.replace(/\s*\([^)]*\)$/,''):e.nombre);
- const sameAs=[`https://www.wikidata.org/wiki/${e.qid}`,...(titulo?[`https://${l}.wikipedia.org/wiki/${encodeURIComponent(titulo.replace(/ /g,'_'))}`]:[])];
+ const sameAs=[`https://www.wikidata.org/wiki/${e.qid}`,...(titulo?[`https://${l}.wikipedia.org/wiki/${encodeURIComponent(titulo.replace(/ /g,'_'))}`]:[]),...(e.especies?[`https://species.wikimedia.org/wiki/${encodeURIComponent(e.especies.replace(/ /g,'_'))}`]:[])];
  return {'@type':e.tipo,name:nombre,sameAs};
 }
