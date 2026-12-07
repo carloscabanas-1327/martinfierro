@@ -31,6 +31,8 @@ const FACON_EXTERNAS=[
 const OMBU_EXTERNAS=[
  {nombre:'Jardín Botánico · Universidad de Málaga, Phytolacca dioica',url:'https://jardinbotanico.uma.es/jb-45-01/'},
  {nombre:'ArgentiNat · Phytolacca dioica',url:'https://www.argentinat.org/taxa/129582-Phytolacca-dioica'},
+ {nombre:'Wikispecies · Phytolacca dioica',url:'https://species.wikimedia.org/wiki/Phytolacca_dioica'},
+ {nombre:'Wikidata · Phytolacca dioica (Q937654)',url:'https://www.wikidata.org/wiki/Q937654'},
  {nombre:'Infocampo · Ombú: el «árbol» de la pampa que en realidad es una hierba gigante (2026)',url:'https://www.infocampo.com.ar/ombu-arbol-pampa-secretos/'},
 ];
 // Versos citados (texto en español, tomado del corpus).
