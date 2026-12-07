@@ -19,6 +19,8 @@ export const pagineIt: VoceIt[] = [
  {sezione:'Rivista', titolo:'Il Giorno della Tradizione (10 novembre)', url:'/it/rivista/giorno-della-tradizione/', descrizione:'Perché l’Argentina celebra la tradizione nel giorno della nascita di Hernández.'},
  {sezione:'Rivista', titolo:'La payada: poesia cantata e improvvisata', url:'/it/rivista/payada/', descrizione:'Payadores, chitarra e contrappunto, dal canto I alla sfida con il Moreno.'},
  {sezione:'Rivista', titolo:'La pulpería', url:'/it/rivista/pulperie/', descrizione:'Emporio e luogo d’incontro della campagna rioplatense.'},
+ {sezione:'Rivista', titolo:'Il coltello e il facón nella cultura gauchesca', url:'/it/rivista/facon/', descrizione:'Strumento di lavoro, artigianato e i versi del poema che nominano il facón.'},
+ {sezione:'Rivista', titolo:'L’ombú e il paesaggio della pampa', url:'/it/rivista/ombu/', descrizione:'L’albero della pampa e il verso della Vuelta che lo nomina.'},
  {sezione:'Strumenti', titolo:'Indice del sito', url:'/it/indice/', descrizione:'Tutte le pagine dell’edizione italiana.'},
  {sezione:'Strumenti', titolo:'Cerca', url:'/it/cerca/', descrizione:'Ricerca nelle pagine e nei 7.205 versi della traduzione.'},
  {sezione:'Il progetto', titolo:'Metodo editoriale', url:'/it/metodo-editoriale/', descrizione:'Da dove vengono i testi e come sono stati controllati.'},

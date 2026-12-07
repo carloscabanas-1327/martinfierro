@@ -231,6 +231,20 @@ export const englishArticles:ReferenceItem[]=[
     "description": "mate bombilla drink",
     "kind": "article",
     "lang": "en"
+  },
+  {
+    "title": "The Gaucho Knife and Facón",
+    "url": "/en/magazine/facon/",
+    "description": "facon knife gaucho craft",
+    "kind": "article",
+    "lang": "en"
+  },
+  {
+    "title": "The Ombú and the Pampas",
+    "url": "/en/magazine/ombu/",
+    "description": "ombu tree pampas landscape",
+    "kind": "article",
+    "lang": "en"
   }
 ];
 export const cantoGuides:ReferenceItem[]=[
