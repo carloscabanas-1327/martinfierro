@@ -914,5 +914,77 @@
  "/novedades/": {
   "publicado": "2026-11-21",
   "modificado": "2026-11-21"
+ },
+ "/revista/facon/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/en/magazine/facon/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/it/rivista/facon/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/pt/revista/facon/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/fr/revue/facon/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/de/magazin/facon/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/ru/zhurnal/fakon/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/zh/zazhi/facon/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/ja/zasshi/facon/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/revista/ombu/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/en/magazine/ombu/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/it/rivista/ombu/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/pt/revista/umbu/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/fr/revue/ombu/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/de/magazin/ombu/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/ru/zhurnal/ombu/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/zh/zazhi/ombu/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
+ },
+ "/ja/zasshi/ombu/": {
+  "publicado": "2026-12-07",
+  "modificado": "2026-12-07"
  }
 }

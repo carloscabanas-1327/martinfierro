@@ -28,6 +28,8 @@ const base: Grupo[] = [
  {es:'/consejos-martin-fierro/', en:'/en/martin-fierro-advice-to-his-sons/', pt:'/pt/conselhos-de-martin-fierro/', fr:'/fr/conseils-de-martin-fierro/', de:'/de/ratschlaege-von-martin-fierro/', ru:'/ru/sovety-martina-fierro/', zh:'/zh/jiaohui/', ja:'/ja/oshie/'},
  {es:'/personajes/', en:'/en/characters/', pt:'/pt/personagens/', fr:'/fr/personnages/', de:'/de/figuren/', ru:'/ru/personazhi/', zh:'/zh/renwu/', ja:'/ja/jinbutsu/'},
  {en:'/en/magazine/yerba-mate/', pt:'/pt/revista/chimarrao/', fr:'/fr/revue/mate/', de:'/de/magazin/mate/', ru:'/ru/zhurnal/mate/', zh:'/zh/zazhi/mate/', ja:'/ja/zasshi/mate/'},
+ {es:'/revista/facon/', en:'/en/magazine/facon/', it:'/it/rivista/facon/', pt:'/pt/revista/facon/', fr:'/fr/revue/facon/', de:'/de/magazin/facon/', ru:'/ru/zhurnal/fakon/', zh:'/zh/zazhi/facon/', ja:'/ja/zasshi/facon/'},
+ {es:'/revista/ombu/', en:'/en/magazine/ombu/', it:'/it/rivista/ombu/', pt:'/pt/revista/umbu/', fr:'/fr/revue/ombu/', de:'/de/magazin/ombu/', ru:'/ru/zhurnal/ombu/', zh:'/zh/zazhi/ombu/', ja:'/ja/zasshi/ombu/'},
  ...Array.from({length:13},(_,i)=>({en:`/en/students/canto-${i+1}/`, pt:`/pt/estudantes/ida/${i+1}/`, fr:`/fr/etudiants/aller/${i+1}/`, de:`/de/studierende/ida/${i+1}/`, ru:`/ru/studentam/ida/${i+1}/`, zh:`/zh/xuesheng/ida/${i+1}/`, ja:`/ja/gakusei/ida/${i+1}/`})),
  ...Array.from({length:33},(_,i)=>({en:`/en/students/vuelta-canto-${i+1}/`, pt:`/pt/estudantes/volta/${i+1}/`, fr:`/fr/etudiants/retour/${i+1}/`, de:`/de/studierende/vuelta/${i+1}/`, ru:`/ru/studentam/vuelta/${i+1}/`, zh:`/zh/xuesheng/vuelta/${i+1}/`, ja:`/ja/gakusei/vuelta/${i+1}/`})),
 ];

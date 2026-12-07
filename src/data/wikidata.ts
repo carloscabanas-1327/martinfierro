@@ -27,6 +27,8 @@ export const entidades={
  'bartolome-hidalgo':{"qid": "Q809535", "tipo": "Person", "nombre": "Bartolomé Hidalgo", "wiki": {"es": "Bartolomé Hidalgo", "en": "Bartolomé Hidalgo", "it": "Bartolomé Hidalgo", "pt": "Bartolomé Hidalgo", "fr": "Bartolomé Hidalgo", "de": "Bartolomé Hidalgo", "ru": "Идальго, Бартоломе"}},
  'hilario-ascasubi':{"qid": "Q961284", "tipo": "Person", "nombre": "Hilario Ascasubi", "wiki": {"es": "Hilario Ascasubi", "en": "Hilario Ascasubi", "it": "Hilario Ascásubi", "de": "Hilario Ascasubi", "ru": "Аскасуби, Иларио", "zh": "伊拉里奥·阿斯卡苏比"}},
  'estanislao-del-campo':{"qid": "Q559964", "tipo": "Person", "nombre": "Estanislao del Campo", "wiki": {"es": "Estanislao del Campo", "en": "Estanislao del Campo", "it": "Estanislao del Campo", "fr": "Estanislao del Campo", "de": "Estanislao del Campo", "zh": "埃斯塔尼斯劳·德尔坎波"}},
+ 'facon':{"qid": "Q3752584", "tipo": "Thing", "nombre": "Facón", "wiki": {"es": "Facón", "en": "Facón", "ru": "Факон (нож)"}},
+ 'ombu':{"qid": "Q937654", "tipo": "Thing", "nombre": "Phytolacca dioica", "wiki": {"es": "Phytolacca dioica", "en": "Phytolacca dioica", "it": "Phytolacca dioica", "pt": "Phytolacca dioica", "fr": "Phytolacca dioica", "de": "Zweihäusige Kermesbeere", "ru": "Лаконос двудомный"}},
 } satisfies Record<string,Entidad>;
 export type ClaveEntidad=keyof typeof entidades;
 // Nombres que se escriben distinto de como titula Wikipedia (orden invertido, chino tradicional).
@@ -38,6 +40,8 @@ const nombresPropios:Partial<Record<ClaveEntidad,Partial<Record<string,string>>>
  'gaucho':{zh:'高乔人'},
  'payada':{ja:'パジャーダ'},
  'hilario-ascasubi':{ru:'Иларио Аскасуби'},
+ 'facon':{zh:'法孔刀',ja:'ファコン'},
+ 'ombu':{es:'Ombú (Phytolacca dioica)',en:'Ombú (Phytolacca dioica)',it:'Ombú (Phytolacca dioica)',pt:'Umbu (Phytolacca dioica)',fr:'Ombú (Phytolacca dioica)',de:'Ombú (Phytolacca dioica)',ru:'Омбу (Phytolacca dioica)',zh:'翁布树 (Phytolacca dioica)',ja:'オンブー (Phytolacca dioica)'},
 };
 // Nodo schema.org de una entidad, con el nombre del artículo de Wikipedia del idioma de la página.
 export function nodoEntidad(clave:ClaveEntidad,idioma:string){

@@ -1,0 +1,45 @@
+---
+// Artículo breve de la revista con el mismo diseño en los nueve idiomas (facón, ombú…).
+// El texto de cada idioma está en src/data/articulos-revista.ts; los versos salen del corpus.
+import Base from '../layouts/Base.astro';
+import PreguntasFrecuentes from './PreguntasFrecuentes.astro';
+import {estrofasDeCanto} from '../lib/corpus';
+import type {Articulo} from '../data/articulos-revista';
+interface Props {a:Articulo}
+const {a}=Astro.props;
+const ui={
+ es:{sumario:'En este artículo',versos:'Versos',fuentes:'Fuentes y lecturas',faq:'Preguntas frecuentes',seguir:'Seguir leyendo',estrofa:'estrofa',foto:'Fotografía'},
+ en:{sumario:'In this article',versos:'Verses',fuentes:'Sources and further reading',faq:'Frequently asked questions',seguir:'Keep reading',estrofa:'stanza',foto:'Photograph'},
+ it:{sumario:'In questo articolo',versos:'Versi',fuentes:'Fonti e letture',faq:'Domande frequenti',seguir:'Continua a leggere',estrofa:'strofa',foto:'Fotografia'},
+ pt:{sumario:'Neste artigo',versos:'Versos',fuentes:'Fontes e leituras',faq:'Perguntas frequentes',seguir:'Continue lendo',estrofa:'estrofe',foto:'Fotografia'},
+ fr:{sumario:'Dans cet article',versos:'Vers',fuentes:'Sources et lectures',faq:'Questions fréquentes',seguir:'Pour aller plus loin',estrofa:'strophe',foto:'Photographie'},
+ de:{sumario:'In diesem Artikel',versos:'Verse',fuentes:'Quellen und Lektüre',faq:'Häufige Fragen',seguir:'Weiterlesen',estrofa:'Strophe',foto:'Foto'},
+ ru:{sumario:'В этой статье',versos:'Строфы',fuentes:'Источники и литература',faq:'Частые вопросы',seguir:'Читать дальше',estrofa:'строфа',foto:'Фотография'},
+ zh:{sumario:'本文目录',versos:'诗句',fuentes:'资料与延伸阅读',faq:'常见问题',seguir:'继续阅读',estrofa:'诗节',foto:'摄影'},
+ ja:{sumario:'この記事の内容',versos:'詩句',fuentes:'出典と参考文献',faq:'よくある質問',seguir:'続けて読む',estrofa:'連',foto:'写真'},
+}[a.idioma];
+const versos=a.versos.items.map(v=>({...v,e:estrofasDeCanto(v.parte,v.canto).find(e=>e.numero===v.n)!}));
+for(const v of versos){if(!v.e)throw new Error(`Estrofa ${v.parte} ${v.canto} ${v.n} no encontrada`);}
+const ids=a.secciones.map((_,i)=>`s${i+1}`);
+---
+<Base lang={a.lang} pageType="Article" adKind="article" title={a.title} description={a.description} image={a.imagen} migas={[{label:a.revista.label,href:a.revista.href},{label:a.miga}]} faq={a.faq} sobre={a.sobre} menciona={a.menciona}>
+<article class="mf-art" lang={a.lang}>
+<header><p class="eyebrow">{a.eyebrow}</p><h1>{a.h1}</h1><p class="deck">{a.deck}</p></header>
+<figure class="mf-art-foto"><img src={a.imagen} alt={a.alt} fetchpriority="high"/><figcaption>{ui.foto}: {a.credito.texto} · {a.credito.autor} · <a href={a.credito.archivo} target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href={a.credito.licenciaUrl} target="_blank" rel="noopener noreferrer license">{a.credito.licencia}</a> · {a.credito.cambios}</figcaption></figure>
+<div class="mf-art-texto">
+<nav class="sumario" aria-label={ui.sumario}><strong>{ui.sumario}</strong>{a.secciones.map((s,i)=><a href={`#${ids[i]}`}>{s.t}</a>)}<a href="#versos">{a.versos.titulo}</a><a href="#preguntas-frecuentes">{ui.faq}</a><a href="#fuentes">{ui.fuentes}</a></nav>
+{a.secciones.map((s,i)=><>
+ <section id={ids[i]}><h2>{s.t}</h2>{s.p.map(p=><p>{p}</p>)}</section>
+ {i===a.versos.despues-1 && <section id="versos"><h2>{a.versos.titulo}</h2><p>{a.versos.intro}</p>
+  {versos.map(v=><figure class="cita"><figcaption><a href={`/leer/${v.parte}/${v.canto}/#${v.e.id}`} lang="es">{v.ref}</a> · {ui.estrofa} {v.n}</figcaption><blockquote lang="es">{v.e.versos.map(l=><span>{l.texto}</span>)}</blockquote><p>{v.comentario}</p></figure>)}
+ </section>}
+</>)}
+</div>
+<PreguntasFrecuentes preguntas={a.faq} titulo={ui.faq}/>
+<div class="mf-art-texto">
+<section id="fuentes" class="fuentes"><h2>{ui.fuentes}</h2><ul>{a.fuentes.map(f=><li><a href={f.url} {...(f.url.startsWith('http')?{target:'_blank',rel:'noopener noreferrer'}:{})}>{f.nombre}</a></li>)}</ul></section>
+<section class="seguir"><h2>{ui.seguir}</h2><ul>{a.seguir.map(l=><li><a href={l.href} lang={l.lang}>{l.t}</a></li>)}</ul></section>
+</div>
+</article>
+<style>.mf-art{max-width:1040px;margin:24px auto 85px;color:#302820}.mf-art a{color:#853d2b;text-underline-offset:4px}.mf-art .eyebrow{font:750 .71rem system-ui,sans-serif;letter-spacing:.14em;color:#934e35;text-transform:uppercase}.mf-art h1{font:600 clamp(2.3rem,5vw,4.4rem)/1.1 Georgia,serif;letter-spacing:-.03em;max-width:930px;margin:17px 0;text-wrap:balance}.mf-art .deck{font:1.25rem/1.65 Georgia,serif;max-width:78ch}.mf-art-foto{margin:32px 0 38px}.mf-art-foto img{display:block;width:100%;height:auto;border-radius:6px;background:#e6ded1}.mf-art-foto figcaption{font:.78rem/1.6 system-ui,sans-serif;color:#6c5b4a;margin-top:9px}.mf-art-texto{max-width:770px;margin:auto}.sumario{display:flex;flex-wrap:wrap;gap:11px 19px;border-block:1px solid #c8b9a7;padding:21px 0;font:.83rem system-ui,sans-serif}.sumario strong{width:100%}.mf-art-texto section{margin:44px 0}.mf-art-texto h2{font:600 clamp(1.7rem,3vw,2.4rem)/1.18 Georgia,serif;margin:0 0 18px}.mf-art-texto p,.mf-art-texto li{font:1.08rem/1.83 Georgia,serif}.mf-art-texto li{margin:10px 0}.cita{margin:26px 0;background:#f3ecdf;padding:20px 24px;border-top:2px solid #382d25}.cita figcaption{font:700 .74rem system-ui,sans-serif;letter-spacing:.06em;color:#8b4731}.cita blockquote{margin:12px 0;border-left:3px solid #ac937b;padding-left:16px}.cita blockquote span{display:block;font:1.1rem/1.65 Georgia,serif}.cita p{font-size:1rem!important;margin:0}.fuentes{background:#eee3d7;padding:25px 30px}@media(max-width:600px){.fuentes,.cita{padding:18px}}</style>
+</Base>
