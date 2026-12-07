@@ -97,7 +97,7 @@ export const facon:Record<Idioma,Articulo>={
   ]},
   faq:[
    {q:'What is a facón?',a:'A facón is a long-bladed criollo knife from the countryside of the Río de la Plata region, in Argentina, Uruguay and southern Brazil. Artisans still make them today. Collectors and knife makers do not always agree on exact sizes.'},
-   {q:'How do you pronounce facón, and where does the word come from?',a:'Say fah-KON, with the stress on the last syllable, as the written accent shows. The word comes from faca, an old Spanish and Portuguese word for a large knife, with the augmentative ending -ón.'},
+   {q:'How do you pronounce facón, and where does the word come from?',a:'Say fah-KON, with the stress on the last syllable, as the written accent shows. The word comes from faca, “knife” (in Spanish, a large knife), with the augmentative ending -ón.'},
    {q:'Why does Martín Fierro fight with a knife?',a:'In the poem, Fierro is a man pushed outside the law after years of forced service on the frontier. His knife fights in cantos VII and VIII are told in his own voice; the poem invites reflection on violence and responsibility, not a portrait of every gaucho.'},
   ],
   fuentes:[
@@ -129,7 +129,7 @@ export const facon:Record<Idioma,Articulo>={
   ]},
   faq:[
    {q:'Che cos’è un facón?',a:'È un coltello criollo a lama lunga, tipico delle campagne del Río de la Plata: Argentina, Uruguay e Brasile meridionale. Ancora oggi lo fabbricano artigiani specializzati; sulle misure esatte, però, coltellinai e collezionisti non sempre concordano.'},
-   {q:'Come si pronuncia facón?',a:'Con l’accento sull’ultima sillaba, come indica la grafia: fa-CÓN. La parola deriva da faca, antico termine per un coltello grande, con il suffisso accrescitivo -ón, simile all’italiano -one.'},
+   {q:'Come si pronuncia facón?',a:'Con l’accento sull’ultima sillaba, come indica la grafia: fa-CÓN. La parola deriva da faca, «coltello» (in spagnolo, un coltello grande), con il suffisso accrescitivo -ón, simile all’italiano -one.'},
    {q:'Dove compare il facón nel Martín Fierro?',a:'Nella prima parte, El gaucho Martín Fierro: soprattutto nei canti VII e VIII, con i due duelli, e nel canto IX, dove il coltello è l’unico amico del gaucho perseguitato.'},
   ],
   fuentes:[
@@ -193,7 +193,7 @@ export const facon:Record<Idioma,Articulo>={
   ]},
   faq:[
    {q:'Qu’est-ce qu’un facón ?',a:'C’est un couteau créole à longue lame, propre aux campagnes du Río de la Plata : Argentine, Uruguay et sud du Brésil. Des artisans en fabriquent encore aujourd’hui ; couteliers et collectionneurs ne s’accordent pas toujours sur les dimensions exactes.'},
-   {q:'Comment prononce-t-on facón ?',a:'L’accent tonique tombe sur la dernière syllabe, comme l’indique l’accent écrit : fa-CONE. Le mot vient de faca, ancien terme pour un grand couteau, avec le suffixe augmentatif -ón.'},
+   {q:'Comment prononce-t-on facón ?',a:'L’accent tonique tombe sur la dernière syllabe, comme l’indique l’accent écrit : fa-CONE. Le mot vient de faca, « couteau » (en espagnol, un grand couteau), avec le suffixe augmentatif -ón.'},
    {q:'Où le facón apparaît-il dans Martín Fierro ?',a:'Dans la première partie, El gaucho Martín Fierro : surtout aux chants VII et VIII, avec les deux duels, et au chant IX, où le couteau est le seul ami du gaucho poursuivi.'},
   ],
   fuentes:[
@@ -225,7 +225,7 @@ export const facon:Record<Idioma,Articulo>={
   ]},
   faq:[
    {q:'Was ist ein Facón?',a:'Ein kreolisches Messer mit langer Klinge aus dem ländlichen Raum am Río de la Plata, also in Argentinien, Uruguay und Südbrasilien. Kunsthandwerker stellen es bis heute her; über die genauen Maße sind sich Messermacher und Sammler nicht immer einig.'},
-   {q:'Wie spricht man Facón aus?',a:'Mit Betonung auf der letzten Silbe, wie der Akzent zeigt: fa-KÓN. Das Wort kommt von faca, einer alten Bezeichnung für ein großes Messer, mit der vergrößernden Endung -ón.'},
+   {q:'Wie spricht man Facón aus?',a:'Mit Betonung auf der letzten Silbe, wie der Akzent zeigt: fa-KÓN. Das Wort kommt von faca, »Messer« (im Spanischen ein großes Messer), mit der vergrößernden Endung -ón.'},
    {q:'Wo kommt der Facón in Martín Fierro vor?',a:'Im ersten Teil, El gaucho Martín Fierro: vor allem in den Gesängen VII und VIII mit den beiden Zweikämpfen und in Gesang IX, wo das Messer der einzige Freund des verfolgten Gaucho ist.'},
   ],
   fuentes:[
@@ -244,7 +244,7 @@ export const facon:Record<Idioma,Articulo>={
   deck:'Рабочий инструмент, изделие мастера и литературный образ: нож рассказывает больше, чем привычный стереотип.',
   revista:{label:'Журнал',href:'/ru/zhurnal/'},miga:'Факон',
   imagen:FACON_IMG,alt:'Три креольских ножа-факона разного размера с чеканными серебряными ножнами и рукоятями',
-  credito:{texto:'три креольских ножа-факона разного размера',...FACON_FOTO,cambios:'горизонтальная кадрировка оригинала'},
+  credito:{texto:'три креольских ножа-факона разного размера',...FACON_FOTO,cambios:'кадрирование оригинала по горизонтали'},
   secciones:[
    {t:'Инструмент и повседневность',p:['В сельских районах Рио-де-ла-Платы ножи использовали при приготовлении пищи и работе со скотом. Их формы и названия менялись в зависимости от места и эпохи.']},
    {t:'Что такое факон?',p:['Словом facón называют креольские ножи, связанные с длинным клинком; классификации различаются. Клинок, рукоять и ножны свидетельствуют также о материалах и мастерстве изготовителей.']},
@@ -257,7 +257,7 @@ export const facon:Record<Idioma,Articulo>={
   ]},
   faq:[
    {q:'Что такое факон?',a:'Это креольский нож с длинным клинком из сельских районов Рио-де-ла-Платы: Аргентины, Уругвая и юга Бразилии. Мастера делают такие ножи и сегодня; о точных размерах ножовщики и коллекционеры не всегда согласны.'},
-   {q:'Как произносится слово facón?',a:'С ударением на последнем слоге, как показывает знак ударения: фа-КОН. Слово происходит от faca, старого названия большого ножа, с увеличительным суффиксом -ón.'},
+   {q:'Как произносится слово facón?',a:'С ударением на последнем слоге, как показывает знак ударения: фа-КОН. Слово происходит от faca, «нож» (в испанском — большой нож), с увеличительным суффиксом -ón.'},
    {q:'Где факон появляется в «Мартине Фьерро»?',a:'В первой части, El gaucho Martín Fierro: прежде всего в песнях VII и VIII, где описаны два поединка, и в песни IX, где нож оказывается единственным другом преследуемого гаучо.'},
   ],
   fuentes:[
@@ -289,7 +289,7 @@ export const facon:Record<Idioma,Articulo>={
   ]},
   faq:[
    {q:'法孔刀是什么样的刀？',a:'法孔刀（facón）是拉普拉塔河流域乡村的一种长刃克里奥尔刀，流行于阿根廷、乌拉圭和巴西南部。今天仍有工匠制作；至于确切尺寸，制刀人和收藏者的说法并不完全一致。'},
-   {q:'“facón”这个词是什么意思？',a:'它来自西班牙语和葡萄牙语中的旧词faca（大刀），加上表示“大”的后缀-ón，重音在最后一个音节。中文常译作“法孔刀”。'},
+   {q:'“facón”这个词是什么意思？',a:'它来自faca一词（意为“刀”，在西班牙语中指大型刀），加上表示“大”的后缀-ón，重音在最后一个音节。本站中文译作“法孔刀”。'},
    {q:'法孔刀在《马丁·菲耶罗》的哪些地方出现？',a:'在第一部《高乔人马丁·菲耶罗》中：主要是描写两场决斗的第七章和第八章，以及第九章，那里刀成了被追捕的高乔人唯一的朋友。'},
   ],
   fuentes:[
@@ -321,7 +321,7 @@ export const facon:Record<Idioma,Articulo>={
   ]},
   faq:[
    {q:'ファコンとはどんなナイフですか？',a:'ラプラタ川流域、つまりアルゼンチン、ウルグアイ、ブラジル南部の農村で使われてきた、刃の長いクリオージョのナイフです。今も職人が作っていますが、正確な寸法については作り手や収集家の間でも意見が分かれます。'},
-   {q:'「ファコン」という言葉の由来は？',a:'大きなナイフを意味する古い言葉 faca に、「大きい」を表す接尾辞 -ón が付いたものです。最後の音節にアクセントがあり、ファコンと読みます。'},
+   {q:'「ファコン」という言葉の由来は？',a:'「ナイフ」（スペイン語では大型のナイフ）を意味する faca に、「大きい」を表す接尾辞 -ón が付いたものです。最後の音節にアクセントがあり、ファコンと読みます。'},
    {q:'『マルティン・フィエロ』のどこにファコンが出てきますか？',a:'第一部『ガウチョ、マルティン・フィエロ』の、二つの決闘を描く第7歌と第8歌、そして追われるガウチョにとってナイフが唯一の友となる第9歌です。'},
   ],
   fuentes:[
@@ -414,7 +414,7 @@ export const ombu:Record<Idioma,Articulo>={
   faq:[
    {q:'L’ombú è un albero o un’erba?',a:'Ha l’aspetto di un albero, con chioma enorme e tronco massiccio, ma il tronco è morbido e spugnoso, diverso dal legno duro degli alberi comuni: per questo lo si chiama anche erba gigante. Ogni nome mette in luce un carattere diverso.'},
    {q:'Dove compare l’ombú nel Martín Fierro?',a:'Nella Vuelta, canto X, strofa 650: dopo la fuga con la prigioniera, Fierro dice che finalmente raggiunsero «la tierra en donde crece el ombú», la terra dove cresce l’ombú.'},
-   {q:'Si può vedere un ombú in Italia?',a:'Sì: la Phytolacca dioica si coltiva come pianta ornamentale nei giardini dal clima mite del Mediterraneo. Chi la incontra in un parco riconosce subito il tronco largo alla base.'},
+   {q:'Si può vedere un ombú in Europa?',a:'Sì: la Phytolacca dioica si coltiva come pianta ornamentale nei giardini dal clima mite del Mediterraneo, per esempio nell’orto botanico di Málaga, in Spagna. Chi la incontra in un parco riconosce subito il tronco largo alla base.'},
   ],
   fuentes:[
    {nombre:'José Hernández · La vuelta de Martín Fierro, canto X (in spagnolo)',url:'/leer/vuelta/10/'},
@@ -470,7 +470,7 @@ export const ombu:Record<Idioma,Articulo>={
   faq:[
    {q:'L’ombú est-il un arbre ?',a:'Il en a l’allure, avec une couronne immense et un tronc massif, mais son tronc est tendre et spongieux, très différent du bois dur des arbres ordinaires : d’où son surnom d’herbe géante.'},
    {q:'Où l’ombú apparaît-il dans Martín Fierro ?',a:'Dans La vuelta, chant X, strophe 650 : après sa fuite avec la captive, Fierro dit qu’ils foulèrent enfin « la tierra en donde crece el ombú », la terre où pousse l’ombú.'},
-   {q:'Peut-on voir des ombús en Europe ?',a:'Oui : Phytolacca dioica est cultivé comme arbre d’ornement dans les jardins au climat doux du pourtour méditerranéen, notamment en Espagne et au Portugal. On le reconnaît à la base très large de son tronc.'},
+   {q:'Peut-on voir des ombús en Europe ?',a:'Oui : Phytolacca dioica est cultivé comme arbre d’ornement dans les jardins au climat doux du pourtour méditerranéen, par exemple en Espagne. On le reconnaît à la base très large de son tronc.'},
   ],
   fuentes:[
    {nombre:'José Hernández · La vuelta de Martín Fierro, chant X (en espagnol)',url:'/leer/vuelta/10/'},
@@ -498,7 +498,7 @@ export const ombu:Record<Idioma,Articulo>={
   faq:[
    {q:'Ist der Ombú ein Baum?',a:'Er sieht so aus, mit riesiger Krone und mächtigem Stamm. Doch der Stamm ist weich und schwammig, ganz anders als das harte Holz gewöhnlicher Bäume; deshalb wird er oft Riesenkraut genannt. Auf Deutsch heißt die Art auch Zweihäusige Kermesbeere.'},
    {q:'Wo kommt der Ombú in Martín Fierro vor?',a:'In La vuelta, Gesang X, Strophe 650: Nach der Flucht mit der Gefangenen sagt Fierro, dass sie endlich »la tierra en donde crece el ombú« betraten, das Land, in dem der Ombú wächst.'},
-   {q:'Kann man Ombús in Europa sehen?',a:'Ja: Phytolacca dioica wird in Gärten mit mildem Mittelmeerklima als Zierbaum gepflanzt, etwa in Spanien und Portugal. Man erkennt ihn an der sehr breiten Stammbasis.'},
+   {q:'Kann man Ombús in Europa sehen?',a:'Ja: Phytolacca dioica wird in Gärten mit mildem Mittelmeerklima als Zierbaum gepflanzt, etwa in Spanien. Man erkennt ihn an der sehr breiten Stammbasis.'},
   ],
   fuentes:[
    {nombre:'José Hernández · La vuelta de Martín Fierro, Gesang X (spanisch)',url:'/leer/vuelta/10/'},
@@ -514,17 +514,17 @@ export const ombu:Record<Idioma,Articulo>={
   deck:'Широкая крона, ориентир и культурный образ сельского мира Рио-де-ла-Платы.',
   revista:{label:'Журнал',href:'/ru/zhurnal/'},miga:'Омбу',
   imagen:OMBU_IMG,alt:'Омбу с широкой кроной и толстым стволом на площади Барранкас-де-Бельграно в Буэнос-Айресе',
-  credito:{texto:'омбу в Барранкас-де-Бельграно, Буэнос-Айрес',...OMBU_FOTO,licencia:'общественное достояние',cambios:'горизонтальная кадрировка оригинала'},
+  credito:{texto:'омбу в Барранкас-де-Бельграно, Буэнос-Айрес',...OMBU_FOTO,licencia:'общественное достояние',cambios:'кадрирование оригинала по горизонтали'},
   secciones:[
    {t:'Необычное растение',p:['Омбу, Phytolacca dioica, относится к семейству Phytolaccaceae. Ботанический сад Университета Малаги описывает его как дерево с широкой кроной и утолщённым основанием ствола. Мужские и женские цветки находятся на разных растениях.']},
    {t:'Дерево или гигантская трава?',p:['Мягкость тканей и особое строение ствола объясняют выражение «гигантская трава»; по внешней форме растение также называют деревом. Лучше пояснить признаки, чем выбирать категоричный лозунг.']},
    {t:'Тень и память',p:['Крона даёт тень и может служить ориентиром на открытой местности. В культурных образах одинокий омбу иногда связывают с отдыхом или простором, но сельские ландшафты были разнообразны. На фотографии городской экземпляр в Буэнос-Айресе, а не исторический вид пампы.']},
   ],
   versos:{titulo:'Омбу в «Мартине Фьерро»',despues:3,intro:'Омбу появляется во второй части поэмы, La vuelta de Martín Fierro (1879). В песни X Фьерро рассказывает о побеге из индейских стойбищ вместе с пленницей, которую он только что освободил: дни голода, страха и тайных переходов, пока они не увидели горную гряду и снова не ступили на знакомую землю.',items:[
-   {...V650,ref:'La vuelta de Martín Fierro, песнь X',comentario:'Дерево не описано: достаточно его назвать. «Земля, где растёт омбу», это родная земля по другую сторону границы, и дерево становится знаком возвращения. Это поэтический образ, а не ботанический факт, и он помогает понять, почему омбу стал символом пампы.'},
+   {...V650,ref:'La vuelta de Martín Fierro, песнь X',comentario:'Дерево не описано: достаточно его назвать. «Земля, где растёт омбу», — это родная земля по другую сторону границы, и дерево становится знаком возвращения. Это поэтический образ, а не ботанический факт, и он помогает понять, почему омбу стал символом пампы.'},
   ]},
   faq:[
-   {q:'Омбу это дерево?',a:'Выглядит как дерево: огромная крона и мощный ствол. Но ствол мягкий и губчатый, совсем не похожий на твёрдую древесину обычных деревьев, поэтому омбу часто называют гигантской травой. По-русски вид называют лаконосом двудомным.'},
+   {q:'Омбу — это дерево?',a:'Выглядит как дерево: огромная крона и мощный ствол. Но ствол мягкий и губчатый, совсем не похожий на твёрдую древесину обычных деревьев, поэтому омбу часто называют гигантской травой. По-русски вид называют лаконосом двудомным.'},
    {q:'Где омбу упоминается в «Мартине Фьерро»?',a:'Во второй части, La vuelta, песнь X, строфа 650: после побега с пленницей Фьерро говорит, что они наконец ступили на «la tierra en donde crece el ombú», землю, где растёт омбу.'},
    {q:'Почему омбу считают символом пампы?',a:'На ровной открытой равнине его широкая крона даёт тень и видна издалека, поэтому дерево служило ориентиром. Писатели и художники сделали его образом отдыха, простора и одиночества, хотя ландшафты пампы никогда не были одинаковыми.'},
   ],
