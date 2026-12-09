@@ -44,7 +44,9 @@ for(const file of files){
  if((urlPath==='/ja/'||urlPath.startsWith('/ja/'))&&lang!=='ja-JP')errors.push({urlPath,issue:'Japanese route missing ja-JP language',lang});
  const alternates=[...html.matchAll(/<link\s+rel=["']alternate["']\s+hreflang=["']([^"']+)["']\s+href=["']([^"']+)["']/gi)].map(m=>({hreflang:m[1],href:m[2]}));
  const imagen=(html.match(/<meta\s+property=["']og:image["']\s+content=["']([^"']+)/i)||[])[1];
- pages.set(urlPath,{lang,alternates,imagen:imagen&&imagen.startsWith('https://')?imagen.replaceAll('&amp;','&'):null});
+ const lastmod=(html.match(/"dateModified":"(\d{4}-\d{2}-\d{2})/)||[])[1];
+ if(!lastmod)errors.push({urlPath,issue:'missing dateModified (sitemap lastmod)'});
+ pages.set(urlPath,{lang,alternates,lastmod,imagen:imagen&&imagen.startsWith('https://')?imagen.replaceAll('&amp;','&'):null});
  locations.push(expected);
 }
 // hreflang: cada destino debe existir, ser indexable, tener ese idioma y devolver el enlace.
@@ -65,9 +67,27 @@ for(const [urlPath,{alternates}] of pages){
  }
 }
 if(errors.length){console.error('Invalid canonical, page language or hreflang',errors.slice(0,20));process.exit(1)}
-locations.sort((a,b)=>a.localeCompare(b,'en'));
-const entry=u=>{const info=pages.get(u.slice(origin.length))||{};const alts=info.alternates||[];const img=info.imagen?`<image:image><image:loc>${esc(info.imagen)}</image:loc></image:image>`:'';return `  <url><loc>${esc(u)}</loc>${alts.map(a=>`<xhtml:link rel="alternate" hreflang="${esc(a.hreflang)}" href="${esc(a.href)}"/>`).join('')}${img}</url>`};
-const sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+locations.map(entry).join('\n')+'\n</urlset>\n';
-await writeFile(path.join(root,'sitemap.xml'),sitemap,'utf8');
+// Sitemap ordenado: /sitemap.xml es un índice que apunta a un sitemap por idioma
+// (/sitemap-es.xml, /sitemap-en.xml...). En cada uno, la portada del idioma va primero y
+// el resto en orden de ruta con números naturales (canto-2 antes que canto-10).
+// Cada URL lleva lastmod (dateModified del JSON-LD), sus hreflang y su imagen.
+const idiomas=['es','en','it','pt','fr','de','ru','zh','ja'];
+const idiomaDe=u=>{const p=u.slice(origin.length).split('/')[1];return idiomas.includes(p)&&p!=='es'?p:'es'};
+const orden=(a,b)=>{const x=a.split('/'),y=b.split('/');for(let i=0;i<Math.min(x.length,y.length);i++){const c=x[i].localeCompare(y[i],'en',{numeric:true});if(c)return c}return x.length-y.length};
+locations.sort(orden);
+const entry=u=>{const info=pages.get(u.slice(origin.length))||{};const alts=info.alternates||[];const img=info.imagen?`<image:image><image:loc>${esc(info.imagen)}</image:loc></image:image>`:'';return `  <url><loc>${esc(u)}</loc><lastmod>${info.lastmod}</lastmod>${alts.map(a=>`<xhtml:link rel="alternate" hreflang="${esc(a.hreflang)}" href="${esc(a.href)}"/>`).join('')}${img}</url>`};
+const cabecera='<?xml version="1.0" encoding="UTF-8"?>\n';
+const indice=[];
+for(const idioma of idiomas){
+ const urls=locations.filter(u=>idiomaDe(u)===idioma);
+ if(!urls.length)continue;
+ const portada=idioma==='es'?origin+'/':origin+'/'+idioma+'/';
+ urls.sort((a,b)=>(b===portada)-(a===portada)||orden(a,b));
+ const nombre=`sitemap-${idioma}.xml`;
+ await writeFile(path.join(root,nombre),cabecera+'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+urls.map(entry).join('\n')+'\n</urlset>\n','utf8');
+ const ultima=urls.map(u=>pages.get(u.slice(origin.length)).lastmod).sort().at(-1);
+ indice.push(`  <sitemap><loc>${origin}/${nombre}</loc><lastmod>${ultima}</lastmod></sitemap>`);
+}
+await writeFile(path.join(root,'sitemap.xml'),cabecera+'<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+indice.join('\n')+'\n</sitemapindex>\n','utf8');
 await writeFile(path.join(root,'robots.txt'),`User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`,'utf8');
-console.log(`SEO OK: ${locations.length} indexable URLs, canonical and language verified; ${hreflangLinks} hreflang links reciprocal; sitemap.xml and robots.txt generated.`);
+console.log(`SEO OK: ${locations.length} indexable URLs, canonical and language verified; ${hreflangLinks} hreflang links reciprocal; sitemap.xml (index of ${indice.length} language sitemaps) and robots.txt generated.`);
