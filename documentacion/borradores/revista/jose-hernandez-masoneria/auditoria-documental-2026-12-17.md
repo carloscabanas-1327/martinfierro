@@ -46,3 +46,12 @@ Los siguientes PDF completos estaban preservados en la investigación previa. Se
 ## Próximo paso
 
 Preparar y enviar únicamente con autorización del propietario las peticiones a los archivos (véase `solicitudes-archivisticas.md`). No se enviaron mensajes ni se encargaron copias pagas. No se comprobó el acceso a los originales faltantes; no declarar resuelta la iniciación. Registrar cada respuesta, copia y permiso junto a la signatura y volcado de metadatos. Mantener PR en borrador, sin merge, hasta revisión documental y editorial independiente.
+
+
+## Cotejo de informes adicionales y Arena v2
+
+Véanse [los informes archivados](informes-recibidos-tanda-06.md) y la [matriz A/B/C](matriz-evidencia-ABC.md). Se confirma la reseña de Rainero, 264 pp. y descripción de apéndice, no su paginación 323–335 ni sus supuestas transcripciones. Se obtuvo pista precisa de Angelina 2022 p. 65 n. 69 → Rainero p. 74 (Roselli 1867–1868); no fija sucesión de autoridades. Ludmer p. 96 confirma la datación marzo 1858 para el vínculo laboral con Puig; no confirma firma en AR ANH RLJ-3. La ficha de Misiones confirma requisito de autorización de descarga. En la estrofa 1188, la alusión explícita es a la edad de Cristo; lectura alternativa documentada de Amaro Villanueva, pp. 196–198, por el envido. Se registró carta de 7 de abril de 1865 en Nogoyá, previamente preservada en tanda 03. No se obtuvieron las actas, diploma original, anuario ni los libros completos faltantes. No equiparar logias ni presentar filiación o grados exactos como cotejados.
+
+## Tanda de Internet Archive
+
+[Nuevo rastreo](rastreo-internet-archive-tanda-06.md): referencia contemporánea visualmente cotejada a la edición 1881–1882 del anuario de M. Escobar; no se obtuvo 1880–1881. Se localizó cuadro de logias en Almanaque masónico 1875 ANH. Se añadió conflicto de la propia Gran Logia 2012 con diploma BN 1864. No se acredita que Asilo del Litoral conserve hoy sus actas; solicitar derivación a logia o sucesora.

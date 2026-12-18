@@ -55,3 +55,10 @@ Trazabilidad interna: el registro íntegro de Keyword Planner se conserva en el 
 - Lectura exhaustiva del corpus de prensa no realizada; no hacer afirmaciones negativas absolutas.
 - No está comprobado el contenido del reel de Instagram que dio origen a la investigación; el manuscrito no depende de ese reel.
 - Pendientes previos a publicación: revisión independiente, verificación final de hipervínculos y permisos de imagen, adaptación a Astro, revisión inglesa conforme normativa del proyecto y validación del PR. Ninguna autorización de publicación inferida.
+
+
+## Complemento al corte
+
+Se incorporó [matriz de evidencia](matriz-evidencia-ABC.md), [informes nuevos](informes-recibidos-tanda-06.md) y rastreo archivístico. El borrador sigue EN EDICIÓN; los cargos de Corrientes y fecha/logia de iniciación permanecen pendientes de actas. No se envió correspondencia.
+
+- Nuevo respaldo: [Anuario bibliográfico de 1881](rastreo-internet-archive-tanda-06.md), entrada 546 del volumen 1881–1882 de Escobar; Almanaque 1875 ANH. No resolver artificialmente la cronología.
