@@ -1,0 +1,57 @@
+# Ficha editorial — José Hernández y la masonería
+
+**MARTINFIERRO.ORG · Revista / Autor y época · 17 de diciembre de 2026**
+
+Estado: BORRADOR REDACTADO — revisión documental y editorial pendiente. Manuscrito archivado en un PR en borrador; no incorporado a la web ni publicado.
+
+## Propuesta SEO
+
+- H1: José Hernández y la masonería: documentos, logias y huellas en el Martín Fierro.
+- Title: ¿Fue José Hernández masón? Documentos y Martín Fierro.
+- Meta description: Un diploma de 1864 y fuentes históricas permiten reconstruir la relación de José Hernández con la masonería y examinar sus posibles huellas en el Martín Fierro.
+- Slug propuesto: /revista/jose-hernandez-masoneria/
+- Intención: informativa, histórica y literaria.
+- Keyword principal: jose hernandez mason (ortografía natural en el texto).
+- Keywords secundarias: José Hernández y la masonería, Martín Fierro y la masonería, logia Asilo del Litoral, Constante Unión, simbolismo masónico.
+
+## Keyword Planner: consulta previa a la redacción
+
+Consulta realizada a Google Ads mediante el worker ANUNCIANTES: Argentina, español, 16 meses, modo ideas, 14 semillas y 15 filas. Solicitada y recibida antes de redactar (17/12/2026 hora argentina, 18/12/2026 UTC). 
+
+| Consulta | Búsquedas promedio mensuales |
+| --- | ---: |
+| jose hernandez mason | 10 |
+| jose hernandez masoneria | Sin dato |
+| josé hernández masón | Sin dato |
+| martin fierro masoneria | Sin dato |
+| martín fierro masón | Sin dato |
+| jose hernandez logia masonica | Sin dato |
+| masoneria martin fierro | Sin dato |
+| masonería argentina josé hernández | Sin dato |
+| jose hernandez y la masoneria | Sin dato |
+| simbolismo masonico martin fierro | Sin dato |
+| martin fierro simbologia masonica | Sin dato |
+| logia asilo del litoral | Sin dato |
+| logia constante union corrientes | Sin dato |
+| jose hernandez espiritismo | Sin dato |
+
+La fila adicional sugerida «jose gregorio hernandez espiritismo» (0 búsquedas mensuales) pertenece a otra persona: descartada. No sumar variantes ni asimilar valores vacíos a cero. La competencia publicitaria LOW de la keyword medida no equivale a dificultad SEO.
+
+Trazabilidad interna: el registro íntegro de Keyword Planner se conserva en el repositorio privado de consultas; solicitarlo al responsable editorial si se requiere auditar el resultado.
+
+## Integración editorial propuesta
+
+- Tipo de nota: cultural-documental. Rótulo: Autor y época.
+- Enlaces internos: la biografía de José Hernández, el archivo documental, la biblioteca crítica, La vuelta (cantos 32 y 33). Los enlaces al lector ya están insertados en el manuscrito. Verificar las rutas reales de las demás secciones en la rama antes de integrar.
+- Tarjetas internas: al cierre de las secciones sobre el diploma, la lectura literaria y la crítica, según Orden Maestra de Tarjetas; solo a contenidos existentes y pertinentes. No duplicar el texto de la tarjeta ni crear enlaces ficticios.
+- Imagen principal: preferencia por fotografía documental auténtica del diploma de 1864, previa autorización de reutilización o comprobación de una licencia aplicable. Fuente: catálogo BNMM Vidas de Hernández, p. 40; original atribuido al Archivo Histórico de la Gran Logia. No recortar el documento de manera engañosa, no generar ni alterar un facsímil. Si no se obtiene autorización, usar una imagen editorial original alusiva, identificada explícitamente como recreación, sin fabricar documentos o rasgos personales. Preparar las versiones hero y tarjeta WebP conforme directivas del proyecto.
+- Bilingüismo: español preparado; decidir y preparar versión inglesa de calidad equivalente antes de completar el itinerario bilingüe, sin usar hreflang hacia contenido inexistente.
+- Schema y canonical: configurar durante integración Astro con las convenciones reales del sitio y su fecha/autor editorial verificables. No inventar autor, fecha de publicación ni licencias.
+
+## Control documental y traspaso
+
+- Revisar las cinco tandas conservadas y, en especial, la reproducción del diploma frente a su epígrafe.
+- Confirmar exactitud de fechas de iniciación, grados, cargos y logias solo si se obtienen los registros originales. Conservar las discrepancias si no se resuelven.
+- Lectura exhaustiva del corpus de prensa no realizada; no hacer afirmaciones negativas absolutas.
+- No está comprobado el contenido del reel de Instagram que dio origen a la investigación; el manuscrito no depende de ese reel.
+- Pendientes previos a publicación: revisión independiente, verificación final de hipervínculos y permisos de imagen, adaptación a Astro, revisión inglesa conforme normativa del proyecto y validación del PR. Ninguna autorización de publicación inferida.
