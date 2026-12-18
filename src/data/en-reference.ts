@@ -245,6 +245,13 @@ export const englishArticles:ReferenceItem[]=[
     "description": "ombu tree pampas landscape",
     "kind": "article",
     "lang": "en"
+  },
+  {
+    "title": "José Hernández and Freemasonry",
+    "url": "/en/magazine/jose-hernandez-freemasonry/",
+    "description": "Hernández Freemasonry lodges documents diploma 1864",
+    "kind": "article",
+    "lang": "en"
   }
 ];
 export const cantoGuides:ReferenceItem[]=[

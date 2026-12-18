@@ -61,10 +61,7 @@ python3 - <<'PY'
 import json
 from pathlib import Path
 report=json.loads(Path('auditoria-grafo-es.json').read_text())
-# Borrador sin publicar (noindex, sin enlaces desde el sitio hasta que Carlos autorice): no se exige alcanzable.
-borradores={'/revista/jose-hernandez-masoneria/'}
-sin_llegar=[u for u in report['unreachable_from_home'] if u not in borradores]
-assert not sin_llegar,sin_llegar
+assert not report['unreachable_from_home'],report['unreachable_from_home']
 assert not report['internal_links_unresolved'],report['internal_links_unresolved']
 html=Path('dist/index.html').read_text()
 assert '/buscar-documentos/' in html

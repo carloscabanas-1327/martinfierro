@@ -1,6 +1,6 @@
-# José Hernández and Freemasonry: Documents, Lodges and Traces in the Martín Fierro
+# José Hernández and Freemasonry: Documents, Lodges and Traces in Martín Fierro
 
-*A diploma from 1864, testimonies about his activity in Paraná and Corrientes, and the different readings of his poem allow us to reconstruct a little-known side of the author of the Martín Fierro. What do the documents prove, and what remains to be investigated?*
+*A diploma from 1864, testimonies about his activity in Paraná and Corrientes, and the different readings of his poem allow us to reconstruct a little-known side of the author of Martín Fierro. What do the documents prove, and what remains to be investigated?*
 
 > **Editorial note (draft, not for publication).** English version of `jose-hernandez-y-la-masoneria.md`, prepared 18 December 2026. It follows the Spanish text, including its caveats. Verse quotations keep the Spanish original, followed by a literal English rendering made for this article (not a published translation). Titles of Spanish-language sources are kept in the original, with a gloss where needed.
 
@@ -10,7 +10,7 @@ Yes. The historical documentation available supports the view that José Hernán
 
 This piece gives material support to a biographical claim that for decades circulated with varying degrees of precision. It does not, however, settle every question by itself: when Hernández was initiated, what his first affiliations were, what offices he held at each stage, and how that experience may have influenced his literary work.
 
-The distinction matters. A documented membership does not automatically turn every verse of the *Martín Fierro* into a Masonic allusion.
+The distinction matters. A documented membership does not automatically turn every verse of *Martín Fierro* into a Masonic allusion.
 
 ## The 1864 diploma: the document that changes the chronology
 
@@ -74,7 +74,7 @@ Reconstructing this stage requires examining the official bulletins and the minu
 | 1879–1881 | Obediencia a la Ley according to Cervantes; Caridad according to the BN; Hijos de la Caridad 47 according to *Hiram Abif*. | Three different attributions; yearbook and rolls awaiting examination. |
 | 1880–1886 | Senior offices and final attribution of the 32nd degree. | Secondary institutional sources; Masonic records pending. |
 
-## Are there Masonic messages in the Martín Fierro?
+## Are there Masonic messages in Martín Fierro?
 
 The question does not end with biography. One of the reasons this relationship is investigated is the presence of ideas of union, brotherhood, solidarity and moral conduct in the poem.
 
