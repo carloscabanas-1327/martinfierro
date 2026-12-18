@@ -2,7 +2,7 @@
 
 **MARTINFIERRO.ORG · Revista / Autor y época · 17 de diciembre de 2026**
 
-Estado: BORRADOR REDACTADO — revisión documental y editorial pendiente. Manuscrito archivado en un PR en borrador; no incorporado a la web ni publicado.
+Estado: BORRADOR REVISADO — auditoría documental complementaria incorporada; originales y revisión independiente aún pendientes. Manuscrito archivado en un PR en borrador; no incorporado a la web ni publicado.
 
 ## Propuesta SEO
 
@@ -50,7 +50,7 @@ Trazabilidad interna: el registro íntegro de Keyword Planner se conserva en el 
 
 ## Control documental y traspaso
 
-- Revisar las cinco tandas conservadas y, en especial, la reproducción del diploma frente a su epígrafe.
+- Se cotejaron de nuevo el epígrafe y las dos mitades del diploma (BN pp. 40–41), Ludmer p. 96, Bonaudo, Alvarez Rus, Barcia y ambas estrofas. Véase [auditoría documental complementaria](auditoria-documental-2026-12-17.md), [informes recibidos](informes-de-verificacion-recibidos.md) y [solicitudes archivísticas](solicitudes-archivisticas.md).
 - Confirmar exactitud de fechas de iniciación, grados, cargos y logias solo si se obtienen los registros originales. Conservar las discrepancias si no se resuelven.
 - Lectura exhaustiva del corpus de prensa no realizada; no hacer afirmaciones negativas absolutas.
 - No está comprobado el contenido del reel de Instagram que dio origen a la investigación; el manuscrito no depende de ese reel.
