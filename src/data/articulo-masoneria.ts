@@ -18,6 +18,16 @@ export const masoneria:Record<'es'|'en',Articulo>={
   "href": "/revista/"
  },
  "miga": "Hernández y la masonería",
+ "imagen": "https://upload.wikimedia.org/wikipedia/commons/d/de/Jos%C3%A9_Hern%C3%A1ndez.jpg",
+ "alt": "Retrato fotográfico histórico de José Hernández, hacia 1875",
+ "credito": {
+  "texto": "retrato histórico de José Hernández, hacia 1875",
+  "autor": "fotógrafo desconocido",
+  "archivo": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Hern%C3%A1ndez.jpg",
+  "licencia": "dominio público",
+  "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Hern%C3%A1ndez.jpg",
+  "cambios": "sin cambios"
+ },
  "noindex": true,
  "html": true,
  "aviso": "Borrador en revisión documental: esta página todavía no está publicada ni abierta a buscadores.",
@@ -309,6 +319,16 @@ export const masoneria:Record<'es'|'en',Articulo>={
   "href": "/en/magazine/"
  },
  "miga": "Hernández and Freemasonry",
+ "imagen": "https://upload.wikimedia.org/wikipedia/commons/d/de/Jos%C3%A9_Hern%C3%A1ndez.jpg",
+ "alt": "Historical photographic portrait of José Hernández, c. 1875",
+ "credito": {
+  "texto": "historical portrait of José Hernández, c. 1875",
+  "autor": "photographer unknown",
+  "archivo": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Hern%C3%A1ndez.jpg",
+  "licencia": "public domain",
+  "licenciaUrl": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Hern%C3%A1ndez.jpg",
+  "cambios": "unaltered"
+ },
  "noindex": true,
  "html": true,
  "aviso": "Draft under documentary review: this page is not yet published or open to search engines.",
