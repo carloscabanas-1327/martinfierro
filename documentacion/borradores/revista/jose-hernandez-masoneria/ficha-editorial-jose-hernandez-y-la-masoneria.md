@@ -45,7 +45,7 @@ Trazabilidad interna: el registro íntegro de Keyword Planner se conserva en el 
 - Enlaces internos: la biografía de José Hernández, el archivo documental, la biblioteca crítica, La vuelta (cantos 32 y 33). Los enlaces al lector ya están insertados en el manuscrito. Verificar las rutas reales de las demás secciones en la rama antes de integrar.
 - Tarjetas internas: al cierre de las secciones sobre el diploma, la lectura literaria y la crítica, según Orden Maestra de Tarjetas; solo a contenidos existentes y pertinentes. No duplicar el texto de la tarjeta ni crear enlaces ficticios.
 - Imagen principal: preferencia por fotografía documental auténtica del diploma de 1864, previa autorización de reutilización o comprobación de una licencia aplicable. Fuente: catálogo BNMM Vidas de Hernández, p. 40; original atribuido al Archivo Histórico de la Gran Logia. No recortar el documento de manera engañosa, no generar ni alterar un facsímil. Si no se obtiene autorización, usar una imagen editorial original alusiva, identificada explícitamente como recreación, sin fabricar documentos o rasgos personales. Preparar las versiones hero y tarjeta WebP conforme directivas del proyecto.
-- Bilingüismo: español preparado; decidir y preparar versión inglesa de calidad equivalente antes de completar el itinerario bilingüe, sin usar hreflang hacia contenido inexistente.
+- Bilingüismo: español preparado; versión inglesa redactada el 18/12/2026 en `jose-hernandez-and-freemasonry.md` (borrador, misma estructura y salvedades; versos en español con traducción literal propia). Falta revisión de la versión inglesa por una segunda lectura y definir slug inglés (propuesta: /en/magazine/jose-hernandez-freemasonry/) al integrar; sin hreflang hacia contenido inexistente.
 - Schema y canonical: configurar durante integración Astro con las convenciones reales del sitio y su fecha/autor editorial verificables. No inventar autor, fecha de publicación ni licencias.
 
 ## Control documental y traspaso
@@ -62,3 +62,5 @@ Trazabilidad interna: el registro íntegro de Keyword Planner se conserva en el 
 Se incorporó [matriz de evidencia](matriz-evidencia-ABC.md), [informes nuevos](informes-recibidos-tanda-06.md) y rastreo archivístico. El borrador sigue EN EDICIÓN; los cargos de Corrientes y fecha/logia de iniciación permanecen pendientes de actas. No se envió correspondencia.
 
 - Nuevo respaldo: [Anuario bibliográfico de 1881](rastreo-internet-archive-tanda-06.md), entrada 546 del volumen 1881–1882 de Escobar; Almanaque 1875 ANH. No resolver artificialmente la cronología.
+
+- 18/12/2026: ajustado el manuscrito en español (Almanaque 1875 con años de instalación y salvedad; Escobar 1881–1882 con grado, extensión y límite de lo que prueba; pendientes) y redactada la versión inglesa. Siguen sin comprobar la tabla del Almanaque en el PDF original (no abrió) ni el ejemplar 1880–1881.
