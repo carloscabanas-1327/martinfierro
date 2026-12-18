@@ -13,6 +13,8 @@ export type Articulo={
  credito?:{texto:string;autor:string;archivo:string;licencia:string;licenciaUrl:string;cambios:string};
  // Opcionales (artículo documental de Hernández y la masonería): página sin indexar, párrafos con enlaces (HTML propio) y aviso de borrador.
  noindex?:boolean; html?:boolean; aviso?:string;
+ // Respuesta breve y visible a la pregunta del título (con enlace a la fuente) bajo el subtítulo.
+ respuesta?:{q:string;a:string;enlace:{t:string;href:string}};
  secciones:{t:string;p:string[];tabla?:{cabeceras:string[];filas:string[][]}}[];
  versos:{titulo:string;intro:string;despues:number;items:{parte:'ida'|'vuelta';canto:number;n:number;ref:string;comentario:string}[]};
  faq:{q:string;a:string}[];

@@ -6,6 +6,7 @@ import type {Articulo} from './articulos-revista';
 export const masoneria:Record<Articulo['idioma'],Articulo>={
  es:{
  "idioma": "es",
+ "respuesta": {"q": "¿Era José Hernández masón?", "a": "Sí. Un diploma de Maestro Masón de la logia Asilo del Litoral, datado en 1864, lo documenta como miembro de la masonería argentina. Lo que no está probado es cuándo ni dónde se inició.", "enlace": {"t": "Ver el diploma en el catálogo de la Biblioteca Nacional (p. 40)", "href": "https://www.bn.gov.ar/micrositios/admin_assets/issues/files/c4d36eab1cb0e175330920432908012b.pdf#page=40"}},
  "lang": "es-AR",
  "ruta": "/revista/jose-hernandez-masoneria/",
  "title": "¿Fue José Hernández masón? Documentos y Martín Fierro",
@@ -305,6 +306,7 @@ export const masoneria:Record<Articulo['idioma'],Articulo>={
 },
  en:{
  "idioma": "en",
+ "respuesta": {"q": "Was José Hernández a Freemason?", "a": "Yes. A Master Mason diploma of the Asilo del Litoral lodge, dated 1864, documents him as a member of Argentine Freemasonry. What is not proved is when or where he was initiated.", "enlace": {"t": "See the diploma in the National Library catalogue (p. 40)", "href": "https://www.bn.gov.ar/micrositios/admin_assets/issues/files/c4d36eab1cb0e175330920432908012b.pdf#page=40"}},
  "lang": "en-US",
  "ruta": "/en/magazine/jose-hernandez-freemasonry/",
  "title": "Was José Hernández a Freemason? Documents and Martín Fierro",
@@ -604,6 +606,7 @@ export const masoneria:Record<Articulo['idioma'],Articulo>={
 },
  it:{
  "idioma": "it",
+ "respuesta": {"q": "José Hernández era massone?", "a": "Sì. Un diploma di Maestro Muratore della loggia Asilo del Litoral, datato 1864, lo documenta come membro della massoneria argentina. Non è provato quando né dove sia stato iniziato.", "enlace": {"t": "Vedi il diploma nel catalogo della Biblioteca Nacional (p. 40)", "href": "https://www.bn.gov.ar/micrositios/admin_assets/issues/files/c4d36eab1cb0e175330920432908012b.pdf#page=40"}},
  "lang": "it-IT",
  "ruta": "/it/rivista/jose-hernandez-massoneria/",
  "title": "José Hernández fu massone? Documenti e Martín Fierro",
@@ -845,6 +848,7 @@ export const masoneria:Record<Articulo['idioma'],Articulo>={
 },
  pt:{
  "idioma": "pt",
+ "respuesta": {"q": "José Hernández era maçom?", "a": "Sim. Um diploma de Mestre Maçom da loja Asilo del Litoral, datado de 1864, o documenta como membro da maçonaria argentina. O que não está provado é quando nem onde foi iniciado.", "enlace": {"t": "Ver o diploma no catálogo da Biblioteca Nacional (p. 40)", "href": "https://www.bn.gov.ar/micrositios/admin_assets/issues/files/c4d36eab1cb0e175330920432908012b.pdf#page=40"}},
  "lang": "pt-BR",
  "ruta": "/pt/revista/jose-hernandez-maconaria/",
  "title": "José Hernández foi maçom? Documentos e Martín Fierro",
@@ -1086,6 +1090,7 @@ export const masoneria:Record<Articulo['idioma'],Articulo>={
 },
  fr:{
  "idioma": "fr",
+ "respuesta": {"q": "José Hernández était-il franc-maçon ?", "a": "Oui. Un diplôme de maître maçon de la loge Asilo del Litoral, daté de 1864, le documente comme membre de la franc-maçonnerie argentine. Ce qui n’est pas prouvé, c’est quand ni où il a été initié.", "enlace": {"t": "Voir le diplôme dans le catalogue de la Bibliothèque nationale (p. 40)", "href": "https://www.bn.gov.ar/micrositios/admin_assets/issues/files/c4d36eab1cb0e175330920432908012b.pdf#page=40"}},
  "lang": "fr-FR",
  "ruta": "/fr/revue/jose-hernandez-franc-maconnerie/",
  "title": "José Hernández était-il franc-maçon ? Documents et Martín Fierro",
@@ -1327,6 +1332,7 @@ export const masoneria:Record<Articulo['idioma'],Articulo>={
 },
  de:{
  "idioma": "de",
+ "respuesta": {"q": "War José Hernández Freimaurer?", "a": "Ja. Ein auf 1864 datiertes Meisterdiplom der Loge Asilo del Litoral belegt ihn als Mitglied der argentinischen Freimaurerei. Nicht bewiesen ist, wann und wo er aufgenommen wurde.", "enlace": {"t": "Das Diplom im Katalog der Nationalbibliothek ansehen (S. 40)", "href": "https://www.bn.gov.ar/micrositios/admin_assets/issues/files/c4d36eab1cb0e175330920432908012b.pdf#page=40"}},
  "lang": "de-DE",
  "ruta": "/de/magazin/jose-hernandez-freimaurerei/",
  "title": "War José Hernández Freimaurer? Dokumente und Martín Fierro",
@@ -1568,6 +1574,7 @@ export const masoneria:Record<Articulo['idioma'],Articulo>={
 },
  ru:{
  "idioma": "ru",
+ "respuesta": {"q": "Был ли Хосе Эрнандес масоном?", "a": "Да. Диплом мастера-масона ложи Asilo del Litoral, датированный 1864 годом, подтверждает, что он состоял в аргентинском масонстве. Не доказано, когда и где он был посвящён.", "enlace": {"t": "Посмотреть диплом в каталоге Национальной библиотеки (с. 40)", "href": "https://www.bn.gov.ar/micrositios/admin_assets/issues/files/c4d36eab1cb0e175330920432908012b.pdf#page=40"}},
  "lang": "ru-RU",
  "ruta": "/ru/zhurnal/hernandes-i-masonstvo/",
  "title": "Был ли Хосе Эрнандес масоном? Документы и «Мартин Фьерро»",
@@ -1809,6 +1816,7 @@ export const masoneria:Record<Articulo['idioma'],Articulo>={
 },
  zh:{
  "idioma": "zh",
+ "respuesta": {"q": "何塞·埃尔南德斯是共济会员吗？", "a": "是的。一份注明1864年、由 Asilo del Litoral 分会颁发的“大师级会员”证书，证明他是阿根廷共济会的成员。尚未证实的是他在何时、何地入会。", "enlace": {"t": "在国家图书馆图录中查看该证书（第40页）", "href": "https://www.bn.gov.ar/micrositios/admin_assets/issues/files/c4d36eab1cb0e175330920432908012b.pdf#page=40"}},
  "lang": "zh-CN",
  "ruta": "/zh/zazhi/jose-hernandez-gongjihui/",
  "title": "何塞·埃尔南德斯是共济会员吗？文献与《马丁·菲耶罗》",
@@ -2050,6 +2058,7 @@ export const masoneria:Record<Articulo['idioma'],Articulo>={
 },
  ja:{
  "idioma": "ja",
+ "respuesta": {"q": "ホセ・エルナンデスはフリーメイソンだったのか？", "a": "はい。ロッジ Asilo del Litoral が出した1864年付のマスター・メイソン証書が、アルゼンチンのフリーメイソンの会員であったことを裏づけています。いつ、どこで入会したかは証明されていません。", "enlace": {"t": "国立図書館の図録で証書を見る（40ページ）", "href": "https://www.bn.gov.ar/micrositios/admin_assets/issues/files/c4d36eab1cb0e175330920432908012b.pdf#page=40"}},
  "lang": "ja-JP",
  "ruta": "/ja/zasshi/jose-hernandez-furimeison/",
  "title": "ホセ・エルナンデスはフリーメイソンだったのか？ 文書と『マルティン・フィエロ』",
