@@ -64,3 +64,6 @@ Se incorporó [matriz de evidencia](matriz-evidencia-ABC.md), [informes nuevos](
 - Nuevo respaldo: [Anuario bibliográfico de 1881](rastreo-internet-archive-tanda-06.md), entrada 546 del volumen 1881–1882 de Escobar; Almanaque 1875 ANH. No resolver artificialmente la cronología.
 
 - 18/12/2026: ajustado el manuscrito en español (Almanaque 1875 con años de instalación y salvedad; Escobar 1881–1882 con grado, extensión y límite de lo que prueba; pendientes) y redactada la versión inglesa. Siguen sin comprobar la tabla del Almanaque en el PDF original (no abrió) ni el ejemplar 1880–1881.
+
+- 18/12/2026 (páginas del sitio, PR #219): creadas `/revista/jose-hernandez-masoneria/` y `/en/magazine/jose-hernandez-freemasonry/` con `ArticuloRevista` (texto en `src/data/articulo-masoneria.ts`, generado desde los dos .md). Salen con `noindex`, aviso visible de borrador, sin imagen (falta autorización del diploma) y SIN registrar en sitemap, hreflang/equivalencias, fechas, tarjetas de la revista ni índice general. Al publicar con OK de Carlos: quitar `noindex` y `aviso`, registrar esos seis puntos, sumar imagen autorizada y quitar las dos excepciones de `scripts/auditar-enlaces.py` y `scripts/verificar-antes-de-pr.sh`.
+

@@ -60,7 +60,10 @@ for href in index_links.links:
     path=u.path
     if not path.endswith("/") and not Path(path).suffix: path+="/"
     listed.add(path)
-missing=sorted(all_pages-listed- {"/indice-general/"})
+# Borradores sin publicar: estas dos páginas (noindex + aviso de borrador) no se exigen en el índice
+# hasta que se publiquen (p. ej. «José Hernández y la masonería», pendiente de autorización de Carlos).
+borradores={"/revista/jose-hernandez-masoneria/","/en/magazine/jose-hernandez-freemasonry/"}
+missing=sorted(all_pages-listed-borradores- {"/indice-general/"})
 out={"html_pages":len(all_pages),"internal_links_checked":visited,
      "unresolved_links":errors,"pages_missing_from_general_index":missing}
 Path("auditoria-enlaces.json").write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding="utf-8")
