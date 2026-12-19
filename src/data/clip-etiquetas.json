@@ -2815,5 +2815,1085 @@
   "cta": "Leggi il canto su martinfierro.org",
   "mood": "epic, hopeful, farewell",
   "category": "people"
+ },
+ "/de/studierende/ida/1/": {
+  "visuals": "gaucho playing guitar at campfire; vihuela guitar close up; gaucho singer under starry sky; lone bird on pampas branch; old open book of verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 1?",
+  "points": "Fierro stellt sich als Sänger vor, der Leid im Gesang erträgt; Er ruft himmlische Hilfe an und zeigt sein Können; Er bittet, einem Gaucho zuzuhören, den viele für einen Gesetzlosen halten",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/fr/etudiants/aller/1/": {
+  "visuals": "gaucho playing guitar at campfire; vihuela guitar close up; gaucho singer under starry sky; lone bird on pampas branch; old open book of verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 1 ?",
+  "points": "Fierro se présente en chanteur qui supporte la peine par le chant; Il invoque l'aide du ciel et montre son talent; Il demande qu'on écoute un gaucho que beaucoup tiennent pour un hors-la-loi",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/pt/estudantes/ida/1/": {
+  "visuals": "gaucho playing guitar at campfire; vihuela guitar close up; gaucho singer under starry sky; lone bird on pampas branch; old open book of verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 1?",
+  "points": "Fierro abre o poema como cantor e pede ajuda aos santos; Mostra que domina o ofício da payada; Pede que ouçam um gaúcho que muitos tomam por bandido",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/de/studierende/ida/2/": {
+  "visuals": "gaucho family at rustic rancho; mate and kettle at sunrise; horses grazing on pampas; gaucho work cattle at dawn; village festival with guitar",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 2?",
+  "points": "Er erinnert sich an das glückliche Landleben: Arbeit, Familie, Pferde und Feste; Der Mate bei Sonnenaufgang gehört zu diesem verlorenen Paradies; Die Erinnerung verklärt es und kündigt das kommende Unglück an",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "nostalgic, warm, golden light",
+  "category": "people"
+ },
+ "/fr/etudiants/aller/2/": {
+  "visuals": "gaucho family at rustic rancho; mate and kettle at sunrise; horses grazing on pampas; gaucho work cattle at dawn; village festival with guitar",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 2 ?",
+  "points": "Il se rappelle la vie heureuse à la campagne : travail, famille, chevaux, fêtes; Le maté à l'aube fait partie de ce paradis perdu; La mémoire l'idéalise et annonce que les malheurs commencent",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "nostalgic, warm, golden light",
+  "category": "people"
+ },
+ "/pt/estudantes/ida/2/": {
+  "visuals": "gaucho family at rustic rancho; mate and kettle at sunrise; horses grazing on pampas; gaucho work cattle at dawn; village festival with guitar",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 2?",
+  "points": "Lembra a vida feliz na estância: trabalho, família, cavalos e festas; O mate cimarrão ao amanhecer faz parte desse paraíso perdido; A memória o idealiza e anuncia que as desgraças apenas começam",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "nostalgic, warm, golden light",
+  "category": "people"
+ },
+ "/de/studierende/ida/3/": {
+  "visuals": "gaucho family saying goodbye at rancho; soldiers escorting gaucho on horseback; nineteenth century frontier fort; pampas plain at dusk; village justice of the peace office",
+  "avoid": "modern military; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 3?",
+  "points": "Der Friedensrichter schickt ihn zwangsweise an die Grenze; Dort beginnen die Missstände des Militärdienstes; Die Zusammenstöße mit den Indigenen erscheinen in seinem feindseligen Blick",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "tense, dusty, historical",
+  "category": "people"
+ },
+ "/fr/etudiants/aller/3/": {
+  "visuals": "gaucho family saying goodbye at rancho; soldiers escorting gaucho on horseback; nineteenth century frontier fort; pampas plain at dusk; village justice of the peace office",
+  "avoid": "modern military; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 3 ?",
+  "points": "Le juge de paix l'envoie de force à la frontière; Les abus du service militaire commencent là; Les affrontements avec les Indiens sont vus par son regard hostile",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "tense, dusty, historical",
+  "category": "people"
+ },
+ "/pt/estudantes/ida/3/": {
+  "visuals": "gaucho family saying goodbye at rancho; soldiers escorting gaucho on horseback; nineteenth century frontier fort; pampas plain at dusk; village justice of the peace office",
+  "avoid": "modern military; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 3?",
+  "points": "O juiz de paz o manda à força para a fronteira; Ali começam os abusos do serviço militar; Os choques com os índios aparecem pelo seu olhar hostil",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "tense, dusty, historical",
+  "category": "people"
+ },
+ "/de/studierende/ida/4/": {
+  "visuals": "ragged soldiers at frontier fort; old general store counter goods; empty pockets worn clothes; nineteenth century frontier outpost; soldiers waiting in line",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 4?",
+  "points": "Die Soldaten bekommen keinen Sold und gehen in Lumpen; Ein Händler, Freund des Kommandanten, tauscht Laster gegen Kleidung; Als der Sold kommt, steht Fierro nicht auf der Liste",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/fr/etudiants/aller/4/": {
+  "visuals": "ragged soldiers at frontier fort; old general store counter goods; empty pockets worn clothes; nineteenth century frontier outpost; soldiers waiting in line",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 4 ?",
+  "points": "Les soldats ne sont pas payés et sont en haillons; Un pulpero ami du commandant échange des vices contre des vêtements; Quand la paie arrive, Fierro n'est pas sur la liste",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/pt/estudantes/ida/4/": {
+  "visuals": "ragged soldiers at frontier fort; old general store counter goods; empty pockets worn clothes; nineteenth century frontier outpost; soldiers waiting in line",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 4?",
+  "points": "Os soldados não recebem e andam em farrapos; Um pulpero amigo do comandante troca vícios por roupas; Quando chega o pagamento, dizem a Fierro que ele não consta da lista",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/de/studierende/ida/5/": {
+  "visuals": "soldiers working on cattle ranch; night sentry at fort; stakes and rawhide ropes closeup; gaucho resting after hard labor; frontier outpost at night",
+  "avoid": "blood; weapons; torture; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Was geschieht in Gesang 5?",
+  "points": "Die Vorgesetzten setzen die Soldaten als Arbeiter auf ihren Gütern ein; Eine betrunkene fremde Wache schießt auf ihn und Fierro wird bestraft; Der Gesang endet mit Spott über ausländische Rekruten",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "bleak, dark, austere",
+  "category": "people"
+ },
+ "/fr/etudiants/aller/5/": {
+  "visuals": "soldiers working on cattle ranch; night sentry at fort; stakes and rawhide ropes closeup; gaucho resting after hard labor; frontier outpost at night",
+  "avoid": "blood; weapons; torture; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Que se passe-t-il au chant 5 ?",
+  "points": "Les chefs emploient les soldats comme ouvriers dans leurs domaines; Une nuit, une sentinelle étrangère ivre lui tire dessus et Fierro est puni; Le chant se clôt sur des moqueries contre les recrues étrangères",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "bleak, dark, austere",
+  "category": "people"
+ },
+ "/pt/estudantes/ida/5/": {
+  "visuals": "soldiers working on cattle ranch; night sentry at fort; stakes and rawhide ropes closeup; gaucho resting after hard labor; frontier outpost at night",
+  "avoid": "blood; weapons; torture; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "O que acontece no canto 5?",
+  "points": "Os chefes usam os soldados como peões de suas estâncias; Numa noite uma sentinela gringa bêbada atira nele e Fierro acaba castigado; O canto termina com zombarias contra os recrutas estrangeiros",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "bleak, dark, austere",
+  "category": "people"
+ },
+ "/de/studierende/ida/6/": {
+  "visuals": "gaucho deserting on horseback at night; abandoned ruined rancho in pampas; empty rancho door at dusk; lonely gaucho looking at ruins; overgrown pampas grass field",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 6?",
+  "points": "Er nutzt eine Nacht aus Spiel und Trinken der Vorgesetzten zur Flucht; Drei Jahre später findet er sein Haus in Trümmern; Vieh verkauft, Söhne verdingt, die Frau fort, vielleicht aus Hunger",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "lonely, melancholy, dusk",
+  "category": "places"
+ },
+ "/fr/etudiants/aller/6/": {
+  "visuals": "gaucho deserting on horseback at night; abandoned ruined rancho in pampas; empty rancho door at dusk; lonely gaucho looking at ruins; overgrown pampas grass field",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 6 ?",
+  "points": "Il profite d'une nuit de jeu et de boisson des chefs pour déserter; Trois ans plus tard, il retrouve sa maison en ruine; Bétail vendu, fils placés, épouse partie, peut-être par faim",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "lonely, melancholy, dusk",
+  "category": "places"
+ },
+ "/pt/estudantes/ida/6/": {
+  "visuals": "gaucho deserting on horseback at night; abandoned ruined rancho in pampas; empty rancho door at dusk; lonely gaucho looking at ruins; overgrown pampas grass field",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 6?",
+  "points": "Aproveita uma noite de jogo e bebida dos chefes para desertar; Três anos depois encontra seu rancho convertido em ruína; Gado vendido, filhos empregados e a mulher partida, talvez por fome",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "lonely, melancholy, dusk",
+  "category": "places"
+ },
+ "/de/studierende/ida/7/": {
+  "visuals": "rural dance with guitar music; gaucho dancers in dusty hall; old pulpería at night; lone gaucho riding away; gaucho guitar and lantern",
+  "avoid": "knife fight; blood; weapons; violence; cowboy hat western; rodeo bull",
+  "hook": "Was geschieht in Gesang 7?",
+  "points": "Betrunken beleidigt er auf einem Fest eine schwarze Frau und ihren Begleiter; Sie kämpfen mit Messern und Fierro tötet ihn; Der Gesang verlangt, Fierro auch als Täter zu lesen",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "tense, somber, night",
+  "category": "people"
+ },
+ "/fr/etudiants/aller/7/": {
+  "visuals": "rural dance with guitar music; gaucho dancers in dusty hall; old pulpería at night; lone gaucho riding away; gaucho guitar and lantern",
+  "avoid": "knife fight; blood; weapons; violence; cowboy hat western; rodeo bull",
+  "hook": "Que se passe-t-il au chant 7 ?",
+  "points": "Ivre, à un bal, il provoque une femme noire et son compagnon; Ils se battent au couteau et Fierro le tue; Le chant oblige à lire Fierro aussi comme auteur de violence",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "tense, somber, night",
+  "category": "people"
+ },
+ "/pt/estudantes/ida/7/": {
+  "visuals": "rural dance with guitar music; gaucho dancers in dusty hall; old pulpería at night; lone gaucho riding away; gaucho guitar and lantern",
+  "avoid": "knife fight; blood; weapons; violence; cowboy hat western; rodeo bull",
+  "hook": "O que acontece no canto 7?",
+  "points": "Num baile, bêbado, provoca uma mulher negra e seu companheiro; Brigam a faca e Fierro o mata; O canto obriga a ler Fierro também como autor de violência",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "tense, somber, night",
+  "category": "people"
+ },
+ "/de/studierende/ida/8/": {
+  "visuals": "old pulpería interior with patrons; gaucho riding alone at dawn; rural law officer on horseback; gaucho at wooden counter; empty pampas road",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Was geschieht in Gesang 8?",
+  "points": "In einer Pulpería trifft er einen Raufbold, der vom Kommandanten geschützt wird; Er tötet ihn im Duell und flieht; Seine Klage: Der Gaucho wird verfolgt und hat keinen Schutz",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "tense, dusty, somber",
+  "category": "people"
+ },
+ "/fr/etudiants/aller/8/": {
+  "visuals": "old pulpería interior with patrons; gaucho riding alone at dawn; rural law officer on horseback; gaucho at wooden counter; empty pampas road",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Que se passe-t-il au chant 8 ?",
+  "points": "Dans une pulpería, il croise un gaucho bagarreur protégé par le commandant; Il le tue en duel et s'enfuit; Sa plainte : le gaucho est persécuté et sans protection",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "tense, dusty, somber",
+  "category": "people"
+ },
+ "/pt/estudantes/ida/8/": {
+  "visuals": "old pulpería interior with patrons; gaucho riding alone at dawn; rural law officer on horseback; gaucho at wooden counter; empty pampas road",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "O que acontece no canto 8?",
+  "points": "Numa pulpería encontra um gaúcho brigão protegido pelo comandante; Mata-o em duelo e foge; Sua queixa: o gaúcho é perseguido e não tem amparo",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "tense, dusty, somber",
+  "category": "people"
+ },
+ "/de/studierende/ida/9/": {
+  "visuals": "gaucho sleeping in open field; two gauchos riding together; campfire under stars on pampas; rural police patrol on horseback; saddle used as pillow",
+  "avoid": "blood; weapons; gunfight; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Was geschieht in Gesang 9?",
+  "points": "Als Flüchtling schläft er im Freien und eine Polizeistreife umstellt ihn; Er kämpft allein, bis Sergeant Cruz sich auf seine Seite stellt; Cruz duldet nicht, dass man einen Tapferen so tötet",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "tense, loyal, night",
+  "category": "people"
+ },
+ "/fr/etudiants/aller/9/": {
+  "visuals": "gaucho sleeping in open field; two gauchos riding together; campfire under stars on pampas; rural police patrol on horseback; saddle used as pillow",
+  "avoid": "blood; weapons; gunfight; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Que se passe-t-il au chant 9 ?",
+  "points": "Hors-la-loi, il dort à la belle étoile et une patrouille l'encercle; Il se bat seul jusqu'à ce que le sergent Cruz prenne son parti; Cruz refuse qu'on tue ainsi un brave",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "tense, loyal, night",
+  "category": "people"
+ },
+ "/pt/estudantes/ida/9/": {
+  "visuals": "gaucho sleeping in open field; two gauchos riding together; campfire under stars on pampas; rural police patrol on horseback; saddle used as pillow",
+  "avoid": "blood; weapons; gunfight; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "O que acontece no canto 9?",
+  "points": "Matrero, dorme ao relento e uma patrulha policial o cerca; Luta sozinho contra todos até o sargento Cruz ficar do seu lado; Cruz não aceita que matem assim um valente",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "tense, loyal, night",
+  "category": "people"
+ },
+ "/de/studierende/ida/10/": {
+  "visuals": "two gauchos talking by campfire; gaucho remembering with guitar; woman at rustic rancho door; old rural village houses; lone rider on pampas",
+  "avoid": "blood; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 10?",
+  "points": "Die Stimme wechselt: Cruz erzählt seine Geschichte; Er erinnert sich an die Frau, die er liebte, und den Kommandanten; Er tötet schließlich einen Mann und beginnt das Leben als Verfolgter",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "reflective, somber, firelight",
+  "category": "people"
+ },
+ "/fr/etudiants/aller/10/": {
+  "visuals": "two gauchos talking by campfire; gaucho remembering with guitar; woman at rustic rancho door; old rural village houses; lone rider on pampas",
+  "avoid": "blood; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 10 ?",
+  "points": "La voix change : Cruz raconte son histoire; Il évoque la femme qu'il aimait et le commandant qui abusait de son poste; Il finit par tuer un homme et commence sa vie de fugitif",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "reflective, somber, firelight",
+  "category": "people"
+ },
+ "/pt/estudantes/ida/10/": {
+  "visuals": "two gauchos talking by campfire; gaucho remembering with guitar; woman at rustic rancho door; old rural village houses; lone rider on pampas",
+  "avoid": "blood; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 10?",
+  "points": "A voz muda: Cruz conta a sua história; Lembra a mulher que amava e o comandante que abusava do cargo; Acaba matando outro homem e começa sua vida de perseguido",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "reflective, somber, firelight",
+  "category": "people"
+ },
+ "/de/studierende/ida/11/": {
+  "visuals": "gaucho guitar player at rural dance; guitar strings close up; dark rural dance hall; gaucho riding into the night; pampas road under moon",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Was geschieht in Gesang 11?",
+  "points": "Auf einem Fest singt ein Gitarrist Verse, die Cruz als Beleidigung nimmt; Cruz schneidet die Saiten ab, löscht das Licht und verletzt ihn schwer; Er flieht aufs Land und denkt bitter über die Behörden nach",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "tense, dark, moonlit",
+  "category": "music"
+ },
+ "/fr/etudiants/aller/11/": {
+  "visuals": "gaucho guitar player at rural dance; guitar strings close up; dark rural dance hall; gaucho riding into the night; pampas road under moon",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Que se passe-t-il au chant 11 ?",
+  "points": "À une fête, un guitariste chante des couplets que Cruz prend pour une offense; Cruz coupe les cordes, éteint la lumière et le blesse gravement; Il fuit à la campagne et réfléchit avec amertume aux autorités",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "tense, dark, moonlit",
+  "category": "music"
+ },
+ "/pt/estudantes/ida/11/": {
+  "visuals": "gaucho guitar player at rural dance; guitar strings close up; dark rural dance hall; gaucho riding into the night; pampas road under moon",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "O que acontece no canto 11?",
+  "points": "Numa festa, um violeiro canta coplas que Cruz toma como ofensa; Cruz corta-lhe as cordas, apaga a luz e o fere gravemente; Foge para o campo e reflete com amargura sobre as autoridades",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "tense, dark, moonlit",
+  "category": "music"
+ },
+ "/de/studierende/ida/12/": {
+  "visuals": "rural village main square nineteenth century; two gauchos in conversation; railway tracks in pampas; telegraph poles on grassland; old rural courthouse",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 12?",
+  "points": "Ein Freund versöhnt ihn mit dem Richter, der ihn zum Sergeanten macht; Cruz sagt, das Amt habe ihm nie gefallen und er habe es aufgegeben; Er kritisiert Kolonie- und Eisenbahnpläne, während der Gaucho leidet",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "reflective, wry, historical",
+  "category": "people"
+ },
+ "/fr/etudiants/aller/12/": {
+  "visuals": "rural village main square nineteenth century; two gauchos in conversation; railway tracks in pampas; telegraph poles on grassland; old rural courthouse",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 12 ?",
+  "points": "Un ami le réconcilie avec le juge, qui le nomme sergent de police; Cruz dit que ce poste ne lui plut jamais et qu'il l'a quitté; Il critique les projets de colonies et de chemins de fer",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "reflective, wry, historical",
+  "category": "people"
+ },
+ "/pt/estudantes/ida/12/": {
+  "visuals": "rural village main square nineteenth century; two gauchos in conversation; railway tracks in pampas; telegraph poles on grassland; old rural courthouse",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 12?",
+  "points": "Um amigo o reconcilia com o juiz, que o nomeia sargento de polícia; Cruz diz que nunca gostou do cargo e o deixou; Critica os projetos de colônias e ferrovias enquanto o gaúcho sofre",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "reflective, wry, historical",
+  "category": "people"
+ },
+ "/de/studierende/ida/13/": {
+  "visuals": "gaucho breaking guitar on ground; two riders herding horses at sunset; riders crossing pampas toward horizon; vast desert plain at dusk; frontier fort ruins on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 13?",
+  "points": "Fierro schlägt Cruz vor, die Grenze zu überqueren und Zuflucht zu suchen; Er zerbricht die Gitarre und beide treiben Pferde in die Wüste; Das Ende bleibt offen bis 1879",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "epic, melancholy, horizon",
+  "category": "places"
+ },
+ "/fr/etudiants/aller/13/": {
+  "visuals": "gaucho breaking guitar on ground; two riders herding horses at sunset; riders crossing pampas toward horizon; vast desert plain at dusk; frontier fort ruins on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 13 ?",
+  "points": "Fierro propose à Cruz de passer la frontière et de chercher refuge; Il brise la guitare et les deux mènent des chevaux dans le désert; La fin reste ouverte jusqu'en 1879",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "epic, melancholy, horizon",
+  "category": "places"
+ },
+ "/pt/estudantes/ida/13/": {
+  "visuals": "gaucho breaking guitar on ground; two riders herding horses at sunset; riders crossing pampas toward horizon; vast desert plain at dusk; frontier fort ruins on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 13?",
+  "points": "Fierro propõe a Cruz cruzar a fronteira e buscar refúgio entre os índios; Quebra a guitarra e os dois tocam uma tropilha e somem no deserto; O final fica aberto até 1879",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "epic, melancholy, horizon",
+  "category": "places"
+ },
+ "/de/studierende/vuelta/1/": {
+  "visuals": "gaucho singer with guitar returning; old man with guitar outdoors; open book of poetry on table; gaucho at campfire singing; pampas landscape at sunrise",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 1?",
+  "points": "Er bittet um Ruhe, weil die Geschichte unvollendet blieb; Er singt wieder, obwohl er die Gitarre zerbrochen hatte; Er sagt, der Gesang der Gauchos verdiene so viel Gehör wie der Gelehrten",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/fr/etudiants/retour/1/": {
+  "visuals": "gaucho singer with guitar returning; old man with guitar outdoors; open book of poetry on table; gaucho at campfire singing; pampas landscape at sunrise",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 1 ?",
+  "points": "Il demande le silence car l'histoire est restée inachevée; Il chante de nouveau, bien qu'il ait brisé sa guitare; Il dit que le chant gaucho mérite autant d'attention que celui des lettrés",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/pt/estudantes/volta/1/": {
+  "visuals": "gaucho singer with guitar returning; old man with guitar outdoors; open book of poetry on table; gaucho at campfire singing; pampas landscape at sunrise",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 1?",
+  "points": "Pede silêncio porque a história ficou inacabada; Volta a cantar, embora tivesse quebrado a guitarra; Diz que o canto gaúcho merece tanta atenção quanto o dos letrados",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/de/studierende/vuelta/2/": {
+  "visuals": "two riders approaching tent camp; leather tents on grassland; horses herd on open plain; wide pampas under cloudy sky; old map of southern frontier",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "Was geschieht in Gesang 2?",
+  "points": "Fierro und Cruz erreichen die Toldos, während über einen Überfall beraten wird; Man hält sie für Spione und nimmt ihnen die Pferde; Ein Dolmetscher sagt, ein Kazike ließ sie leben, um sie gegen Gefangene zu tauschen",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "tense, wary, vast plains",
+  "category": "places"
+ },
+ "/fr/etudiants/retour/2/": {
+  "visuals": "two riders approaching tent camp; leather tents on grassland; horses herd on open plain; wide pampas under cloudy sky; old map of southern frontier",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "Que se passe-t-il au chant 2 ?",
+  "points": "Fierro et Cruz arrivent aux toldos pendant qu'on débat d'un raid; On les prend pour des espions et on leur prend leurs chevaux; Un interprète explique qu'un cacique les a laissés vivre pour les échanger",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "tense, wary, vast plains",
+  "category": "places"
+ },
+ "/pt/estudantes/volta/2/": {
+  "visuals": "two riders approaching tent camp; leather tents on grassland; horses herd on open plain; wide pampas under cloudy sky; old map of southern frontier",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "O que acontece no canto 2?",
+  "points": "Fierro e Cruz chegam às tolderias enquanto se discute um malón; Tomam-nos por espiões e levam seus cavalos; Um intérprete explica que um cacique os deixou viver para trocá-los por cativos",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "tense, wary, vast plains",
+  "category": "places"
+ },
+ "/de/studierende/vuelta/3/": {
+  "visuals": "two men sharing leather hut; open grassland with horses; hide tent on plains; riders on horseback at distance; lonely camp at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "Was geschieht in Gesang 3?",
+  "points": "Sie werden fast zwei Jahre getrennt und bewacht; Dann lässt der Kazike sie in einem Lederzelt zusammenleben; Die Gefangenschaft wird mit Fierros Vorurteilen gegen Indigene erzählt",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "lonely, quiet, vast plains",
+  "category": "places"
+ },
+ "/fr/etudiants/retour/3/": {
+  "visuals": "two men sharing leather hut; open grassland with horses; hide tent on plains; riders on horseback at distance; lonely camp at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "Que se passe-t-il au chant 3 ?",
+  "points": "On les garde séparés et surveillés près de deux ans; Puis le cacique les laisse vivre ensemble sous une tente de cuir; La captivité est racontée avec les préjugés de Fierro envers les Indiens",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "lonely, quiet, vast plains",
+  "category": "places"
+ },
+ "/pt/estudantes/volta/3/": {
+  "visuals": "two men sharing leather hut; open grassland with horses; hide tent on plains; riders on horseback at distance; lonely camp at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "O que acontece no canto 3?",
+  "points": "Mantêm-nos separados e vigiados por quase dois anos; Depois o cacique os deixa viver juntos numa tolda de couro; O cativeiro é contado com os preconceitos de Fierro sobre os índios",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "lonely, quiet, vast plains",
+  "category": "places"
+ },
+ "/de/studierende/vuelta/4/": {
+  "visuals": "horse riders galloping on pampas; horse herd running on grassland; leather riding gear close up; open plain with dust cloud; horseman silhouette at sunset",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; weapons",
+  "hook": "Was geschieht in Gesang 4?",
+  "points": "Er beschreibt indigene Reiter, ihre Waffen und die Vorbereitung der Überfälle; Die Beschreibung gleitet von Beobachtung in entmenschlichende Verallgemeinerungen; Diese Verallgemeinerungen gehören dem Erzähler",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "dynamic, dusty, vast plains",
+  "category": "places"
+ },
+ "/fr/etudiants/retour/4/": {
+  "visuals": "horse riders galloping on pampas; horse herd running on grassland; leather riding gear close up; open plain with dust cloud; horseman silhouette at sunset",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; weapons",
+  "hook": "Que se passe-t-il au chant 4 ?",
+  "points": "Il décrit les cavaliers indiens, leurs armes et la préparation des raids; La description glisse de l'observation à des généralisations déshumanisantes; Ces généralisations appartiennent au narrateur",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "dynamic, dusty, vast plains",
+  "category": "places"
+ },
+ "/pt/estudantes/volta/4/": {
+  "visuals": "horse riders galloping on pampas; horse herd running on grassland; leather riding gear close up; open plain with dust cloud; horseman silhouette at sunset",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; weapons",
+  "hook": "O que acontece no canto 4?",
+  "points": "Descreve cavaleiros índios, suas armas e a preparação dos malones; A descrição passa da observação a generalizações desumanizantes; Essas generalizações pertencem ao narrador",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "dynamic, dusty, vast plains",
+  "category": "places"
+ },
+ "/de/studierende/vuelta/5/": {
+  "visuals": "cattle herd on open plains; leather and woven textiles close up; camp life on grassland; horses with saddlebags; sunset over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "Was geschieht in Gesang 5?",
+  "points": "Er erzählt von der Rückkehr der Überfälle mit Vieh und der Beuteverteilung; Er kritisiert das Leben der indigenen Frauen; Alles geht durch den Filter eines Erzählers, der eine andere Kultur beurteilt",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "dusty, quiet, vast plains",
+  "category": "places"
+ },
+ "/fr/etudiants/retour/5/": {
+  "visuals": "cattle herd on open plains; leather and woven textiles close up; camp life on grassland; horses with saddlebags; sunset over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "Que se passe-t-il au chant 5 ?",
+  "points": "Il raconte le retour des raids avec du bétail et le partage du butin; Il critique la vie des femmes indiennes; Tout passe par le filtre d'un narrateur qui juge une autre culture",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "dusty, quiet, vast plains",
+  "category": "places"
+ },
+ "/pt/estudantes/volta/5/": {
+  "visuals": "cattle herd on open plains; leather and woven textiles close up; camp life on grassland; horses with saddlebags; sunset over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "O que acontece no canto 5?",
+  "points": "Conta a volta dos malones com gado e a divisão do butim; Critica a vida das mulheres índias; Tudo passa pelo filtro de um narrador que julga outra cultura",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "dusty, quiet, vast plains",
+  "category": "places"
+ },
+ "/de/studierende/vuelta/6/": {
+  "visuals": "lone cross grave on pampas; sick man resting in hut; two friends sitting together outdoors; wooden cross on grassland; grey sky over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; hospital",
+  "hook": "Was geschieht in Gesang 6?",
+  "points": "Eine Pockenepidemie erfasst die Toldos; Fierro und Cruz pflegen den Mann, der sie beschützt hatte; Cruz erkrankt und bittet Fierro, den zurückgelassenen Sohn zu suchen",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "somber, quiet, mourning",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/6/": {
+  "visuals": "lone cross grave on pampas; sick man resting in hut; two friends sitting together outdoors; wooden cross on grassland; grey sky over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; hospital",
+  "hook": "Que se passe-t-il au chant 6 ?",
+  "points": "Une épidémie de variole frappe les toldos; Fierro et Cruz soignent l'homme qui les avait protégés; Cruz tombe malade et demande à Fierro de chercher le fils laissé",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "somber, quiet, mourning",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/6/": {
+  "visuals": "lone cross grave on pampas; sick man resting in hut; two friends sitting together outdoors; wooden cross on grassland; grey sky over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; hospital",
+  "hook": "O que acontece no canto 6?",
+  "points": "Uma epidemia de varíola atinge as tolderias; Fierro e Cruz cuidam do índio que os protegera; Cruz adoece e pede a Fierro que procure o filho que deixou",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "somber, quiet, mourning",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/7/": {
+  "visuals": "wooden cross on grave in pampas; gaucho kneeling by grave; lonely tomb on grassland; open plain at dusk; frightened woman on open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "Was geschieht in Gesang 7?",
+  "points": "Fierro begräbt seinen Freund unter einem Kreuz und kehrt oft zum Grab zurück; Eines Tages hört er Schreie und findet eine schwer verletzte Christin; Neben ihr steht ein Mann mit blutiger Peitsche",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "somber, lonely, dusk",
+  "category": "places"
+ },
+ "/fr/etudiants/retour/7/": {
+  "visuals": "wooden cross on grave in pampas; gaucho kneeling by grave; lonely tomb on grassland; open plain at dusk; frightened woman on open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "Que se passe-t-il au chant 7 ?",
+  "points": "Fierro enterre son ami sous une croix et revient souvent à la tombe; Un jour, il entend des cris et trouve une captive chrétienne blessée; À côté d'elle, un homme tient un fouet ensanglanté",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "somber, lonely, dusk",
+  "category": "places"
+ },
+ "/pt/estudantes/volta/7/": {
+  "visuals": "wooden cross on grave in pampas; gaucho kneeling by grave; lonely tomb on grassland; open plain at dusk; frightened woman on open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "O que acontece no canto 7?",
+  "points": "Fierro enterra o amigo sob uma cruz e volta ao seu túmulo; Um dia ouve gritos e encontra uma cativa cristã ferida; Junto a ela há um índio com o relho ensanguentado",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "somber, lonely, dusk",
+  "category": "places"
+ },
+ "/de/studierende/vuelta/8/": {
+  "visuals": "woman sitting alone on open plain; rawhide ropes and cart; grey sky over grassland; woman walking across pampas; lone hut at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "Was geschieht in Gesang 8?",
+  "points": "Die Frau erzählt, sie wurde bei einem Überfall geraubt, der ihren Mann tötete; Seit zwei Jahren erträgt sie Arbeit und Schläge; Der Hexerei beschuldigt, wird sie bestraft und ihr Kind getötet",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/8/": {
+  "visuals": "woman sitting alone on open plain; rawhide ropes and cart; grey sky over grassland; woman walking across pampas; lone hut at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "Que se passe-t-il au chant 8 ?",
+  "points": "La femme raconte qu'elle fut enlevée lors d'un raid où l'on tua son mari; Elle subit depuis deux ans travaux et coups; Accusée de sorcellerie, elle est punie et son enfant est tué",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/8/": {
+  "visuals": "woman sitting alone on open plain; rawhide ropes and cart; grey sky over grassland; woman walking across pampas; lone hut at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "O que acontece no canto 8?",
+  "points": "A mulher conta que a roubaram num malón e mataram seu marido; Leva dois anos de trabalhos e pancadas; Acusada de feitiçaria, é castigada, e um índio mata seu filhinho",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/9/": {
+  "visuals": "two riders on plain at dusk; boleadoras close up; pampas grass moving in wind; horse standing in grassland; woman and rider walking together",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "Was geschieht in Gesang 9?",
+  "points": "Fierro kämpft mit dem Mann, der Bolas trägt; Er stürzt und ist fast verloren, doch die Gefangene hält den Angreifer fest; Fierro steht auf und tötet ihn",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "tense, dusty, dramatic",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/9/": {
+  "visuals": "two riders on plain at dusk; boleadoras close up; pampas grass moving in wind; horse standing in grassland; woman and rider walking together",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "Que se passe-t-il au chant 9 ?",
+  "points": "Fierro se bat avec l'homme armé de bolas; Il tombe et frôle la mort, mais la captive retient l'agresseur; Fierro se relève et le tue",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "tense, dusty, dramatic",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/9/": {
+  "visuals": "two riders on plain at dusk; boleadoras close up; pampas grass moving in wind; horse standing in grassland; woman and rider walking together",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "O que acontece no canto 9?",
+  "points": "Fierro luta com o índio armado de boleadeiras; Cai e quase morre, mas a cativa segura o atacante; Fierro se levanta e o mata",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "tense, dusty, dramatic",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/10/": {
+  "visuals": "rider and woman fleeing on horses; stars over open pampas at night; compass sun and stars navigation; hungry travelers resting on plain; distant ranch house at dawn",
+  "avoid": "blood; violence; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 10?",
+  "points": "Fierro und die Gefangene fliehen auf den Pferden der Indigenen; Sie reisen nachts, hungern und orientieren sich an Sonne und Sternen; Sie erreichen eine Estancia, wo sie sich trennen",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "tense, night, relief",
+  "category": "places"
+ },
+ "/fr/etudiants/retour/10/": {
+  "visuals": "rider and woman fleeing on horses; stars over open pampas at night; compass sun and stars navigation; hungry travelers resting on plain; distant ranch house at dawn",
+  "avoid": "blood; violence; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 10 ?",
+  "points": "Fierro et la captive s'enfuient sur les chevaux des Indiens; Ils voyagent de nuit, ont faim et s'orientent au soleil et aux étoiles; Ils atteignent une estancia, où ils se séparent",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "tense, night, relief",
+  "category": "places"
+ },
+ "/pt/estudantes/volta/10/": {
+  "visuals": "rider and woman fleeing on horses; stars over open pampas at night; compass sun and stars navigation; hungry travelers resting on plain; distant ranch house at dawn",
+  "avoid": "blood; violence; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 10?",
+  "points": "Fierro e a cativa fogem nos cavalos dos índios; Viajam de noite, passam fome e se guiam pelo sol e pelas estrelas; Chegam a uma estância, onde se separam",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "tense, night, relief",
+  "category": "places"
+ },
+ "/de/studierende/vuelta/11/": {
+  "visuals": "father hugging adult sons; horse races on pampas; rural horse racing spectators; gaucho with emotional face outdoors; ranch gathering at dusk",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 11?",
+  "points": "Er erfährt, dass der verfolgende Richter tot ist und niemand ihn sucht; Bei Pferderennen findet er seine beiden Söhne; Sie erzählen, die Mutter sei nach viel Elend gestorben",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "emotional, warm, reunion",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/11/": {
+  "visuals": "father hugging adult sons; horse races on pampas; rural horse racing spectators; gaucho with emotional face outdoors; ranch gathering at dusk",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 11 ?",
+  "points": "Il apprend que le juge qui le poursuivait est mort; À des courses de chevaux, il retrouve ses deux fils; Ils racontent que leur mère est morte après beaucoup de misère",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "emotional, warm, reunion",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/11/": {
+  "visuals": "father hugging adult sons; horse races on pampas; rural horse racing spectators; gaucho with emotional face outdoors; ranch gathering at dusk",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 11?",
+  "points": "Sabe que morreu o juiz que o perseguia e que já não o procuram; Numa corrida de cavalos encontra seus dois filhos; Contam-lhe que a mãe morreu depois de muita miséria",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "emotional, warm, reunion",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/12/": {
+  "visuals": "old prison cell with bars; young man behind bars; old penitentiary building exterior; boy learning to read; metal mate cup on table",
+  "avoid": "modern prison; handcuffs modern; police car; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Was geschieht in Gesang 12?",
+  "points": "Der ältere Sohn erinnert sich an eine verlassene Kindheit und eine ungeklärte Anklage; Man schickt ihn ins Zuchthaus, wo sogar der Mate verboten ist; Er bedauert, nicht lesen gelernt zu haben, und lobt das Wort",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/12/": {
+  "visuals": "old prison cell with bars; young man behind bars; old penitentiary building exterior; boy learning to read; metal mate cup on table",
+  "avoid": "modern prison; handcuffs modern; police car; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Que se passe-t-il au chant 12 ?",
+  "points": "L'aîné se souvient d'une enfance abandonnée et d'une accusation jamais élucidée; On l'envoie au pénitencier, où même le maté est interdit; Il regrette de ne pas avoir appris à lire et loue la parole",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/12/": {
+  "visuals": "old prison cell with bars; young man behind bars; old penitentiary building exterior; boy learning to read; metal mate cup on table",
+  "avoid": "modern prison; handcuffs modern; police car; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "O que acontece no canto 12?",
+  "points": "O filho mais velho lembra uma infância desamparada e uma acusação sem esclarecer; Mandam-no à Penitenciária, onde nem o mate é permitido; Lamenta não ter aprendido a ler e elogia a palavra",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/13/": {
+  "visuals": "young man talking with elder woman; cattle and sheep on pampas; old rural judge desk; guardian and young boy; sheep flock on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 13?",
+  "points": "Eine Tante zog den zweiten Sohn auf und hinterließ ihm Kühe und Schafe; Nach ihrem Tod sagt der Richter, er sei zu jung, sie zu verwalten; Der Richter bestellt ihm einen Vormund",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "wry, rustic, historical",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/13/": {
+  "visuals": "young man talking with elder woman; cattle and sheep on pampas; old rural judge desk; guardian and young boy; sheep flock on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 13 ?",
+  "points": "Une tante a élevé le deuxième fils et lui a laissé vaches et moutons; À sa mort, le juge dit qu'il est trop jeune pour les gérer; Le juge lui nomme un tuteur",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "wry, rustic, historical",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/13/": {
+  "visuals": "young man talking with elder woman; cattle and sheep on pampas; old rural judge desk; guardian and young boy; sheep flock on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 13?",
+  "points": "Uma tia criou o segundo filho e lhe deixou suas vacas e ovelhas; Quando ela morre, o juiz diz que ele é jovem demais para administrá-las; O juiz lhe nomeia um tutor",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "wry, rustic, historical",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/14/": {
+  "visuals": "old gaucho in dirty rancho; cold night in poor hut; stern old man at table; young boy shivering by fire; rural poverty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 14?",
+  "points": "Der Vormund ist der alte Vizcacha: gerissen, geizig und nachlässig; Der Junge erzählt von Diebstählen, Strafen und kalten Nächten; Als Gerücht heißt es, er habe seine Frau wegen kalten Mates getötet",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "bleak, gritty, rustic",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/14/": {
+  "visuals": "old gaucho in dirty rancho; cold night in poor hut; stern old man at table; young boy shivering by fire; rural poverty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 14 ?",
+  "points": "Le tuteur est le vieux Vizcacha : rusé, avare et négligent; Le garçon raconte vols, punitions et nuits de froid; On dit, comme rumeur, qu'il tua sa femme pour un maté froid",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "bleak, gritty, rustic",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/14/": {
+  "visuals": "old gaucho in dirty rancho; cold night in poor hut; stern old man at table; young boy shivering by fire; rural poverty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 14?",
+  "points": "O tutor é o velho Vizcacha: ladino, mesquinho e descuidado; O rapaz conta roubos, castigos e noites de frio; Corre o boato de que matou a mulher por causa de um mate frio",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "bleak, gritty, rustic",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/15/": {
+  "visuals": "old man giving advice to boy; mate and bottle on rustic table; rural proverb written on paper; wily old gaucho smiling; gaucho campfire storytelling scene",
+  "avoid": "alcohol abuse; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 15?",
+  "points": "Der Junge erinnert sich an Vizcachas Lehrsätze zwischen zwei Schlucken; Mit dem Richter befreundet sein, sich heraushalten, den Vorteil suchen; Es ist eine Moral des Überlebens, gegensätzlich zu Fierros Ratschlägen",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "wry, rustic, firelight",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/15/": {
+  "visuals": "old man giving advice to boy; mate and bottle on rustic table; rural proverb written on paper; wily old gaucho smiling; gaucho campfire storytelling scene",
+  "avoid": "alcohol abuse; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 15 ?",
+  "points": "Le garçon se rappelle les maximes de Vizcacha entre deux gorgées; Se lier au juge, ne pas se mêler de rien, chercher son avantage; C'est une morale de survie, opposée aux conseils de Fierro",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "wry, rustic, firelight",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/15/": {
+  "visuals": "old man giving advice to boy; mate and bottle on rustic table; rural proverb written on paper; wily old gaucho smiling; gaucho campfire storytelling scene",
+  "avoid": "alcohol abuse; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 15?",
+  "points": "O rapaz lembra as máximas que Vizcacha lhe dava entre um gole e outro; Fazer-se amigo do juiz, não se meter e buscar a conveniência; É uma moral de sobrevivência, oposta à dos conselhos de Fierro",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "wry, rustic, firelight",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/16/": {
+  "visuals": "old man sick in bed; folk healer with herbs; rural dogs near rancho; dim rancho interior; lone hut in countryside",
+  "avoid": "hospital; modern doctor; blood; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Was geschieht in Gesang 16?",
+  "points": "Vizcacha erkrankt schwer und der Junge sucht Heilerinnen; Ein Zuhörer unterbricht, um ein Wort zu berichtigen, und der Sänger fährt fort; Der Alte verflucht die Heiligen und stirbt in seinem Rancho",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "somber, dim, rustic",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/16/": {
+  "visuals": "old man sick in bed; folk healer with herbs; rural dogs near rancho; dim rancho interior; lone hut in countryside",
+  "avoid": "hospital; modern doctor; blood; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Que se passe-t-il au chant 16 ?",
+  "points": "Vizcacha tombe gravement malade et le garçon cherche des guérisseuses; Un auditeur interrompt pour corriger un mot et le chanteur poursuit; Le vieux maudit les saints et meurt dans son rancho",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "somber, dim, rustic",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/17/": {
+  "visuals": "old rural tools and saddlery pile; neighbors gathering outside rancho; rural mayor with documents; old leather horse tack; dusty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 17?",
+  "points": "Der Alkalde kommt mit den Nachbarn, die sich an die Tricks des Alten erinnern; Unter seinen Sachen liegt ein Haufen Krimskrams und altes Zaumzeug; Der Junge denkt an die Kühe seiner Tante, das ihm zustehende Erbe",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "dusty, wry, rustic",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/17/": {
+  "visuals": "old rural tools and saddlery pile; neighbors gathering outside rancho; rural mayor with documents; old leather horse tack; dusty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 17 ?",
+  "points": "L'alcalde arrive avec les voisins, qui rappellent les ruses du vieux; Parmi ses affaires, un tas de bric-à-brac et de vieux harnais; Le garçon pense aux vaches de sa tante, l'héritage qui lui revenait",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "dusty, wry, rustic",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/18/": {
+  "visuals": "boy alone with dogs at night; wooden cross rosary in hand; lone rancho under moon; boy running across dark field; howling dog on pampas",
+  "avoid": "horror monster; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 18?",
+  "points": "Allein mit dem Toten und den Hunden betet der Junge; Von Heulen und Vorzeichen erschreckt, flieht er aus dem Rancho; Vizcacha wird ohne Totenwache begraben, die Erinnerung bringt Albträume",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "eerie, dark, lonely",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/18/": {
+  "visuals": "boy alone with dogs at night; wooden cross rosary in hand; lone rancho under moon; boy running across dark field; howling dog on pampas",
+  "avoid": "horror monster; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 18 ?",
+  "points": "Seul avec le mort et les chiens, le garçon prie; Effrayé par les hurlements et les présages, il fuit le rancho; Vizcacha est enterré sans veillée et le souvenir laisse des cauchemars",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "eerie, dark, lonely",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/19/": {
+  "visuals": "young man sadly watching woman; village priest in old church; fortune teller with herbs; old rural church exterior; young man walking to frontier",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 19?",
+  "points": "Er verliebt sich in eine Witwe, die ihn abweist; Ein Wahrsager verkauft ihm absurde Heilmittel; Der Pfarrer rät dem Richter, ihn fortzuschicken: an die Grenze",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "wry, wistful, rustic",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/19/": {
+  "visuals": "young man sadly watching woman; village priest in old church; fortune teller with herbs; old rural church exterior; young man walking to frontier",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 19 ?",
+  "points": "Il tombe amoureux d'une veuve qui le repousse; Un devin lui vend des remèdes absurdes; Le curé conseille au juge de l'éloigner et on l'envoie à la frontière",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "wry, wistful, rustic",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/20/": {
+  "visuals": "family celebrating reunion by campfire; young man with guitar entering circle; gauchos sharing mate; guitar being passed hand to hand; pampas night gathering",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 20?",
+  "points": "Fierro und seine Söhne feiern das Wiedersehen; Ein unbekannter junger Mann bittet, sich anzuschließen, und um einen Segen; Er nennt nur seinen Spitznamen Picardía und nimmt die Gitarre",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "warm, expectant, firelight",
+  "category": "music"
+ },
+ "/fr/etudiants/retour/20/": {
+  "visuals": "family celebrating reunion by campfire; young man with guitar entering circle; gauchos sharing mate; guitar being passed hand to hand; pampas night gathering",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 20 ?",
+  "points": "Fierro et ses fils fêtent les retrouvailles; Un jeune inconnu demande à se joindre à eux et une bénédiction; Il ne donne que son surnom, Picardía, et prend la guitare",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "warm, expectant, firelight",
+  "category": "music"
+ },
+ "/de/studierende/vuelta/21/": {
+  "visuals": "sheep herd and shepherd boy; traveling circus tightrope walkers; old rural house with aunts; boy kneeling praying comedically; dusty village street",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 21?",
+  "points": "Seine Mutter Inocencia starb früh, seinen Vater kannte er nicht; Er hütet Schafe für einen grausamen Herrn und zieht mit Akrobaten fort; Tanten ziehen ihn auf, mit Gebeten, die in Komödie enden",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "wry, tender, rustic",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/21/": {
+  "visuals": "sheep herd and shepherd boy; traveling circus tightrope walkers; old rural house with aunts; boy kneeling praying comedically; dusty village street",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 21 ?",
+  "points": "Sa mère, Inocencia, mourut tôt et il n'a pas connu son père; Il garde des moutons pour un maître cruel et part avec des acrobates; Des tantes l'élèvent, avec des prières qui tournent à la comédie",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "wry, tender, rustic",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/22/": {
+  "visuals": "playing cards on wooden table; pulpería card game close up; deck of old playing cards; gamblers in old tavern; hands shuffling cards",
+  "avoid": "casino; slot machine; poker chips; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Was geschieht in Gesang 22?",
+  "points": "In die Nationalgarde eingetragen, lernt er, beim Kartenspiel zu betrügen; Er tut sich mit einem Händler zusammen, um Arglose auszunehmen; Er beschreibt die Kniffe beim Truco und nennt das Spiel ein Laster",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "wry, smoky, rustic",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/22/": {
+  "visuals": "playing cards on wooden table; pulpería card game close up; deck of old playing cards; gamblers in old tavern; hands shuffling cards",
+  "avoid": "casino; slot machine; poker chips; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Que se passe-t-il au chant 22 ?",
+  "points": "Inscrit dans la Garde nationale, il apprend à tricher aux cartes; Il s'associe à un pulpero pour plumer les naïfs; Il décrit les tours du truco et finit par appeler le jeu un vice",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "wry, smoky, rustic",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/23/": {
+  "visuals": "card game at rural general store; stern officer in nineteenth century uniform; merchant with goods wagon; public humiliation in village square; old barracks entrance",
+  "avoid": "modern army; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 23?",
+  "points": "Er gewinnt beim Kartenspiel die Ware eines Hausierers; Ein Offizier droht mit der Kaserne, weil das Spiel verboten war; Der Offizier fordert einen Teil des Gewinns und verspottet ihn öffentlich",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "tense, wry, historical",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/23/": {
+  "visuals": "card game at rural general store; stern officer in nineteenth century uniform; merchant with goods wagon; public humiliation in village square; old barracks entrance",
+  "avoid": "modern army; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 23 ?",
+  "points": "Il gagne aux cartes la marchandise d'un colporteur; Un officier le menace de la caserne car le jeu était interdit; L'officier exige une part du gain puis le ridiculise en public",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "tense, wry, historical",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/24/": {
+  "visuals": "nineteenth century voting ballot box; rural election day crowd; stocks wooden punishment device; officer demanding vote; village square with voters",
+  "avoid": "modern election; voting machine; campaign poster; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Was geschieht in Gesang 24?",
+  "points": "Bei den Wahlen verlangt der Offizier, den Kandidaten des Komitees zu wählen; Picardía verteidigt sein Recht, zu wählen, wie er will; Man schlägt ihn mit Säbeln und steckt ihn in den Stock",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "tense, satirical, historical",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/24/": {
+  "visuals": "nineteenth century voting ballot box; rural election day crowd; stocks wooden punishment device; officer demanding vote; village square with voters",
+  "avoid": "modern election; voting machine; campaign poster; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Que se passe-t-il au chant 24 ?",
+  "points": "Aux élections, l'officier exige qu'il vote pour le candidat du comité; Picardía défend son droit de voter comme il veut; On le frappe du plat du sabre et on le met au cep",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "tense, satirical, historical",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/25/": {
+  "visuals": "men being recruited for frontier; mothers pleading with officials; nineteenth century recruitment officer; village square with soldiers; women crying at roadside",
+  "avoid": "modern army; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 25?",
+  "points": "Nach den Wahlen sammelt eine Streife Männer für die Grenze; Der Kommandant erfindet jedem ein Vergehen und trägt ihn ein; Mütter, Schwestern und Frauen flehen, doch der Richter sagt, der Kommandant entscheide",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "bleak, tense, historical",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/25/": {
+  "visuals": "men being recruited for frontier; mothers pleading with officials; nineteenth century recruitment officer; village square with soldiers; women crying at roadside",
+  "avoid": "modern army; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 25 ?",
+  "points": "Après les élections, une patrouille rassemble des hommes pour la frontière; Le commandant invente une faute à chacun et l'inscrit; Mères, sœurs et épouses supplient, mais le juge dit que le commandant décide",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "bleak, tense, historical",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/26/": {
+  "visuals": "young man reading old document; old family letter by candlelight; gaucho looking at horizon; mother and son memory scene; old rural crossroads",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 26?",
+  "points": "Der Kommandant sagt ihm, er werde ein Verbrecher wie sein Vater; Picardía erfährt, dass er der Sohn von Sergeant Cruz ist; So erfüllt sich Cruz' Bitte",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "emotional, quiet, revelation",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/26/": {
+  "visuals": "young man reading old document; old family letter by candlelight; gaucho looking at horizon; mother and son memory scene; old rural crossroads",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 26 ?",
+  "points": "Le commandant lui dit qu'il sera un criminel comme son père; Picardía découvre qu'il est le fils du sergent Cruz; Ainsi s'accomplit la demande de Cruz",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "emotional, quiet, revelation",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/27/": {
+  "visuals": "militia soldiers without uniforms; barefoot men in frontier fort; frontier outpost on grassland; soldier on guard at dawn; nineteenth century frontier militia",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 27?",
+  "points": "Er erzählt von seinem Dienst in den Grenzmilizen; Arbeit ohne Sold, ohne Uniform, Strafen und Entlassungen ohne Papiere; Er fordert, dass die Regierung die Männer bezahlt, die sie aufruft",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/27/": {
+  "visuals": "militia soldiers without uniforms; barefoot men in frontier fort; frontier outpost on grassland; soldier on guard at dawn; nineteenth century frontier militia",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 27 ?",
+  "points": "Il raconte son service dans les milices de frontière; Travail sans solde, sans uniforme, punitions et renvois sans papiers; Il demande que le gouvernement paie les hommes qu'il convoque",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/28/": {
+  "visuals": "sacks of food rations in storehouse; officer counting supplies; hungry soldier with empty plate; old army kitchen; supply wagon on dusty road",
+  "avoid": "modern army; fast food; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 28?",
+  "points": "Lieferanten und Offiziere behalten die Rationen der Soldaten; Auf jeder Stufe kommt weniger an, bis dem Soldaten nichts bleibt; Er erzählt es als Gehilfe eines Offiziers, genannt die Hexe",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "bleak, satirical, gritty",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/28/": {
+  "visuals": "sacks of food rations in storehouse; officer counting supplies; hungry soldier with empty plate; old army kitchen; supply wagon on dusty road",
+  "avoid": "modern army; fast food; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 28 ?",
+  "points": "Fournisseurs et officiers gardent les rations des soldats; À chaque échelon, il en arrive moins, jusqu'à ce qu'il ne reste rien; Il le raconte en aide d'un officier surnommé la Sorcière",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "bleak, satirical, gritty",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/29/": {
+  "visuals": "guitar being picked up by newcomer; gauchos silent around circle; two guitarists facing each other; night gathering under stars; crowd listening at pulpería",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 29?",
+  "points": "Nach Picardías Erzählung tritt ein Schwarzer ein und nimmt die Gitarre; Er fordert Martín Fierro zu einer Payada heraus und Fierro nimmt an; Alle werden still",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "tense, musical, firelight",
+  "category": "music"
+ },
+ "/fr/etudiants/retour/29/": {
+  "visuals": "guitar being picked up by newcomer; gauchos silent around circle; two guitarists facing each other; night gathering under stars; crowd listening at pulpería",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 29 ?",
+  "points": "Après le récit de Picardía, un homme noir entre et prend la guitare; Il défie Martín Fierro à une payada et Fierro accepte; Tout le monde se tait",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "tense, musical, firelight",
+  "category": "music"
+ },
+ "/de/studierende/vuelta/30/": {
+  "visuals": "two guitarists in singing duel; gauchos listening around fire; night sky over pampas; open book with verses; old pulpería interior with guitar",
+  "avoid": "rap battle; pop concert; microphone studio; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Was geschieht in Gesang 30?",
+  "points": "Sie fragen und antworten über Himmel, Erde, Meer und Nacht; Sie singen auch von Liebe, Gesetz, Zeit und Maß; Der Moreno sagt, das Gesetz sei wie ein Spinnennetz",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "musical, tense, firelight",
+  "category": "music"
+ },
+ "/fr/etudiants/retour/30/": {
+  "visuals": "two guitarists in singing duel; gauchos listening around fire; night sky over pampas; open book with verses; old pulpería interior with guitar",
+  "avoid": "rap battle; pop concert; microphone studio; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Que se passe-t-il au chant 30 ?",
+  "points": "Ils s'interrogent sur le ciel, la terre, la mer et la nuit; Ils chantent aussi l'amour, la loi, le temps et la mesure; Le Moreno dit que la loi est comme une toile d'araignée",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "musical, tense, firelight",
+  "category": "music"
+ },
+ "/de/studierende/vuelta/31/": {
+  "visuals": "men calming a fight; riders resting by stream at night; creek in pampas under moon; poor travelers sleeping outdoors; farewell between father and sons",
+  "avoid": "knife fight; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 31?",
+  "points": "Die Anwesenden verhindern den Kampf; Fierro und die jungen Männer verbringen die Nacht an einem Bach; Armut erlaubt ihnen nicht, zusammenzubleiben, also beschließen sie, sich zu trennen",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "tense, tender, night",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/31/": {
+  "visuals": "men calming a fight; riders resting by stream at night; creek in pampas under moon; poor travelers sleeping outdoors; farewell between father and sons",
+  "avoid": "knife fight; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 31 ?",
+  "points": "Les présents empêchent le combat; Fierro et les jeunes passent la nuit près d'un ruisseau; La pauvreté les empêche de rester ensemble, ils décident de se séparer",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "tense, tender, night",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/32/": {
+  "visuals": "elderly gaucho father talking to sons; campfire on pampas at night; two young men on horseback; handwritten verse on old paper; open old book of poetry",
+  "avoid": "modern family dinner; therapy session; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 32?",
+  "points": "Fierro rät seinen beiden Söhnen und dem Sohn von Cruz; Er spricht von Freundschaft, Arbeit, Klugheit, Achtung vor Älteren und Streitvermeidung; Dabei steht die meistzitierte Strophe: Die Brüder sollen einig sein",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/32/": {
+  "visuals": "elderly gaucho father talking to sons; campfire on pampas at night; two young men on horseback; handwritten verse on old paper; open old book of poetry",
+  "avoid": "modern family dinner; therapy session; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 32 ?",
+  "points": "Fierro conseille ses deux fils et le fils de Cruz; Il parle d'amitié, de travail, de prudence, de respect des anciens; Il y a la strophe la plus citée : que les frères soient unis",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/de/studierende/vuelta/33/": {
+  "visuals": "four riders parting on pampas; riders silhouettes at sunset; old school building rural; rural church and school; open book at final page",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was geschieht in Gesang 33?",
+  "points": "Die vier trennen sich mit einem Geheimnis, das der Erzähler nicht verrät; Sie vereinbaren, ihre Namen zu ändern; Die Schlussstimme fordert für den Gaucho Haus, Schule, Kirche und Rechte",
+  "cta": "Den Gesang lesen auf martinfierro.org",
+  "mood": "epic, hopeful, farewell",
+  "category": "people"
+ },
+ "/fr/etudiants/retour/33/": {
+  "visuals": "four riders parting on pampas; riders silhouettes at sunset; old school building rural; rural church and school; open book at final page",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que se passe-t-il au chant 33 ?",
+  "points": "Les quatre se séparent avec un secret que le narrateur ne révèle pas; Ils conviennent de changer de nom; La voix finale demande pour le gaucho maison, école, église et droits",
+  "cta": "Lisez le chant sur martinfierro.org",
+  "mood": "epic, hopeful, farewell",
+  "category": "people"
  }
 }
