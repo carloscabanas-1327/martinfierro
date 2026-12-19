@@ -295,5 +295,122 @@
   "cta": "Read the full summary at martinfierro.org",
   "mood": "dramatic, dusty, sepia",
   "category": "people"
+ },
+ "/revista/quienes-eran-los-gauchos/": {
+  "visuals": "gaucho on horseback herding cattle; gaucho lassoing cow in pampas; gaucho playing guitar at sunset; gaucho drinking mate by campfire; leather saddle and tack close up",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; mexican charro; sombrero",
+  "hook": "¿Gaucho libre o delincuente? La historia es más compleja.",
+  "points": "No existió un único gaucho: hubo peones, soldados y trabajadores rurales; Las levas y el control social afectaron de forma desigual a la campaña; El gaucho de Hernández no es un retrato de todos",
+  "cta": "Leé la nota completa en martinfierro.org",
+  "mood": "rustic, historical, warm",
+  "category": "people"
+ },
+ "/revista/pulperias-y-sociabilidad/": {
+  "visuals": "old rural general store in pampas; gaucho drinking at wooden counter; gaucho guitar player in tavern; whitewashed colonial building Argentina; old wooden bridge in countryside",
+  "avoid": "modern supermarket; online shopping; saloon cowboy; bar nightlife; knife fight",
+  "hook": "¿Una pulpería era solo una taberna? No.",
+  "points": "Reunía vecinos, peones y viajeros para comerciar, conversar y escuchar música; La tradición oral une La Blanqueada con el puente de 1857, sin probar fecha; La Blanqueada, en San Antonio de Areco, tiene registro patrimonial oficial",
+  "cta": "Leé la nota completa en martinfierro.org",
+  "mood": "warm, rustic, folk guitar",
+  "category": "places"
+ },
+ "/en/magazine/pulperias/": {
+  "visuals": "old rural general store in pampas; gaucho drinking at wooden counter; gaucho guitar player in tavern; whitewashed colonial building Argentina; old wooden bridge in countryside",
+  "avoid": "modern supermarket; online shopping; saloon cowboy; bar nightlife; knife fight",
+  "hook": "Was a pulpería just a tavern? Not quite.",
+  "points": "It brought neighbors, workers and travelers together for provisions, news and music; Oral tradition links La Blanqueada to the 1857 bridge, a date still unproven; La Blanqueada, in San Antonio de Areco, has a documented heritage record",
+  "cta": "Read the full article at martinfierro.org",
+  "mood": "warm, rustic, folk guitar",
+  "category": "places"
+ },
+ "/revista/vida-en-los-fortines/": {
+  "visuals": "nineteenth century frontier fort in pampas; wattle and daub hut close up; old wooden palisade fort; soldiers on horseback in grassland; lone rancho on pampas plain",
+  "avoid": "modern military; castle; war battle; weapons; blood",
+  "hook": "¿Cómo se vivía realmente en un fortín?",
+  "points": "No todos los fuertes y fortines eran iguales ni tenían el mismo plano; Las viviendas eran de quincha: ramas y cañas rellenas de barro; Las fotos de 1883 son posteriores al poema y no ilustran sus escenas",
+  "cta": "Leé la nota completa en martinfierro.org",
+  "mood": "dusty, austere, historical",
+  "category": "places"
+ },
+ "/en/magazine/frontier-forts/": {
+  "visuals": "nineteenth century frontier fort in pampas; wattle and daub hut close up; old wooden palisade fort; soldiers on horseback in grassland; lone rancho on pampas plain",
+  "avoid": "modern military; castle; war battle; weapons; blood",
+  "hook": "What was daily life in a frontier fort really like?",
+  "points": "Not every fort looked alike: layouts varied by place and time; Dwellings used quincha: branches and reeds combined with mud; The 1883 photographs postdate the first edition of Martín Fierro",
+  "cta": "Read the full article at martinfierro.org",
+  "mood": "dusty, austere, historical",
+  "category": "places"
+ },
+ "/revista/mujeres-fortineras/": {
+  "visuals": "women and children in frontier settlement; woman cooking over open fire outdoors; old ceramic plates close up; nineteenth century fort in grassland; woman with shawl walking in pampas",
+  "avoid": "modern women; fashion model; battlefield; weapons; city street",
+  "hook": "¿Quiénes eran las mujeres de los fortines?",
+  "points": "Las fortineras acompañaban a soldados o formaban parte de la vida militar; Domiciana Correa es recordada en Carhué como fortinera, partera y curandera; Las mujeres del poema no equivalen a un retrato de las fortineras",
+  "cta": "Leé la nota completa en martinfierro.org",
+  "mood": "quiet, historical, humble",
+  "category": "people"
+ },
+ "/en/magazine/women-of-the-frontier/": {
+  "visuals": "women and children in frontier settlement; woman cooking over open fire outdoors; old ceramic plates close up; nineteenth century fort in grassland; woman with shawl walking in pampas",
+  "avoid": "modern women; fashion model; battlefield; weapons; city street",
+  "hook": "Who were the women of the frontier forts?",
+  "points": "Fortineras were women who accompanied soldiers or lived within military life; Domiciana Correa is remembered in Carhué as fortinera, midwife and healer; The women in the poem are not a portrait of the fortineras",
+  "cta": "Read the full article at martinfierro.org",
+  "mood": "quiet, historical, humble",
+  "category": "people"
+ },
+ "/revista/frontera-pueblos-indigenas/": {
+  "visuals": "historical map of Argentina southern frontier; pampas plains with wild horses; nineteenth century rider on horseback; old fort ruins on grassland; vintage map with border lines",
+  "avoid": "cowboys and indians cliche; war paint; feathered headdress; hollywood western; tipi",
+  "hook": "¿La frontera era solo guerra? La historia dice más.",
+  "points": "La frontera se movió entre 1779 y 1879: no era una línea fija; Hubo asentamientos, acuerdos y participación militar indígena; El poema cuenta la frontera desde la mirada de Fierro",
+  "cta": "Leé la nota completa en martinfierro.org",
+  "mood": "serious, historical, vast plains",
+  "category": "places"
+ },
+ "/en/magazine/indigenous-peoples-frontier/": {
+  "visuals": "historical map of Argentina southern frontier; pampas plains with wild horses; nineteenth century rider on horseback; old fort ruins on grassland; vintage map with border lines",
+  "avoid": "cowboys and indians cliche; war paint; feathered headdress; hollywood western; tipi",
+  "hook": "Was the frontier only war? History says more.",
+  "points": "The frontier moved between 1779 and 1879 and was not a fixed line; There were Indigenous settlements, agreements and military participation; The poem tells the frontier from Fierro's point of view",
+  "cta": "Read the full article at martinfierro.org",
+  "mood": "serious, historical, vast plains",
+  "category": "places"
+ },
+ "/revista/dia-de-la-tradicion-10-de-noviembre/": {
+  "visuals": "gaucho parade on horseback celebration; folk dancers in traditional gaucho clothing; Argentine flag with gauchos; open poetry book with mate; children at school folk festival",
+  "avoid": "halloween; carnival; mexican festival; cowboy rodeo; sombrero",
+  "hook": "¿Por qué se celebra el 10 de noviembre en Argentina?",
+  "points": "Recuerda el nacimiento de José Hernández el 10 de noviembre de 1834; Primero fue la ley provincial 4756 de 1939, la nacional llegó en 1975; Martín Fierro apareció en 1872 y 1879",
+  "cta": "Leé la nota completa en martinfierro.org",
+  "mood": "festive, proud, folk",
+  "category": "people"
+ },
+ "/en/magazine/day-of-tradition/": {
+  "visuals": "gaucho parade on horseback celebration; folk dancers in traditional gaucho clothing; Argentine flag with gauchos; open poetry book with mate; children at school folk festival",
+  "avoid": "halloween; carnival; mexican festival; cowboy rodeo; sombrero",
+  "hook": "Why does Argentina celebrate November 10?",
+  "points": "It marks the birth of José Hernández on November 10, 1834; Buenos Aires Province created it in 1939, national recognition came in 1975; Martín Fierro appeared in 1872 and 1879",
+  "cta": "Read the full article at martinfierro.org",
+  "mood": "festive, proud, folk",
+  "category": "people"
+ },
+ "/revista/dia-de-la-tradicion-vs-dia-nacional-del-gaucho/": {
+  "visuals": "gaucho parade on horseback celebration; folk dancers in traditional gaucho clothing; Argentine flag with gauchos; open poetry book with mate; children at school folk festival",
+  "avoid": "halloween; carnival; mexican festival; cowboy rodeo; sombrero",
+  "hook": "¿Día de la Tradición o del Gaucho? No es igual.",
+  "points": "El 10 de noviembre recuerda a Hernández y celebra las tradiciones; El 6 de diciembre homenajea al gaucho y a la publicación de 1872; Ninguna de las dos fechas es feriado nacional",
+  "cta": "Leé la nota completa en martinfierro.org",
+  "mood": "festive, proud, folk",
+  "category": "people"
+ },
+ "/en/magazine/tradition-day-vs-national-gaucho-day/": {
+  "visuals": "gaucho parade on horseback celebration; folk dancers in traditional gaucho clothing; Argentine flag with gauchos; open poetry book with mate; children at school folk festival",
+  "avoid": "halloween; carnival; mexican festival; cowboy rodeo; sombrero",
+  "hook": "Tradition Day or Gaucho Day? They are not the same.",
+  "points": "November 10 marks Hernández's birth and celebrates traditions; December 6 honors the gaucho and the 1872 publication; The two dates are linked to Martín Fierro but commemorate different things",
+  "cta": "Read the full article at martinfierro.org",
+  "mood": "festive, proud, folk",
+  "category": "people"
  }
 }
