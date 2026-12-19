@@ -84,7 +84,7 @@
   "visuals": "masonic square and compass symbol; old diploma parchment with seal; vintage portrait nineteenth century man; old stone lodge hall interior; antique book and quill on desk",
   "avoid": "hooded figures; occult ritual; conspiracy; satanic symbols; modern businessmen",
   "hook": "L'auteur de Martín Fierro était-il franc-maçon ? Un diplôme répond.",
-  "points": "Un diplôme de 1864 le documente comme maître maçon de la loge Asilo del Litoral; On ignore quand et où il a été initié; Franc-maçonnerie et spiritisme sont deux questions distinctes",
+  "points": "Un diplôme de 1864 le documente comme maître maçon de l'Asilo del Litoral; On ignore quand et où il a été initié; Franc-maçonnerie et spiritisme sont deux questions distinctes",
   "cta": "Lisez l'article complet sur martinfierro.org",
   "mood": "serious, historical, sepia",
   "category": "education"
@@ -160,5 +160,140 @@
   "cta": "全文は martinfierro.org で",
   "mood": "serious, historical, sepia",
   "category": "education"
+ },
+ "/revista/ombu/": {
+  "visuals": "ombu tree on pampas grassland; large ombu tree trunk close up; ombu tree shade in Buenos Aires park; gaucho resting under big tree; pampas grass field at sunset",
+  "avoid": "palm tree; oak forest; baobab; tropical beach; desert; tropical fruit",
+  "hook": "¿El ombú es un árbol o una hierba gigante?",
+  "points": "Es Phytolacca dioica, con tronco ensanchado y flores en plantas separadas; Se lo llama árbol o hierba según qué característica se mire; Un ombú solitario es una imagen cultural: no toda la pampa era igual",
+  "cta": "Leé el artículo completo en martinfierro.org",
+  "mood": "calm, warm, open pampas",
+  "category": "nature"
+ },
+ "/en/magazine/ombu/": {
+  "visuals": "ombu tree on pampas grassland; large ombu tree trunk close up; ombu tree shade in Buenos Aires park; gaucho resting under big tree; pampas grass field at sunset",
+  "avoid": "palm tree; oak forest; baobab; tropical beach; desert; tropical fruit",
+  "hook": "Is the ombú a tree or a giant herb?",
+  "points": "Phytolacca dioica has a swollen trunk base and separate male and female plants; Tree and giant herb each describe a different feature; A solitary ombú is a cultural image, not every pampas landscape",
+  "cta": "Read the full article at martinfierro.org",
+  "mood": "calm, warm, open pampas",
+  "category": "nature"
+ },
+ "/it/rivista/ombu/": {
+  "visuals": "ombu tree on pampas grassland; large ombu tree trunk close up; ombu tree shade in Buenos Aires park; gaucho resting under big tree; pampas grass field at sunset",
+  "avoid": "palm tree; oak forest; baobab; tropical beach; desert; tropical fruit",
+  "hook": "L'ombú è un albero o un'erba gigante?",
+  "points": "È la Phytolacca dioica, con tronco rigonfio e fiori su piante separate; Albero o erba gigante: ogni definizione indica una caratteristica diversa; Un ombú isolato è un'immagine culturale: non tutta la pampa era uguale",
+  "cta": "Leggi l'articolo completo su martinfierro.org",
+  "mood": "calm, warm, open pampas",
+  "category": "nature"
+ },
+ "/pt/revista/umbu/": {
+  "visuals": "ombu tree on pampas grassland; large ombu tree trunk close up; ombu tree shade in Buenos Aires park; gaucho resting under big tree; pampas grass field at sunset",
+  "avoid": "palm tree; oak forest; baobab; tropical beach; desert; tropical fruit",
+  "hook": "O umbu do Pampa é uma árvore ou uma erva gigante?",
+  "points": "É a Phytolacca dioica, com base do tronco alargada e flores em plantas separadas; Árvore ou erva gigante: cada nome destaca uma característica; Um umbu solitário é uma imagem cultural: nem todo o Pampa era igual",
+  "cta": "Leia o artigo completo em martinfierro.org",
+  "mood": "calm, warm, open pampas",
+  "category": "nature"
+ },
+ "/fr/revue/ombu/": {
+  "visuals": "ombu tree on pampas grassland; large ombu tree trunk close up; ombu tree shade in Buenos Aires park; gaucho resting under big tree; pampas grass field at sunset",
+  "avoid": "palm tree; oak forest; baobab; tropical beach; desert; tropical fruit",
+  "hook": "L'ombú est-il un arbre ou une herbe géante ?",
+  "points": "C'est le Phytolacca dioica, au tronc renflé et aux fleurs sur des pieds séparés; Arbre ou herbe géante : chaque nom désigne une caractéristique; Un ombú isolé est une image culturelle : toute la pampa n'était pas ainsi",
+  "cta": "Lisez l'article complet sur martinfierro.org",
+  "mood": "calm, warm, open pampas",
+  "category": "nature"
+ },
+ "/de/magazin/ombu/": {
+  "visuals": "ombu tree on pampas grassland; large ombu tree trunk close up; ombu tree shade in Buenos Aires park; gaucho resting under big tree; pampas grass field at sunset",
+  "avoid": "palm tree; oak forest; baobab; tropical beach; desert; tropical fruit",
+  "hook": "Ist der Ombú ein Baum oder ein Riesenkraut?",
+  "points": "Phytolacca dioica hat eine verdickte Stammbasis und getrennte männliche und weibliche Pflanzen; Baum oder Riesenkraut: jede Bezeichnung betont ein anderes Merkmal; Ein einzelner Ombú ist ein kulturelles Bild, nicht jede Pampa sah so aus",
+  "cta": "Den ganzen Artikel lesen auf martinfierro.org",
+  "mood": "calm, warm, open pampas",
+  "category": "nature"
+ },
+ "/ru/zhurnal/ombu/": {
+  "visuals": "ombu tree on pampas grassland; large ombu tree trunk close up; ombu tree shade in Buenos Aires park; gaucho resting under big tree; pampas grass field at sunset",
+  "avoid": "palm tree; oak forest; baobab; tropical beach; desert; tropical fruit",
+  "hook": "Омбу — дерево или гигантская трава?",
+  "points": "У Phytolacca dioica утолщённое основание ствола, мужские и женские цветки на разных растениях; Дерево или гигантская трава: каждое название указывает на свой признак; Одинокое омбу — культурный образ, не вся пампа была такой",
+  "cta": "Полная статья на martinfierro.org",
+  "mood": "calm, warm, open pampas",
+  "category": "nature"
+ },
+ "/zh/zazhi/ombu/": {
+  "visuals": "ombu tree on pampas grassland; large ombu tree trunk close up; ombu tree shade in Buenos Aires park; gaucho resting under big tree; pampas grass field at sunset",
+  "avoid": "palm tree; oak forest; baobab; tropical beach; desert; tropical fruit",
+  "hook": "翁布树是树，还是巨型草本？",
+  "points": "翁布树树干基部膨大，雄花和雌花长在不同植株上; 称“树”或“巨型草本”，各自强调不同的特征; 孤立的翁布树是文化意象，并非所有潘帕斯景观都如此",
+  "cta": "全文请见 martinfierro.org",
+  "mood": "calm, warm, open pampas",
+  "category": "nature"
+ },
+ "/ja/zasshi/ombu/": {
+  "visuals": "ombu tree on pampas grassland; large ombu tree trunk close up; ombu tree shade in Buenos Aires park; gaucho resting under big tree; pampas grass field at sunset",
+  "avoid": "palm tree; oak forest; baobab; tropical beach; desert; tropical fruit",
+  "hook": "オンブーは木か、それとも巨大な草か？",
+  "points": "幹の根元が膨らみ、雄花と雌花は別々の株につく; 「木」か「巨大な草」かは、どの特徴を指すかの違い; 孤立したオンブーは文化的イメージで、パンパの景観は一様ではない",
+  "cta": "全文は martinfierro.org で",
+  "mood": "calm, warm, open pampas",
+  "category": "nature"
+ },
+ "/que-es-un-gaucho/": {
+  "visuals": "gaucho on horseback in pampas; gaucho herding cattle on horse; gaucho drinking mate by campfire; gaucho playing guitar at sunset; leather saddle and rope close up",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; mexican charro; sombrero",
+  "hook": "¿Quién fue realmente el gaucho? Más que un símbolo.",
+  "points": "Fue el jinete que vivía del trabajo con ganado y caballo; Fue peón, domador, arriero y muchas veces soldado; Con Martín Fierro pasó a ser símbolo literario de la identidad argentina",
+  "cta": "Leé la guía completa en martinfierro.org",
+  "mood": "rustic, warm, open plains",
+  "category": "people"
+ },
+ "/en/what-is-a-gaucho/": {
+  "visuals": "gaucho on horseback in pampas; gaucho herding cattle on horse; gaucho drinking mate by campfire; gaucho playing guitar at sunset; leather saddle and rope close up",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; mexican charro; sombrero",
+  "hook": "What was a gaucho, beyond the Argentine emblem?",
+  "points": "Gauchos were horsemen who worked cattle across the Río de la Plata grasslands; Their lives were shaped by hard labor, shifting laws and unequal access to land; In Martín Fierro the gaucho became poetry's central speaking figure",
+  "cta": "Read the full guide at martinfierro.org",
+  "mood": "rustic, warm, open plains",
+  "category": "people"
+ },
+ "/martin-fierro-frases/": {
+  "visuals": "old book of poetry open on table; gaucho guitar close up; gaucho with mate by campfire; pampas landscape at sunset; hand writing with quill pen",
+  "avoid": "modern motivational quotes; business meeting; social media; cowboy western",
+  "hook": "¿De dónde salen esas frases que todos repetimos?",
+  "points": "Reúne las 25 frases más famosas con su estrofa y su canto; Los hermanos sean unidos pertenece al canto XXXII de La vuelta; Cada frase indica quién la dice y qué significa",
+  "cta": "Leé las 25 frases en martinfierro.org",
+  "mood": "warm, literary, sepia",
+  "category": "education"
+ },
+ "/martin-fierro-preguntas-y-respuestas/": {
+  "visuals": "student reading book in library; old leather bound book on desk; gaucho on horseback silhouette; open notebook with pen; pampas landscape at dusk",
+  "avoid": "exam stress; modern classroom tech; cowboy western; quiz show",
+  "hook": "¿Novela o poema? Las 20 dudas sobre Martín Fierro.",
+  "points": "Es un poema narrativo en verso, no una novela; Tiene dos partes: La ida con 13 cantos y La vuelta con 33; Suma 46 cantos y 7.210 versos",
+  "cta": "Respuestas completas en martinfierro.org",
+  "mood": "calm, studious, warm",
+  "category": "education"
+ },
+ "/martin-fierro-resumen/": {
+  "visuals": "gaucho ranch at sunset in pampas; nineteenth century frontier fort; gaucho riding horse alone; old book open with candle; gaucho playing guitar by fire",
+  "avoid": "modern soldiers; cowboy western; battlefield; blood",
+  "hook": "¿De qué trata Martín Fierro? Te lo resumimos.",
+  "points": "Un gaucho es enviado por la fuerza a servir en un fortín; Al volver encuentra su rancho en ruinas y su familia dispersa; Se une al sargento Cruz y cruzan juntos la frontera",
+  "cta": "Leé el resumen completo en martinfierro.org",
+  "mood": "dramatic, dusty, sepia",
+  "category": "people"
+ },
+ "/en/martin-fierro-summary/": {
+  "visuals": "gaucho ranch at sunset in pampas; nineteenth century frontier fort; gaucho riding horse alone; old book open with candle; gaucho playing guitar by fire",
+  "avoid": "modern soldiers; cowboy western; battlefield; blood",
+  "hook": "What really happens in Martín Fierro? Here is the plot.",
+  "points": "Fierro is drafted to a frontier post and suffers mistreatment; He returns to find his home lost and becomes a fugitive; Sergeant Cruz refuses to let him face his pursuers alone",
+  "cta": "Read the full summary at martinfierro.org",
+  "mood": "dramatic, dusty, sepia",
+  "category": "people"
  }
 }
