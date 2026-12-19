@@ -2,9 +2,12 @@
 import {equivalenti,hreflang,type Grupo} from '../data/equivalencias';
 import {raizMigas} from '../data/migas-raiz';
 import fechasPaginas from '../data/fechas-paginas.json';
+import clipEtiquetas from '../data/clip-etiquetas.json';
 import {nodoEntidad,type ClaveEntidad} from '../data/wikidata';
 interface Props {title:string; description?:string; lang?:string; pageType?:string; noindex?:boolean; adKind?:'article'|'category'|'transition'|'none'; lingue?:Grupo; image?:string; migas?:{label:string; href?:string}[]; faq?:{q:string;a:string}[]; sobre?:ClaveEntidad[]; menciona?:ClaveEntidad[]}
 const {title,description='Leé Martín Fierro completo: las dos partes, sus cantos, versos y un buscador.',lang='es-AR',pageType='WebPage',noindex=false,adKind='none',lingue,migas,image,faq,sobre=[],menciona=[]}=Astro.props;
+const clipRuta=Astro.url.pathname.endsWith('/')?Astro.url.pathname:Astro.url.pathname+'/';
+const clip=(clipEtiquetas as Record<string,Record<string,string>>)[clipRuta];
 const canonical=new URL(Astro.url.pathname,Astro.site).toString();
 const robotsBlocked=noindex;
 const english=lang.toLowerCase().startsWith('en');
@@ -138,6 +141,15 @@ import AvisoRecreacion from '../components/AvisoRecreacion.astro';
  <meta name="twitter:image:alt" content="Gaucho a caballo en la pampa al atardecer"/>
  <link rel="image_src" href="https://martinfierro.org/img/sitio/portada-og-1200x630.jpg"/>
  <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g,'\\u003c')}/>
+ {clip && <>
+ <meta name="clip-visuals" content={clip.visuals}/>
+ <meta name="clip-avoid" content={clip.avoid}/>
+ <meta name="clip-hook" content={clip.hook}/>
+ <meta name="clip-points" content={clip.points}/>
+ <meta name="clip-cta" content={clip.cta}/>
+ <meta name="clip-mood" content={clip.mood}/>
+ <meta name="clip-category" content={clip.category}/>
+ </>}
  <title>{title} | Martín Fierro</title>
 </head>
 <body>

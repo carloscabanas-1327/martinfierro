@@ -1,0 +1,164 @@
+{
+ "/revista/facon/": {
+  "visuals": "gaucho knife with silver handle; criollo knife in leather sheath; gaucho on horseback in pampas; blacksmith forging knife blade; silver and leather craftsmanship close up",
+  "avoid": "kitchen knife; chef cooking; crime scene; blood; street fight; switchblade",
+  "hook": "¿El facón era solo un arma? Su historia es otra.",
+  "points": "Era ante todo una herramienta de trabajo en el campo; Fierro mata a dos hombres: escenas para leer con mirada crítica; El facón de hoy reinterpreta la tradición, no copia el del siglo XIX",
+  "cta": "Leé el artículo completo en martinfierro.org",
+  "mood": "rustic, warm, leather and steel",
+  "category": "people"
+ },
+ "/revista/jose-hernandez-masoneria/": {
+  "visuals": "masonic square and compass symbol; old diploma parchment with seal; vintage portrait nineteenth century man; old stone lodge hall interior; antique book and quill on desk",
+  "avoid": "hooded figures; occult ritual; conspiracy; satanic symbols; modern businessmen",
+  "hook": "¿Fue masón el autor del Martín Fierro? Hay un diploma.",
+  "points": "Un diploma de 1864 lo acredita como Maestro Masón de Asilo del Litoral; No está probado cuándo ni dónde se inició; Masonería y espiritismo son cuestiones distintas y conviene no mezclarlas",
+  "cta": "Leé el artículo completo en martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/en/magazine/facon/": {
+  "visuals": "gaucho knife with silver handle; criollo knife in leather sheath; gaucho on horseback in pampas; blacksmith forging knife blade; silver and leather craftsmanship close up",
+  "avoid": "kitchen knife; chef cooking; crime scene; blood; street fight; switchblade",
+  "hook": "Was the gaucho knife only a weapon? Think again.",
+  "points": "Knives served everyday work, from food to livestock tasks; Fierro kills two men: scenes to read critically, not celebrate; Modern knives reinterpret tradition and are not exact nineteenth-century copies",
+  "cta": "Read the full story at martinfierro.org",
+  "mood": "rustic, warm, leather and steel",
+  "category": "people"
+ },
+ "/en/magazine/jose-hernandez-freemasonry/": {
+  "visuals": "masonic square and compass symbol; old diploma parchment with seal; vintage portrait nineteenth century man; old stone lodge hall interior; antique book and quill on desk",
+  "avoid": "hooded figures; occult ritual; conspiracy; satanic symbols; modern businessmen",
+  "hook": "Was the author of Martín Fierro a Freemason?",
+  "points": "An 1864 diploma documents him as a Master Mason of Asilo del Litoral; When and where he was initiated is not proved; Freemasonry and spiritism are separate questions",
+  "cta": "Read the full article at martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/it/rivista/facon/": {
+  "visuals": "gaucho knife with silver handle; criollo knife in leather sheath; gaucho on horseback in pampas; blacksmith forging knife blade; silver and leather craftsmanship close up",
+  "avoid": "kitchen knife; chef cooking; crime scene; blood; street fight; switchblade",
+  "hook": "Il facón era solo un'arma? La storia dice altro.",
+  "points": "Il coltello era uno strumento di lavoro quotidiano nella campagna; Fierro uccide due uomini: scene da leggere con spirito critico; Il facón di oggi reinterpreta la tradizione, non è una copia esatta",
+  "cta": "Leggi l'articolo completo su martinfierro.org",
+  "mood": "rustic, warm, leather and steel",
+  "category": "people"
+ },
+ "/it/rivista/jose-hernandez-massoneria/": {
+  "visuals": "masonic square and compass symbol; old diploma parchment with seal; vintage portrait nineteenth century man; old stone lodge hall interior; antique book and quill on desk",
+  "avoid": "hooded figures; occult ritual; conspiracy; satanic symbols; modern businessmen",
+  "hook": "L'autore del Martín Fierro era massone? C'è un diploma.",
+  "points": "Un diploma del 1864 lo documenta come Maestro Muratore della loggia Asilo del Litoral; Non è provato quando né dove sia stato iniziato; Massoneria e spiritismo sono due questioni diverse",
+  "cta": "Leggi l'articolo completo su martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/pt/revista/facon/": {
+  "visuals": "gaucho knife with silver handle; criollo knife in leather sheath; gaucho on horseback in pampas; blacksmith forging knife blade; silver and leather craftsmanship close up",
+  "avoid": "kitchen knife; chef cooking; crime scene; blood; street fight; switchblade",
+  "hook": "O facón era só uma arma? A história é outra.",
+  "points": "A faca servia ao trabalho diário do campo, não só ao combate; Fierro mata dois homens: cenas para ler com olhar crítico; O facón de hoje reinterpreta a tradição, não é cópia exata",
+  "cta": "Leia o artigo completo em martinfierro.org",
+  "mood": "rustic, warm, leather and steel",
+  "category": "people"
+ },
+ "/pt/revista/jose-hernandez-maconaria/": {
+  "visuals": "masonic square and compass symbol; old diploma parchment with seal; vintage portrait nineteenth century man; old stone lodge hall interior; antique book and quill on desk",
+  "avoid": "hooded figures; occult ritual; conspiracy; satanic symbols; modern businessmen",
+  "hook": "O autor de Martín Fierro era maçom? Há um diploma.",
+  "points": "Um diploma de 1864 o documenta como Mestre Maçom da loja Asilo del Litoral; Não está provado quando nem onde foi iniciado; Maçonaria e espiritismo são questões diferentes",
+  "cta": "Leia o artigo completo em martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/fr/revue/facon/": {
+  "visuals": "gaucho knife with silver handle; criollo knife in leather sheath; gaucho on horseback in pampas; blacksmith forging knife blade; silver and leather craftsmanship close up",
+  "avoid": "kitchen knife; chef cooking; crime scene; blood; street fight; switchblade",
+  "hook": "Le facón était-il seulement une arme ? Pas si simple.",
+  "points": "Le couteau servait d'abord au travail quotidien dans la campagne; Fierro tue deux hommes : des scènes à lire avec un regard critique; Le facón actuel réinterprète la tradition sans copier exactement le XIXe siècle",
+  "cta": "Lisez l'article complet sur martinfierro.org",
+  "mood": "rustic, warm, leather and steel",
+  "category": "people"
+ },
+ "/fr/revue/jose-hernandez-franc-maconnerie/": {
+  "visuals": "masonic square and compass symbol; old diploma parchment with seal; vintage portrait nineteenth century man; old stone lodge hall interior; antique book and quill on desk",
+  "avoid": "hooded figures; occult ritual; conspiracy; satanic symbols; modern businessmen",
+  "hook": "L'auteur de Martín Fierro était-il franc-maçon ? Un diplôme répond.",
+  "points": "Un diplôme de 1864 le documente comme maître maçon de la loge Asilo del Litoral; On ignore quand et où il a été initié; Franc-maçonnerie et spiritisme sont deux questions distinctes",
+  "cta": "Lisez l'article complet sur martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/de/magazin/facon/": {
+  "visuals": "gaucho knife with silver handle; criollo knife in leather sheath; gaucho on horseback in pampas; blacksmith forging knife blade; silver and leather craftsmanship close up",
+  "avoid": "kitchen knife; chef cooking; crime scene; blood; street fight; switchblade",
+  "hook": "War der Facón nur eine Waffe? Die Geschichte ist anders.",
+  "points": "Das Messer diente zuerst der alltäglichen Arbeit auf dem Land; Fierro tötet zwei Männer: Szenen für eine kritische Lektüre; Heutige Facones deuten die Tradition neu und sind keine exakten Kopien",
+  "cta": "Den ganzen Artikel lesen auf martinfierro.org",
+  "mood": "rustic, warm, leather and steel",
+  "category": "people"
+ },
+ "/de/magazin/jose-hernandez-freimaurerei/": {
+  "visuals": "masonic square and compass symbol; old diploma parchment with seal; vintage portrait nineteenth century man; old stone lodge hall interior; antique book and quill on desk",
+  "avoid": "hooded figures; occult ritual; conspiracy; satanic symbols; modern businessmen",
+  "hook": "War der Autor des Martín Fierro Freimaurer? Ein Diplom belegt es.",
+  "points": "Ein Diplom von 1864 belegt ihn als Meister der Loge Asilo del Litoral; Wann und wo er aufgenommen wurde, ist nicht bewiesen; Freimaurerei und Spiritismus sind zwei verschiedene Fragen",
+  "cta": "Den ganzen Artikel lesen auf martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/ru/zhurnal/fakon/": {
+  "visuals": "gaucho knife with silver handle; criollo knife in leather sheath; gaucho on horseback in pampas; blacksmith forging knife blade; silver and leather craftsmanship close up",
+  "avoid": "kitchen knife; chef cooking; crime scene; blood; street fight; switchblade",
+  "hook": "Факон — только оружие? История сложнее.",
+  "points": "Нож служил прежде всего повседневной работе в сельской местности; Фьерро убивает двух человек: сцены нужно читать критически; Современный факон переосмысляет традицию, а не копирует XIX век",
+  "cta": "Полная статья на martinfierro.org",
+  "mood": "rustic, warm, leather and steel",
+  "category": "people"
+ },
+ "/ru/zhurnal/hernandes-i-masonstvo/": {
+  "visuals": "masonic square and compass symbol; old diploma parchment with seal; vintage portrait nineteenth century man; old stone lodge hall interior; antique book and quill on desk",
+  "avoid": "hooded figures; occult ritual; conspiracy; satanic symbols; modern businessmen",
+  "hook": "Был ли автор «Мартина Фьерро» масоном? Есть диплом.",
+  "points": "Диплом 1864 года подтверждает, что он был мастером ложи Asilo del Litoral; Не доказано, когда и где он был посвящён; Масонство и спиритизм — два разных вопроса",
+  "cta": "Полная статья на martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/zh/zazhi/facon/": {
+  "visuals": "gaucho knife with silver handle; criollo knife in leather sheath; gaucho on horseback in pampas; blacksmith forging knife blade; silver and leather craftsmanship close up",
+  "avoid": "kitchen knife; chef cooking; crime scene; blood; street fight; switchblade",
+  "hook": "法孔刀只是武器吗？真相没那么简单。",
+  "points": "刀首先是乡间日常劳作的工具; 菲耶罗杀了两个人，这些场景需批判性阅读; 今天的法孔刀是对传统的重新诠释，并非十九世纪的精确复制",
+  "cta": "全文请见 martinfierro.org",
+  "mood": "rustic, warm, leather and steel",
+  "category": "people"
+ },
+ "/zh/zazhi/jose-hernandez-gongjihui/": {
+  "visuals": "masonic square and compass symbol; old diploma parchment with seal; vintage portrait nineteenth century man; old stone lodge hall interior; antique book and quill on desk",
+  "avoid": "hooded figures; occult ritual; conspiracy; satanic symbols; modern businessmen",
+  "hook": "《马丁·菲耶罗》的作者是共济会员吗？有证书为证。",
+  "points": "一份1864年的证书证明他是 Asilo del Litoral 分会的大师级会员; 他在何时、何地入会，尚未证实; 共济会与招魂术是两个不同的问题",
+  "cta": "全文请见 martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/ja/zasshi/facon/": {
+  "visuals": "gaucho knife with silver handle; criollo knife in leather sheath; gaucho on horseback in pampas; blacksmith forging knife blade; silver and leather craftsmanship close up",
+  "avoid": "kitchen knife; chef cooking; crime scene; blood; street fight; switchblade",
+  "hook": "ファコンはただの武器だったのか？",
+  "points": "ナイフはまず田舎の日常の仕事の道具だった; フィエロが二人を殺す場面は批判的に読むべきもの; 現代のファコンは伝統の再解釈で、十九世紀の正確な複製ではない",
+  "cta": "全文は martinfierro.org で",
+  "mood": "rustic, warm, leather and steel",
+  "category": "people"
+ },
+ "/ja/zasshi/jose-hernandez-furimeison/": {
+  "visuals": "masonic square and compass symbol; old diploma parchment with seal; vintage portrait nineteenth century man; old stone lodge hall interior; antique book and quill on desk",
+  "avoid": "hooded figures; occult ritual; conspiracy; satanic symbols; modern businessmen",
+  "hook": "『マルティン・フィエロ』の作者はフリーメイソンだったのか？",
+  "points": "1864年付の証書が、ロッジ Asilo del Litoral のマスター・メイソンと裏づける; いつ、どこで入会したかは証明されていない; フリーメイソンと心霊主義は別々の問題",
+  "cta": "全文は martinfierro.org で",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ }
+}
