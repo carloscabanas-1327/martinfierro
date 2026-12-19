@@ -4975,5 +4975,410 @@
   "cta": "在 martinfierro.org 阅读本章",
   "mood": "epic, hopeful, farewell",
   "category": "people"
+ },
+ "/ja/gakusei/ida/11/": {
+  "visuals": "gaucho guitar player at rural dance; guitar strings close up; dark rural dance hall; gaucho riding into the night; pampas road under moon",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第11歌では何が起こる？",
+  "points": "祭りでギター弾きが歌う小唄を、クルスは侮辱と受け取る; クルスは弦を切り、明かりを消して相手に重傷を負わせる; 荒野へ逃げ、権力者たちを苦々しく省みる",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "tense, dark, moonlit",
+  "category": "music"
+ },
+ "/ja/gakusei/ida/12/": {
+  "visuals": "rural village main square nineteenth century; two gauchos in conversation; railway tracks in pampas; telegraph poles on grassland; old rural courthouse",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第12歌では何が起こる？",
+  "points": "友人が判事との仲を取り持ち、判事は彼を警察の軍曹に任じる; クルスは、その役目は好きになれず辞めたと語る; ガウチョが苦しむ一方の入植や鉄道の計画を批判する",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "reflective, wry, historical",
+  "category": "people"
+ },
+ "/ja/gakusei/ida/13/": {
+  "visuals": "gaucho breaking guitar on ground; two riders herding horses at sunset; riders crossing pampas toward horizon; vast desert plain at dusk; frontier fort ruins on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第13歌では何が起こる？",
+  "points": "フィエロはクルスに、国境を越えて先住民のもとに身を寄せようと持ちかける; ギターを折り、二人は馬の群れを追って荒野に消える; 結末は1879年まで開いたままになる",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "epic, melancholy, horizon",
+  "category": "places"
+ },
+ "/ja/gakusei/vuelta/1/": {
+  "visuals": "gaucho singer with guitar returning; old man with guitar outdoors; open book of poetry on table; gaucho at campfire singing; pampas landscape at sunrise",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第1歌では何が起こる？",
+  "points": "物語が未完だったので、静かに聞いてほしいと頼む; ギターを折ったのに、再び歌い出す; ガウチョの歌は学者の歌と同じく注目に値すると言う",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/ja/gakusei/vuelta/2/": {
+  "visuals": "two riders approaching tent camp; leather tents on grassland; horses herd on open plain; wide pampas under cloudy sky; old map of southern frontier",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "第2歌では何が起こる？",
+  "points": "フィエロとクルスは、襲撃が話し合われている先住民の天幕に着く; 二人はスパイとみなされ、馬を取り上げられる; 通訳が、酋長は捕虜と交換するため二人を生かしたと説明する",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "tense, wary, vast plains",
+  "category": "places"
+ },
+ "/ja/gakusei/vuelta/3/": {
+  "visuals": "two men sharing leather hut; open grassland with horses; hide tent on plains; riders on horseback at distance; lonely camp at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "第3歌では何が起こる？",
+  "points": "二人は約二年のあいだ別々に監視される; その後、酋長は二人が革の天幕で一緒に暮らすことを許す; 捕囚はフィエロの先住民への偏見をまじえて語られる",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "lonely, quiet, vast plains",
+  "category": "places"
+ },
+ "/ja/gakusei/vuelta/4/": {
+  "visuals": "horse riders galloping on pampas; horse herd running on grassland; leather riding gear close up; open plain with dust cloud; horseman silhouette at sunset",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; weapons",
+  "hook": "第4歌では何が起こる？",
+  "points": "先住民の騎手、その武器、襲撃の準備を描く; 描写は観察から人間性を奪う決めつけへと移る; こうした決めつけは語り手のものである",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "dynamic, dusty, vast plains",
+  "category": "places"
+ },
+ "/ja/gakusei/vuelta/5/": {
+  "visuals": "cattle herd on open plains; leather and woven textiles close up; camp life on grassland; horses with saddlebags; sunset over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "第5歌では何が起こる？",
+  "points": "家畜を連れた襲撃隊の帰還と戦利品の分配を語る; 先住民の女性の暮らしを批判する; すべては他の文化を裁く語り手の目を通している",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "dusty, quiet, vast plains",
+  "category": "places"
+ },
+ "/ja/gakusei/vuelta/6/": {
+  "visuals": "lone cross grave on pampas; sick man resting in hut; two friends sitting together outdoors; wooden cross on grassland; grey sky over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; hospital",
+  "hook": "第6歌では何が起こる？",
+  "points": "天幕の集落に天然痘が流行する; フィエロとクルスは自分たちを守った先住民を看病する; クルスは病に倒れ、残した息子を探すようフィエロに頼む",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "somber, quiet, mourning",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/7/": {
+  "visuals": "wooden cross on grave in pampas; gaucho kneeling by grave; lonely tomb on grassland; open plain at dusk; frightened woman on open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "第7歌では何が起こる？",
+  "points": "フィエロは友を十字架の下に葬り、その墓に戻る; ある日叫び声を聞き、傷ついたキリスト教徒の女の捕虜を見つける; そばには血のついた鞭を持つ先住民の男がいる",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "somber, lonely, dusk",
+  "category": "places"
+ },
+ "/ja/gakusei/vuelta/8/": {
+  "visuals": "woman sitting alone on open plain; rawhide ropes and cart; grey sky over grassland; woman walking across pampas; lone hut at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "第8歌では何が起こる？",
+  "points": "女は、襲撃でさらわれ夫を殺されたと語る; 二年のあいだ労働と暴力に耐えてきた; 魔女の疑いで罰せられ、先住民の男に幼い子を殺される",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/9/": {
+  "visuals": "two riders on plain at dusk; boleadoras close up; pampas grass moving in wind; horse standing in grassland; woman and rider walking together",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "第9歌では何が起こる？",
+  "points": "フィエロはボレアドーラスで武装した先住民の男と戦う; 倒れて死にかけるが、女の捕虜が相手を押さえる; フィエロは立ち上がり、相手を殺す",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "tense, dusty, dramatic",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/10/": {
+  "visuals": "rider and woman fleeing on horses; stars over open pampas at night; compass sun and stars navigation; hungry travelers resting on plain; distant ranch house at dawn",
+  "avoid": "blood; violence; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第10歌では何が起こる？",
+  "points": "フィエロと女の捕虜は先住民の馬で逃げる; 夜に進み、飢えながら、太陽と星で方角を知る; 牧場に着き、そこで別れる",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "tense, night, relief",
+  "category": "places"
+ },
+ "/ja/gakusei/vuelta/11/": {
+  "visuals": "father hugging adult sons; horse races on pampas; rural horse racing spectators; gaucho with emotional face outdoors; ranch gathering at dusk",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第11歌では何が起こる？",
+  "points": "自分を追っていた判事が死に、もう探されていないと知る; 競馬場で二人の息子に出会う; 母は極度の貧しさの末に亡くなったと聞かされる",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "emotional, warm, reunion",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/12/": {
+  "visuals": "old prison cell with bars; young man behind bars; old penitentiary building exterior; boy learning to read; metal mate cup on table",
+  "avoid": "modern prison; handcuffs modern; police car; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第12歌では何が起こる？",
+  "points": "長男は、見捨てられた子供時代と、はっきりしない嫌疑を語る; 刑務所に送られ、そこではマテさえ許されない; 読み書きを学ばなかったことを悔い、言葉をたたえる",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/13/": {
+  "visuals": "young man talking with elder woman; cattle and sheep on pampas; old rural judge desk; guardian and young boy; sheep flock on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第13歌では何が起こる？",
+  "points": "叔母が次男を育て、牛と羊を遺した; 叔母の死後、判事は若すぎて管理できないと言う; 判事は彼に後見人をつける",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "wry, rustic, historical",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/14/": {
+  "visuals": "old gaucho in dirty rancho; cold night in poor hut; stern old man at table; young boy shivering by fire; rural poverty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第14歌では何が起こる？",
+  "points": "後見人は老ビスカチャで、ずる賢く、けちで、だらしない; 青年は盗み、罰、寒い夜のことを語る; 冷めたマテのために妻を殺したという噂がある",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "bleak, gritty, rustic",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/15/": {
+  "visuals": "old man giving advice to boy; mate and bottle on rustic table; rural proverb written on paper; wily old gaucho smiling; gaucho campfire storytelling scene",
+  "avoid": "alcohol abuse; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第15歌では何が起こる？",
+  "points": "青年は、ビスカチャが酒の合間に教えた処世訓を思い出す; 判事と親しくし、関わらず、得になる道を探せという; フィエロの忠告とは逆の、生き延びるための道徳である",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "wry, rustic, firelight",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/16/": {
+  "visuals": "old man sick in bed; folk healer with herbs; rural dogs near rancho; dim rancho interior; lone hut in countryside",
+  "avoid": "hospital; modern doctor; blood; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第16歌では何が起こる？",
+  "points": "ビスカチャは重い病になり、青年は呪い師を探す; 聴衆の一人が言葉を直し、歌い手は続ける; 老人は聖人を呪い、自分の小屋で死ぬ",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "somber, dim, rustic",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/17/": {
+  "visuals": "old rural tools and saddlery pile; neighbors gathering outside rancho; rural mayor with documents; old leather horse tack; dusty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第17歌では何が起こる？",
+  "points": "村長が隣人たちと来て、老人の悪知恵を思い出す; 遺品の中に、がらくたと古い馬具の山が見つかる; 青年は、自分のものだった叔母の牛を思う",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "dusty, wry, rustic",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/18/": {
+  "visuals": "boy alone with dogs at night; wooden cross rosary in hand; lone rancho under moon; boy running across dark field; howling dog on pampas",
+  "avoid": "horror monster; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第18歌では何が起こる？",
+  "points": "死者と犬だけの中で、少年は彼に聖衣をかける; 遠吠えと不吉な前兆におびえ、小屋から逃げる; ビスカチャは通夜もなく埋められ、記憶が悪夢を残す",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "eerie, dark, lonely",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/19/": {
+  "visuals": "young man sadly watching woman; village priest in old church; fortune teller with herbs; old rural church exterior; young man walking to frontier",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第19歌では何が起こる？",
+  "points": "彼は未亡人に恋をするが、拒まれる; 占い師が、でたらめな薬を売りつける; 司祭が判事に彼を遠ざけるよう勧め、国境へ送られる",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "wry, wistful, rustic",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/20/": {
+  "visuals": "family celebrating reunion by campfire; young man with guitar entering circle; gauchos sharing mate; guitar being passed hand to hand; pampas night gathering",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第20歌では何が起こる？",
+  "points": "フィエロと息子たちは再会を祝う; 見知らぬ若者が仲間に加わりたいと願い、祝福を求める; 彼はあだ名のピカルディアとだけ名乗り、ギターを取る",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "warm, expectant, firelight",
+  "category": "music"
+ },
+ "/ja/gakusei/vuelta/21/": {
+  "visuals": "sheep herd and shepherd boy; traveling circus tightrope walkers; old rural house with aunts; boy kneeling praying comedically; dusty village street",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第21歌では何が起こる？",
+  "points": "母イノセンシアは早く亡くなり、父を知らない; 残酷な主人の羊の世話をし、旅回りの曲芸師と去る; 叔母たちに育てられ、祈りは喜劇に終わる",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "wry, tender, rustic",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/22/": {
+  "visuals": "playing cards on wooden table; pulpería card game close up; deck of old playing cards; gamblers in old tavern; hands shuffling cards",
+  "avoid": "casino; slot machine; poker chips; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第22歌では何が起こる？",
+  "points": "国民衛兵に登録され、カードの不正を覚える; 酒場の主人と組み、お人好しをだまして金を巻き上げる; トルコのいかさまを描き、賭け事を悪癖と呼んで終える",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "wry, smoky, rustic",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/23/": {
+  "visuals": "card game at rural general store; stern officer in nineteenth century uniform; merchant with goods wagon; public humiliation in village square; old barracks entrance",
+  "avoid": "modern army; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第23歌では何が起こる？",
+  "points": "行商人の商品をカードで勝ち取る; 将校は、賭け事は禁止だと兵営に入れるとおどす; 将校は儲けの分け前を求め、のちに人前であざける",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "tense, wry, historical",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/24/": {
+  "visuals": "nineteenth century voting ballot box; rural election day crowd; stocks wooden punishment device; officer demanding vote; village square with voters",
+  "avoid": "modern election; voting machine; campaign poster; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第24歌では何が起こる？",
+  "points": "選挙で、将校は委員会の候補に投票せよと迫る; ピカルディアは好きなように投票する権利を守る; 剣の腹で殴られ、足かせにかけられる",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "tense, satirical, historical",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/25/": {
+  "visuals": "men being recruited for frontier; mothers pleading with officials; nineteenth century recruitment officer; village square with soldiers; women crying at roadside",
+  "avoid": "modern army; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第25歌では何が起こる？",
+  "points": "選挙のあと、一隊が国境へ送る男たちを集める; 司令官は一人一人に落ち度を作り上げて記録する; 母、姉妹、妻が嘆願するが、判事は司令官が決めると言う",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "bleak, tense, historical",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/26/": {
+  "visuals": "young man reading old document; old family letter by candlelight; gaucho looking at horizon; mother and son memory scene; old rural crossroads",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第26歌では何が起こる？",
+  "points": "司令官は、父親と同じ犯罪者になるだろうと言う; ピカルディアは、自分がクルス軍曹の息子だと知る; こうしてクルスの願いが果たされる",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "emotional, quiet, revelation",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/27/": {
+  "visuals": "militia soldiers without uniforms; barefoot men in frontier fort; frontier outpost on grassland; soldier on guard at dawn; nineteenth century frontier militia",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第27歌では何が起こる？",
+  "points": "国境の民兵としての勤務を語る; 無給、制服なし、罰、書類なしの除隊; 政府は召集した男たちに給料を払うべきだと訴える",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/28/": {
+  "visuals": "sacks of food rations in storehouse; officer counting supplies; hungry soldier with empty plate; old army kitchen; supply wagon on dusty road",
+  "avoid": "modern army; fast food; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第28歌では何が起こる？",
+  "points": "納入業者と将校が、兵士の食糧を懐に入れる; 段階ごとに減り、兵士には何も残らない; 「魔女」というあだ名の将校の助手として語る",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "bleak, satirical, gritty",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/29/": {
+  "visuals": "guitar being picked up by newcomer; gauchos silent around circle; two guitarists facing each other; night gathering under stars; crowd listening at pulpería",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第29歌では何が起こる？",
+  "points": "ピカルディアの話が終わると、黒人の男が入ってギターを取る; マルティン・フィエロにパジャーダを挑み、フィエロは受ける; 皆が静まり返る",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "tense, musical, firelight",
+  "category": "music"
+ },
+ "/ja/gakusei/vuelta/30/": {
+  "visuals": "two guitarists in singing duel; gauchos listening around fire; night sky over pampas; open book with verses; old pulpería interior with guitar",
+  "avoid": "rap battle; pop concert; microphone studio; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第30歌では何が起こる？",
+  "points": "空、大地、海、夜について問いと答えを交わす; 愛、法、時間、尺度についても歌う; 黒人の男は、法は蜘蛛の巣のようだと言う",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "musical, tense, firelight",
+  "category": "music"
+ },
+ "/ja/gakusei/vuelta/31/": {
+  "visuals": "men calming a fight; riders resting by stream at night; creek in pampas under moon; poor travelers sleeping outdoors; farewell between father and sons",
+  "avoid": "knife fight; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第31歌では何が起こる？",
+  "points": "居合わせた人々が争いを止める; フィエロと若者たちは小川のそばで夜を明かす; 貧しさゆえ共にいられず、別れることにする",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "tense, tender, night",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/32/": {
+  "visuals": "elderly gaucho father talking to sons; campfire on pampas at night; two young men on horseback; handwritten verse on old paper; open old book of poetry",
+  "avoid": "modern family dinner; therapy session; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第32歌では何が起こる？",
+  "points": "フィエロは二人の息子とクルスの息子に助言する; 友情、仕事、慎重さ、年長者への敬意、虚栄での喧嘩を戒める; 最も引用される一節「兄弟は団結せよ」を含む",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/ja/gakusei/vuelta/33/": {
+  "visuals": "four riders parting on pampas; riders silhouettes at sunset; old school building rural; rural church and school; open book at final page",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第33歌では何が起こる？",
+  "points": "四人は、語り手が明かさない秘密を抱えて別れる; 名前を変えると取り決める; 最後の声は、ガウチョに家、学校、教会、権利を求める",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "epic, hopeful, farewell",
+  "category": "people"
+ },
+ "/de/studierende/glossar/": {
+  "visuals": "gaucho horseman riding across pampas; leather facon knife in sheath; mate gourd with metal bombilla; old country general store; guitar player in rural setting",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Was bedeuten Gaucho, Payada und Pulpería?",
+  "points": "Gaucho: Reiter der Ebenen Argentiniens, Uruguays und Südbrasiliens; Payada: gesungene, improvisierte Dichtung, oft ein Wettstreit zweier Sänger mit Gitarre; Pulpería: Kramladen mit Ausschank und Treffpunkt auf dem Land",
+  "cta": "Das Glossar lesen auf martinfierro.org",
+  "mood": "curious, rural, educational",
+  "category": "education"
+ },
+ "/en/students/glossary/": {
+  "visuals": "gaucho horseman riding across pampas; leather facon knife in sheath; mate gourd with metal bombilla; old country general store; guitar player in rural setting",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What do gaucho words like Picardía mean?",
+  "points": "Picardía is an ordinary Spanish noun meaning cunning or mischievous cleverness; As a nickname, it draws attention to the young man's experiences and reputation; Even after he changes, the name still follows him",
+  "cta": "Read the glossary at martinfierro.org",
+  "mood": "curious, rural, educational",
+  "category": "education"
+ },
+ "/fr/etudiants/glossaire/": {
+  "visuals": "gaucho horseman riding across pampas; leather facon knife in sheath; mate gourd with metal bombilla; old country general store; guitar player in rural setting",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Que signifient gaucho, payada et pulpería ?",
+  "points": "Gaucho : cavalier des plaines d'Argentine, d'Uruguay et du sud du Brésil; Payada : poésie chantée improvisée, souvent un duel de deux chanteurs à la guitare; Pulpería : épicerie-buvette et lieu de rencontre à la campagne",
+  "cta": "Lisez le glossaire sur martinfierro.org",
+  "mood": "curious, rural, educational",
+  "category": "education"
+ },
+ "/it/studenti/glossario/": {
+  "visuals": "gaucho horseman riding across pampas; leather facon knife in sheath; mate gourd with metal bombilla; old country general store; guitar player in rural setting",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Che cosa significano gaucho, payada e pulpería?",
+  "points": "Gaucho: cavaliere delle pianure di Argentina, Uruguay e Brasile meridionale; Payada: canto improvvisato, spesso una sfida tra due cantori con la chitarra; Pulpería: emporio con mescita e luogo di incontro in campagna",
+  "cta": "Leggi il glossario su martinfierro.org",
+  "mood": "curious, rural, educational",
+  "category": "education"
+ },
+ "/ja/gakusei/yogo/": {
+  "visuals": "gaucho horseman riding across pampas; leather facon knife in sheath; mate gourd with metal bombilla; old country general store; guitar player in rural setting",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "ガウチョやパジャーダとはどんな言葉？",
+  "points": "ガウチョ：アルゼンチン、ウルグアイ、ブラジル南部の平原の騎手; パジャーダ：ギターを伴奏に二人の歌い手が競う即興の歌; プルペリア：田舎の雑貨店兼酒場で、人々が買い物をし酒を飲む場所",
+  "cta": "martinfierro.org で用語集を読む",
+  "mood": "curious, rural, educational",
+  "category": "education"
+ },
+ "/pt/estudantes/glossario/": {
+  "visuals": "gaucho horseman riding across pampas; leather facon knife in sheath; mate gourd with metal bombilla; old country general store; guitar player in rural setting",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que significam gaúcho, payada e pulpería?",
+  "points": "Gaúcho: cavaleiro das planícies da Argentina, do Uruguai e do sul do Brasil; Payada: canto improvisado, muitas vezes um duelo de dois cantores com violão; Pulpería: armazém com bar e ponto de encontro no campo",
+  "cta": "Leia o glossário em martinfierro.org",
+  "mood": "curious, rural, educational",
+  "category": "education"
+ },
+ "/ru/studentam/glossarij/": {
+  "visuals": "gaucho horseman riding across pampas; leather facon knife in sheath; mate gourd with metal bombilla; old country general store; guitar player in rural setting",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что значат гаучо, пайада и пульперия?",
+  "points": "Гаучо: всадник равнин Аргентины, Уругвая и юга Бразилии; Пайада: импровизированная песня, часто состязание двух певцов с гитарой; Пульперия: сельская лавка с кабаком и место встреч",
+  "cta": "Читайте глоссарий на martinfierro.org",
+  "mood": "curious, rural, educational",
+  "category": "education"
+ },
+ "/zh/xuesheng/cihui/": {
+  "visuals": "gaucho horseman riding across pampas; leather facon knife in sheath; mate gourd with metal bombilla; old country general store; guitar player in rural setting",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "高乔人、对歌和杂货铺是什么意思？",
+  "points": "高乔人：阿根廷、乌拉圭和巴西南部平原上的骑手; 对歌：即兴的歌唱，常是两位歌手用吉他较量; 杂货铺：乡间兼卖酒的杂货店，也是人们聚会的地方",
+  "cta": "在 martinfierro.org 阅读词汇表",
+  "mood": "curious, rural, educational",
+  "category": "education"
+ },
+ "/en/students/characters/": {
+  "visuals": "gaucho on horseback at sunset; old guitar on wooden table; rural pampas landscape horizon; frontier fort mud walls; campfire at night open plain",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Who are the characters of Martín Fierro?",
+  "points": "Fierro is a rural horseman whose family life collapses after forced frontier service; His song tells of injustice, violence, flight, friendship and eventual reunion; Reading critically: Fierro is not José Hernández",
+  "cta": "Meet the characters at martinfierro.org",
+  "mood": "dramatic, melancholic, rural",
+  "category": "people"
  }
 }
