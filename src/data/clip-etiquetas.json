@@ -412,5 +412,104 @@
   "cta": "Read the full article at martinfierro.org",
   "mood": "festive, proud, folk",
   "category": "people"
+ },
+ "/cultura-gauchesca/": {
+  "visuals": "gourd mate with metal straw bombilla; yerba mate leaves close up; pouring hot water into mate; friends sharing mate outdoors; gaucho tack and saddle on wood",
+  "avoid": "chess checkmate; coffee cup; tea bag; energy drink",
+  "hook": "¿Quién inventó el mate? No fueron los gauchos.",
+  "points": "El mate se prepara con yerba mate, Ilex paraguariensis, y se bebe con bombilla; Su consumo se vincula con los pueblos guaraníes y las misiones jesuíticas; Una persona, el cebador, prepara y pasa el mate en la ronda",
+  "cta": "Leé la guía completa en martinfierro.org",
+  "mood": "warm, rustic, friendly",
+  "category": "food"
+ },
+ "/en/magazine/yerba-mate/": {
+  "visuals": "gourd mate with metal straw bombilla; yerba mate leaves close up; pouring hot water into mate; friends sharing mate outdoors; gaucho tack and saddle on wood",
+  "avoid": "chess checkmate; coffee cup; tea bag; energy drink",
+  "hook": "Who invented mate? Not the gauchos.",
+  "points": "Mate is a drink, a vessel and a shared moment of conversation; It comes from Ilex paraguariensis, not the tea plant Camellia sinensis; Its use is closely tied to Guaraní peoples, before Argentina existed",
+  "cta": "Read the full guide at martinfierro.org",
+  "mood": "warm, rustic, friendly",
+  "category": "food"
+ },
+ "/consejos-martin-fierro/": {
+  "visuals": "elderly gaucho father talking to sons; open old book of poetry; campfire on pampas at night; two young men on horseback; handwritten verse on old paper",
+  "avoid": "modern family dinner; therapy session; cowboy western; business mentor",
+  "hook": "¿Qué consejos dejó Martín Fierro a sus hijos?",
+  "points": "Son 31 estrofas y 186 versos del canto XXXII de La vuelta; Hablan de amistad, trabajo, unión entre hermanos y rechazo de la violencia; Se presentan completas, con el lenguaje original del poema",
+  "cta": "Leé los consejos completos en martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/en/martin-fierro-advice-to-his-sons/": {
+  "visuals": "elderly gaucho father talking to sons; open old book of poetry; campfire on pampas at night; two young men on horseback; handwritten verse on old paper",
+  "avoid": "modern family dinner; therapy session; cowboy western; business mentor",
+  "hook": "What advice did Martín Fierro give his sons?",
+  "points": "All 31 stanzas and 186 verses of Canto XXXII are reproduced; The advice covers friendship, honesty, work, unity and rejecting violence; The speaker's own past complicates the moral authority of his words",
+  "cta": "Read the full verses at martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/jose-hernandez/": {
+  "visuals": "historical portrait nineteenth century argentine writer; old newspaper printing press; handwritten manuscript with quill; Buenos Aires countryside estancia; open old book on desk",
+  "avoid": "modern politician; cartoon; social media; selfie",
+  "hook": "¿Quién fue José Hernández, más allá de Martín Fierro?",
+  "points": "Nació el 10 de noviembre de 1834 y vivió de joven en el campo; Fue escritor, periodista y hombre de la campaña, no solo poeta; La voz de Fierro no expresa todas las posiciones del autor",
+  "cta": "Leé la biografía completa en martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/en/jose-hernandez/": {
+  "visuals": "historical portrait nineteenth century argentine writer; old newspaper printing press; handwritten manuscript with quill; Buenos Aires countryside estancia; open old book on desk",
+  "avoid": "modern politician; cartoon; social media; selfie",
+  "hook": "Who was José Hernández beyond Martín Fierro?",
+  "points": "Born November 10, 1834, he spent formative years in the countryside; He was also a journalist and a political actor; Fierro's voice was a literary creation, not a self-portrait",
+  "cta": "Read the full biography at martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/personajes/": {
+  "visuals": "gaucho singer with guitar at campfire; two gauchos riding together on pampas; old pulpería interior with patrons; woman at rustic rancho door; open old book with verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; modern actors; cartoon",
+  "hook": "¿Quién es quién en Martín Fierro?",
+  "points": "Fierro domina la narración, pero Cruz también cuenta su historia; En La vuelta hablan sus hijos, Picardía y el Moreno de la payada; El Moreno de la payada no es el hombre muerto en la pulpería",
+  "cta": "Conocé a los personajes en martinfierro.org",
+  "mood": "dramatic, rustic, warm",
+  "category": "people"
+ },
+ "/en/what-is-martin-fierro/": {
+  "visuals": "gaucho on horseback herding cattle; gaucho lassoing cow in pampas; gaucho playing guitar at sunset; gaucho drinking mate by campfire; leather saddle and tack close up",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; mexican charro; sombrero",
+  "hook": "What is Martín Fierro, Argentina's gaucho epic?",
+  "points": "It is a narrative poem by José Hernández, published in 1872 and 1879; A gaucho tells his own story in the first person; Gauchesque poetry is not an unfiltered record of real gauchos",
+  "cta": "Read the full guide at martinfierro.org",
+  "mood": "rustic, historical, warm",
+  "category": "people"
+ },
+ "/en/magazine/payadas/": {
+  "visuals": "gaucho playing guitar singing outdoors; guitar strings close up; two singers facing each other; old pulpería interior with guitar; open book of poetry on table",
+  "avoid": "rap battle; pop concert; microphone studio; flamenco dancers; mariachi",
+  "hook": "What is a payada, the singing duel of gauchos?",
+  "points": "A payador is a singer-poet who often improvises verse with guitar; The exchange between singers is often called a contrapunto; In Part Two Fierro faces the Moreno in a famous payada",
+  "cta": "Read the full article at martinfierro.org",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/en/magazine/gaucho-clothing/": {
+  "visuals": "gaucho poncho on horseback; woven poncho close up; leather boots and belt; gaucho festival traditional clothing; old gaucho portrait photograph",
+  "avoid": "mexican serape; cowboy hat; halloween costume; sombrero; fashion runway",
+  "hook": "What did gauchos really wear? Not one costume.",
+  "points": "There was never one fixed costume worn by every rural horseman; The poncho is woven for warmth, the chiripá is wrapped at the waist; A dated photograph matters more than an undated costume sketch",
+  "cta": "Read the full article at martinfierro.org",
+  "mood": "rustic, textured, warm",
+  "category": "fashion"
+ },
+ "/en/magazine/rural-traditions/": {
+  "visuals": "gaucho riding horse across pampas; asado meat cooking over open fire; people around fogón at dusk; gaucho tack and saddle gear; pulpería rural general store",
+  "avoid": "modern barbecue grill; american cowboy; rodeo bull; texas ranch",
+  "hook": "Horses, asado and fogón: what is real gaucho tradition?",
+  "points": "Horses were central to roundups, herding and other rural tasks; Asado is meat cooked over fire, and today also the social meal; A pulpería concentrated trade, travelers and news in distant places",
+  "cta": "Read the full article at martinfierro.org",
+  "mood": "warm, rustic, firelight",
+  "category": "people"
  }
 }
