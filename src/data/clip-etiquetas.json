@@ -3895,5 +3895,1085 @@
   "cta": "Lisez le chant sur martinfierro.org",
   "mood": "epic, hopeful, farewell",
   "category": "people"
+ },
+ "/ru/studentam/ida/1/": {
+  "visuals": "gaucho playing guitar at campfire; vihuela guitar close up; gaucho singer under starry sky; lone bird on pampas branch; old open book of verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 1?",
+  "points": "Фьерро начинает поэму как певец и просит помощи у святых; Он показывает, что владеет искусством пайады; Просит выслушать гаучо, которого многие считают бандитом",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/zh/xuesheng/ida/1/": {
+  "visuals": "gaucho playing guitar at campfire; vihuela guitar close up; gaucho singer under starry sky; lone bird on pampas branch; old open book of verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第1章讲了什么？",
+  "points": "费埃罗以歌手身份开篇，向圣徒求助; 他显示自己精通即兴对唱; 请人们倾听这个被许多人当作匪徒的高乔人",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/ja/gakusei/ida/1/": {
+  "visuals": "gaucho playing guitar at campfire; vihuela guitar close up; gaucho singer under starry sky; lone bird on pampas branch; old open book of verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第1歌では何が起こる？",
+  "points": "フィエロは歌い手として詩を始め、聖人に助けを求める; 彼はパジャーダの技に通じていることを示す; 多くの人が無法者とみなすガウチョの話を聞いてほしいと頼む",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/ru/studentam/ida/2/": {
+  "visuals": "gaucho family at rustic rancho; mate and kettle at sunrise; horses grazing on pampas; gaucho work cattle at dawn; village festival with guitar",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 2?",
+  "points": "Вспоминает счастливую жизнь на эстансии: работа, семья, кони, праздники; Утренний мате входит в этот потерянный рай; Память приукрашивает всё и предвещает, что беды только начинаются",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "nostalgic, warm, golden light",
+  "category": "people"
+ },
+ "/zh/xuesheng/ida/2/": {
+  "visuals": "gaucho family at rustic rancho; mate and kettle at sunrise; horses grazing on pampas; gaucho work cattle at dawn; village festival with guitar",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第2章讲了什么？",
+  "points": "回忆牧场上的幸福生活：劳作、家人、马匹和节日; 清晨的马黛茶是失落乐园的一部分; 记忆美化了一切，并预告不幸才刚开始",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "nostalgic, warm, golden light",
+  "category": "people"
+ },
+ "/ja/gakusei/ida/2/": {
+  "visuals": "gaucho family at rustic rancho; mate and kettle at sunrise; horses grazing on pampas; gaucho work cattle at dawn; village festival with guitar",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第2歌では何が起こる？",
+  "points": "牧場での幸せな暮らしを思い出す：仕事、家族、馬、祭り; 夜明けのマテ茶は失われた楽園の一部である; 記憶は全てを美化し、不幸はこれからだと予告する",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "nostalgic, warm, golden light",
+  "category": "people"
+ },
+ "/ru/studentam/ida/3/": {
+  "visuals": "gaucho family saying goodbye at rancho; soldiers escorting gaucho on horseback; nineteenth century frontier fort; pampas plain at dusk; village justice of the peace office",
+  "avoid": "modern military; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 3?",
+  "points": "Мировой судья силой отправляет его на границу; Там начинаются злоупотребления военной службы; Стычки с индейцами показаны его враждебным взглядом",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "tense, dusty, historical",
+  "category": "people"
+ },
+ "/zh/xuesheng/ida/3/": {
+  "visuals": "gaucho family saying goodbye at rancho; soldiers escorting gaucho on horseback; nineteenth century frontier fort; pampas plain at dusk; village justice of the peace office",
+  "avoid": "modern military; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第3章讲了什么？",
+  "points": "治安法官强行把他送往边境; 军役的种种滥权从此开始; 与印第安人的冲突出自他敌视的目光",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "tense, dusty, historical",
+  "category": "people"
+ },
+ "/ja/gakusei/ida/3/": {
+  "visuals": "gaucho family saying goodbye at rancho; soldiers escorting gaucho on horseback; nineteenth century frontier fort; pampas plain at dusk; village justice of the peace office",
+  "avoid": "modern military; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第3歌では何が起こる？",
+  "points": "治安判事が彼を無理やり国境へ送る; そこで兵役の数々の不正が始まる; 先住民との衝突は彼の敵意ある目で語られる",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "tense, dusty, historical",
+  "category": "people"
+ },
+ "/ru/studentam/ida/4/": {
+  "visuals": "ragged soldiers at frontier fort; old general store counter goods; empty pockets worn clothes; nineteenth century frontier outpost; soldiers waiting in line",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 4?",
+  "points": "Солдатам не платят, и они ходят в лохмотьях; Лавочник, друг командира, меняет им одежду на пороки; Когда приходит жалованье, Фьерро нет в списке",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/zh/xuesheng/ida/4/": {
+  "visuals": "ragged soldiers at frontier fort; old general store counter goods; empty pockets worn clothes; nineteenth century frontier outpost; soldiers waiting in line",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第4章讲了什么？",
+  "points": "士兵领不到军饷，衣衫褴褛; 指挥官的朋友杂货店老板用恶习换衣物; 发饷时，费埃罗被告知名单上没有他",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/ja/gakusei/ida/4/": {
+  "visuals": "ragged soldiers at frontier fort; old general store counter goods; empty pockets worn clothes; nineteenth century frontier outpost; soldiers waiting in line",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第4歌では何が起こる？",
+  "points": "兵士は給料をもらえず、ぼろをまとっている; 司令官の友人の店主が悪習と衣類を交換する; 給料日に、フィエロは名簿に載っていないと言われる",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/ru/studentam/ida/5/": {
+  "visuals": "soldiers working on cattle ranch; night sentry at fort; stakes and rawhide ropes closeup; gaucho resting after hard labor; frontier outpost at night",
+  "avoid": "blood; weapons; torture; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Что происходит в песни 5?",
+  "points": "Начальники используют солдат как работников в своих имениях; Ночью пьяный часовой-иностранец стреляет в него, и Фьерро наказывают; Песнь кончается насмешками над иностранными рекрутами",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "bleak, dark, austere",
+  "category": "people"
+ },
+ "/zh/xuesheng/ida/5/": {
+  "visuals": "soldiers working on cattle ranch; night sentry at fort; stakes and rawhide ropes closeup; gaucho resting after hard labor; frontier outpost at night",
+  "avoid": "blood; weapons; torture; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第5章讲了什么？",
+  "points": "长官把士兵当作自家庄园的雇工; 一夜醉酒的外国哨兵向他开枪，费埃罗反被惩罚; 本章以嘲笑外国新兵作结",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "bleak, dark, austere",
+  "category": "people"
+ },
+ "/ja/gakusei/ida/5/": {
+  "visuals": "soldiers working on cattle ranch; night sentry at fort; stakes and rawhide ropes closeup; gaucho resting after hard labor; frontier outpost at night",
+  "avoid": "blood; weapons; torture; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第5歌では何が起こる？",
+  "points": "上官は兵士を自分の牧場の労働者として使う; ある夜、酔った外国人の歩哨が彼を撃ち、フィエロが罰せられる; この歌は外国人新兵への嘲りで終わる",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "bleak, dark, austere",
+  "category": "people"
+ },
+ "/ru/studentam/ida/6/": {
+  "visuals": "gaucho deserting on horseback at night; abandoned ruined rancho in pampas; empty rancho door at dusk; lonely gaucho looking at ruins; overgrown pampas grass field",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 6?",
+  "points": "Он пользуется ночью игры и пьянства начальников и дезертирует; Через три года находит свой дом превращённым в развалины; Скот продан, сыновья в работниках, жена ушла, возможно от голода",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "lonely, melancholy, dusk",
+  "category": "places"
+ },
+ "/zh/xuesheng/ida/6/": {
+  "visuals": "gaucho deserting on horseback at night; abandoned ruined rancho in pampas; empty rancho door at dusk; lonely gaucho looking at ruins; overgrown pampas grass field",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第6章讲了什么？",
+  "points": "趁长官们赌博酗酒的夜晚，他逃出军营; 三年后发现自己的家已成废墟; 牲畜卖掉，儿子被雇走，妻子离去，或许因为饥饿",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "lonely, melancholy, dusk",
+  "category": "places"
+ },
+ "/ja/gakusei/ida/6/": {
+  "visuals": "gaucho deserting on horseback at night; abandoned ruined rancho in pampas; empty rancho door at dusk; lonely gaucho looking at ruins; overgrown pampas grass field",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第6歌では何が起こる？",
+  "points": "上官たちが賭けと酒に耽る夜に乗じて脱走する; 三年後、わが家が廃墟になっているのを見つける; 家畜は売られ、息子は雇われ、妻は去った、おそらく飢えのため",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "lonely, melancholy, dusk",
+  "category": "places"
+ },
+ "/ru/studentam/ida/7/": {
+  "visuals": "rural dance with guitar music; gaucho dancers in dusty hall; old pulpería at night; lone gaucho riding away; gaucho guitar and lantern",
+  "avoid": "knife fight; blood; weapons; violence; cowboy hat western; rodeo bull",
+  "hook": "Что происходит в песни 7?",
+  "points": "На танцах пьяный Фьерро задирает чернокожую женщину и её спутника; Они дерутся на ножах, и Фьерро убивает его; Песнь заставляет видеть в Фьерро и виновника насилия",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "tense, somber, night",
+  "category": "people"
+ },
+ "/zh/xuesheng/ida/7/": {
+  "visuals": "rural dance with guitar music; gaucho dancers in dusty hall; old pulpería at night; lone gaucho riding away; gaucho guitar and lantern",
+  "avoid": "knife fight; blood; weapons; violence; cowboy hat western; rodeo bull",
+  "hook": "第7章讲了什么？",
+  "points": "舞会上他醉酒挑衅一位黑人女子及其同伴; 两人持刀相斗，费埃罗杀了对方; 本章让人把费埃罗也看作施暴者",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "tense, somber, night",
+  "category": "people"
+ },
+ "/ja/gakusei/ida/7/": {
+  "visuals": "rural dance with guitar music; gaucho dancers in dusty hall; old pulpería at night; lone gaucho riding away; gaucho guitar and lantern",
+  "avoid": "knife fight; blood; weapons; violence; cowboy hat western; rodeo bull",
+  "hook": "第7歌では何が起こる？",
+  "points": "舞踏会で酔ったフィエロは黒人の女とその連れを挑発する; 二人はナイフで戦い、フィエロが相手を殺す; この歌は、フィエロを加害者としても読むよう迫る",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "tense, somber, night",
+  "category": "people"
+ },
+ "/ru/studentam/ida/8/": {
+  "visuals": "old pulpería interior with patrons; gaucho riding alone at dawn; rural law officer on horseback; gaucho at wooden counter; empty pampas road",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Что происходит в песни 8?",
+  "points": "В лавке он встречает драчливого гаучо под защитой командира; Убивает его на дуэли и бежит; Его жалоба: гаучо гонят, и у него нет защиты",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "tense, dusty, somber",
+  "category": "people"
+ },
+ "/zh/xuesheng/ida/8/": {
+  "visuals": "old pulpería interior with patrons; gaucho riding alone at dawn; rural law officer on horseback; gaucho at wooden counter; empty pampas road",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第8章讲了什么？",
+  "points": "在杂货铺遇见受指挥官庇护的好斗高乔人; 他在决斗中杀死对方并逃走; 他的怨言：高乔人遭追捕却无人庇护",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "tense, dusty, somber",
+  "category": "people"
+ },
+ "/ja/gakusei/ida/8/": {
+  "visuals": "old pulpería interior with patrons; gaucho riding alone at dawn; rural law officer on horseback; gaucho at wooden counter; empty pampas road",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第8歌では何が起こる？",
+  "points": "酒場で、司令官に守られた喧嘩好きのガウチョに出会う; 決闘で彼を殺して逃げる; 彼の嘆き：ガウチョは追われるばかりで守られない",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "tense, dusty, somber",
+  "category": "people"
+ },
+ "/ru/studentam/ida/9/": {
+  "visuals": "gaucho sleeping in open field; two gauchos riding together; campfire under stars on pampas; rural police patrol on horseback; saddle used as pillow",
+  "avoid": "blood; weapons; gunfight; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Что происходит в песни 9?",
+  "points": "Беглец спит в поле, и его окружает полицейский отряд; Он дерётся один против всех, пока сержант Крус не встаёт на его сторону; Крус не позволяет так убивать храбреца",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "tense, loyal, night",
+  "category": "people"
+ },
+ "/zh/xuesheng/ida/9/": {
+  "visuals": "gaucho sleeping in open field; two gauchos riding together; campfire under stars on pampas; rural police patrol on horseback; saddle used as pillow",
+  "avoid": "blood; weapons; gunfight; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第9章讲了什么？",
+  "points": "亡命的他露宿荒野，被警察队包围; 他独战众人，直到克鲁斯中士站到他一边; 克鲁斯不容许这样杀害一个勇士",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "tense, loyal, night",
+  "category": "people"
+ },
+ "/ja/gakusei/ida/9/": {
+  "visuals": "gaucho sleeping in open field; two gauchos riding together; campfire under stars on pampas; rural police patrol on horseback; saddle used as pillow",
+  "avoid": "blood; weapons; gunfight; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第9歌では何が起こる？",
+  "points": "逃亡者は野宿し、警察の一隊に囲まれる; 一人で全員と戦うが、クルス軍曹が味方につく; クルスは勇者がそのように殺されるのを許さない",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "tense, loyal, night",
+  "category": "people"
+ },
+ "/ru/studentam/ida/10/": {
+  "visuals": "two gauchos talking by campfire; gaucho remembering with guitar; woman at rustic rancho door; old rural village houses; lone rider on pampas",
+  "avoid": "blood; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 10?",
+  "points": "Голос меняется: Крус рассказывает свою историю; Он вспоминает любимую женщину и командира, злоупотреблявшего властью; Убивает другого человека и начинает жизнь гонимого",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "reflective, somber, firelight",
+  "category": "people"
+ },
+ "/zh/xuesheng/ida/10/": {
+  "visuals": "two gauchos talking by campfire; gaucho remembering with guitar; woman at rustic rancho door; old rural village houses; lone rider on pampas",
+  "avoid": "blood; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第10章讲了什么？",
+  "points": "叙述者变了：克鲁斯讲述自己的故事; 他回忆所爱的女人和滥用职权的指挥官; 他又杀了一人，从此过上被追捕的生活",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "reflective, somber, firelight",
+  "category": "people"
+ },
+ "/ja/gakusei/ida/10/": {
+  "visuals": "two gauchos talking by campfire; gaucho remembering with guitar; woman at rustic rancho door; old rural village houses; lone rider on pampas",
+  "avoid": "blood; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第10歌では何が起こる？",
+  "points": "語り手が変わり、クルスが自分の話をする; 愛した女と、職権を乱用した司令官を思い出す; 別の男を殺し、追われる身の人生が始まる",
+  "cta": "martinfierro.org で歌を読む",
+  "mood": "reflective, somber, firelight",
+  "category": "people"
+ },
+ "/ru/studentam/ida/11/": {
+  "visuals": "gaucho guitar player at rural dance; guitar strings close up; dark rural dance hall; gaucho riding into the night; pampas road under moon",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Что происходит в песни 11?",
+  "points": "На празднике гитарист поёт куплеты, которые Крус принимает за оскорбление; Крус обрезает ему струны, гасит свет и тяжело ранит его; Бежит в поле и горько размышляет о властях",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "tense, dark, moonlit",
+  "category": "music"
+ },
+ "/zh/xuesheng/ida/11/": {
+  "visuals": "gaucho guitar player at rural dance; guitar strings close up; dark rural dance hall; gaucho riding into the night; pampas road under moon",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第11章讲了什么？",
+  "points": "节日上吉他手唱的歌谣被克鲁斯当作冒犯; 克鲁斯割断琴弦，熄灭灯火，将他重伤; 他逃往荒野，苦涩地反思当权者",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "tense, dark, moonlit",
+  "category": "music"
+ },
+ "/ru/studentam/ida/12/": {
+  "visuals": "rural village main square nineteenth century; two gauchos in conversation; railway tracks in pampas; telegraph poles on grassland; old rural courthouse",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 12?",
+  "points": "Друг мирит его с судьёй, и тот назначает его полицейским сержантом; Крус говорит, что должность ему не нравилась и он её оставил; Критикует проекты колоний и железных дорог, пока гаучо страдает",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "reflective, wry, historical",
+  "category": "people"
+ },
+ "/zh/xuesheng/ida/12/": {
+  "visuals": "rural village main square nineteenth century; two gauchos in conversation; railway tracks in pampas; telegraph poles on grassland; old rural courthouse",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第12章讲了什么？",
+  "points": "朋友让他与法官和解，法官任命他为警察中士; 克鲁斯说他从不喜欢这职位并已辞去; 他批评殖民地和铁路计划，而高乔人仍在受苦",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "reflective, wry, historical",
+  "category": "people"
+ },
+ "/ru/studentam/ida/13/": {
+  "visuals": "gaucho breaking guitar on ground; two riders herding horses at sunset; riders crossing pampas toward horizon; vast desert plain at dusk; frontier fort ruins on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 13?",
+  "points": "Фьерро предлагает Крусу уйти за границу и искать приюта у индейцев; Он ломает гитару, и оба угоняют табун и исчезают в пустыне; Финал остаётся открытым до 1879 года",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "epic, melancholy, horizon",
+  "category": "places"
+ },
+ "/zh/xuesheng/ida/13/": {
+  "visuals": "gaucho breaking guitar on ground; two riders herding horses at sunset; riders crossing pampas toward horizon; vast desert plain at dusk; frontier fort ruins on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第13章讲了什么？",
+  "points": "费埃罗提议和克鲁斯越过边境，到印第安人中避难; 他折断吉他，两人赶着一群马消失在荒漠; 结局悬而未决，直到1879年",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "epic, melancholy, horizon",
+  "category": "places"
+ },
+ "/ru/studentam/vuelta/1/": {
+  "visuals": "gaucho singer with guitar returning; old man with guitar outdoors; open book of poetry on table; gaucho at campfire singing; pampas landscape at sunrise",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 1?",
+  "points": "Просит тишины, потому что история осталась незаконченной; Снова поёт, хотя разбил гитару; Говорит, что песня гаучо достойна такого же внимания, как песни учёных",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/zh/xuesheng/vuelta/1/": {
+  "visuals": "gaucho singer with guitar returning; old man with guitar outdoors; open book of poetry on table; gaucho at campfire singing; pampas landscape at sunrise",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第1章讲了什么？",
+  "points": "他请大家安静，因为故事尚未讲完; 他虽已折断吉他，仍重新开口歌唱; 他说高乔人的歌与文人的诗同样值得重视",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/ru/studentam/vuelta/2/": {
+  "visuals": "two riders approaching tent camp; leather tents on grassland; horses herd on open plain; wide pampas under cloudy sky; old map of southern frontier",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "Что происходит в песни 2?",
+  "points": "Фьерро и Крус приходят в стойбище, где обсуждают набег; Их принимают за шпионов и забирают коней; Переводчик объясняет, что вождь оставил их жить, чтобы обменять на пленных",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "tense, wary, vast plains",
+  "category": "places"
+ },
+ "/zh/xuesheng/vuelta/2/": {
+  "visuals": "two riders approaching tent camp; leather tents on grassland; horses herd on open plain; wide pampas under cloudy sky; old map of southern frontier",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "第2章讲了什么？",
+  "points": "费埃罗和克鲁斯来到帐篷营地，那里正在商议袭击; 他们被当作间谍，马被夺走; 翻译说明酋长留下他们，是为了换回俘虏",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "tense, wary, vast plains",
+  "category": "places"
+ },
+ "/ru/studentam/vuelta/3/": {
+  "visuals": "two men sharing leather hut; open grassland with horses; hide tent on plains; riders on horseback at distance; lonely camp at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "Что происходит в песни 3?",
+  "points": "Их держат раздельно под надзором почти два года; Потом вождь разрешает им жить вместе в кожаной палатке; Плен рассказан с предубеждениями Фьерро об индейцах",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "lonely, quiet, vast plains",
+  "category": "places"
+ },
+ "/zh/xuesheng/vuelta/3/": {
+  "visuals": "two men sharing leather hut; open grassland with horses; hide tent on plains; riders on horseback at distance; lonely camp at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "第3章讲了什么？",
+  "points": "他们被分开看管近两年; 后来酋长准许他们同住一顶皮帐篷; 俘虏生活带着费埃罗对印第安人的偏见",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "lonely, quiet, vast plains",
+  "category": "places"
+ },
+ "/ru/studentam/vuelta/4/": {
+  "visuals": "horse riders galloping on pampas; horse herd running on grassland; leather riding gear close up; open plain with dust cloud; horseman silhouette at sunset",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; weapons",
+  "hook": "Что происходит в песни 4?",
+  "points": "Описывает индейских всадников, их оружие и подготовку набегов; Описание переходит от наблюдения к обесчеловечивающим обобщениям; Эти обобщения принадлежат рассказчику",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "dynamic, dusty, vast plains",
+  "category": "places"
+ },
+ "/zh/xuesheng/vuelta/4/": {
+  "visuals": "horse riders galloping on pampas; horse herd running on grassland; leather riding gear close up; open plain with dust cloud; horseman silhouette at sunset",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; weapons",
+  "hook": "第4章讲了什么？",
+  "points": "描写印第安骑手、武器和袭击的准备; 描写从观察滑向非人化的概括; 这些概括属于叙述者",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "dynamic, dusty, vast plains",
+  "category": "places"
+ },
+ "/ru/studentam/vuelta/5/": {
+  "visuals": "cattle herd on open plains; leather and woven textiles close up; camp life on grassland; horses with saddlebags; sunset over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "Что происходит в песни 5?",
+  "points": "Рассказывает о возвращении набегов со скотом и дележе добычи; Критикует жизнь индейских женщин; Всё проходит через фильтр рассказчика, судящего чужую культуру",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "dusty, quiet, vast plains",
+  "category": "places"
+ },
+ "/zh/xuesheng/vuelta/5/": {
+  "visuals": "cattle herd on open plains; leather and woven textiles close up; camp life on grassland; horses with saddlebags; sunset over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "第5章讲了什么？",
+  "points": "讲述袭击者带着牲畜归来并分赃; 批评印第安妇女的生活; 一切都经过评判他族文化的叙述者之眼",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "dusty, quiet, vast plains",
+  "category": "places"
+ },
+ "/ru/studentam/vuelta/6/": {
+  "visuals": "lone cross grave on pampas; sick man resting in hut; two friends sitting together outdoors; wooden cross on grassland; grey sky over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; hospital",
+  "hook": "Что происходит в песни 6?",
+  "points": "В стойбище вспыхивает эпидемия оспы; Фьерро и Крус ухаживают за индейцем, который их защищал; Крус заболевает и просит Фьерро найти оставленного сына",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "somber, quiet, mourning",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/6/": {
+  "visuals": "lone cross grave on pampas; sick man resting in hut; two friends sitting together outdoors; wooden cross on grassland; grey sky over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; hospital",
+  "hook": "第6章讲了什么？",
+  "points": "天花在营地蔓延; 费埃罗和克鲁斯照料保护过他们的印第安人; 克鲁斯病倒，请费埃罗去找他留下的儿子",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "somber, quiet, mourning",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/7/": {
+  "visuals": "wooden cross on grave in pampas; gaucho kneeling by grave; lonely tomb on grassland; open plain at dusk; frightened woman on open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "Что происходит в песни 7?",
+  "points": "Фьерро хоронит друга под крестом и возвращается к его могиле; Однажды слышит крики и находит раненую пленницу-христианку; Рядом стоит индеец с окровавленной плетью",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "somber, lonely, dusk",
+  "category": "places"
+ },
+ "/zh/xuesheng/vuelta/7/": {
+  "visuals": "wooden cross on grave in pampas; gaucho kneeling by grave; lonely tomb on grassland; open plain at dusk; frightened woman on open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "第7章讲了什么？",
+  "points": "费埃罗把朋友葬在十字架下，并回到墓前; 一天他听到喊叫，发现一名受伤的基督徒女俘; 她身旁站着手持血迹斑斑皮鞭的印第安人",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "somber, lonely, dusk",
+  "category": "places"
+ },
+ "/ru/studentam/vuelta/8/": {
+  "visuals": "woman sitting alone on open plain; rawhide ropes and cart; grey sky over grassland; woman walking across pampas; lone hut at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "Что происходит в песни 8?",
+  "points": "Женщина рассказывает, что её похитили в набеге и убили мужа; Два года она терпит работу и побои; Обвинённую в колдовстве, её наказывают, а индеец убивает её сына",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/8/": {
+  "visuals": "woman sitting alone on open plain; rawhide ropes and cart; grey sky over grassland; woman walking across pampas; lone hut at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "第8章讲了什么？",
+  "points": "女人讲述她在袭击中被掳走，丈夫被杀; 她已受了两年劳役和殴打; 她被指为巫术受罚，一个印第安人杀了她的幼子",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/9/": {
+  "visuals": "two riders on plain at dusk; boleadoras close up; pampas grass moving in wind; horse standing in grassland; woman and rider walking together",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "Что происходит в песни 9?",
+  "points": "Фьерро дерётся с индейцем, вооружённым болеадорами; Падает и почти погибает, но пленница удерживает нападающего; Фьерро встаёт и убивает его",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "tense, dusty, dramatic",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/9/": {
+  "visuals": "two riders on plain at dusk; boleadoras close up; pampas grass moving in wind; horse standing in grassland; woman and rider walking together",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "第9章讲了什么？",
+  "points": "费埃罗与手持飞石索的印第安人搏斗; 他倒下几乎丧命，但女俘抓住了攻击者; 费埃罗站起来杀死了他",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "tense, dusty, dramatic",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/10/": {
+  "visuals": "rider and woman fleeing on horses; stars over open pampas at night; compass sun and stars navigation; hungry travelers resting on plain; distant ranch house at dawn",
+  "avoid": "blood; violence; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 10?",
+  "points": "Фьерро и пленница бегут на индейских конях; Едут по ночам, голодают и ориентируются по солнцу и звёздам; Добираются до эстансии, где расстаются",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "tense, night, relief",
+  "category": "places"
+ },
+ "/zh/xuesheng/vuelta/10/": {
+  "visuals": "rider and woman fleeing on horses; stars over open pampas at night; compass sun and stars navigation; hungry travelers resting on plain; distant ranch house at dawn",
+  "avoid": "blood; violence; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第10章讲了什么？",
+  "points": "费埃罗和女俘骑印第安人的马逃走; 他们夜里赶路，忍饥挨饿，靠太阳和星辰辨向; 到达一处牧场，在那里分别",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "tense, night, relief",
+  "category": "places"
+ },
+ "/ru/studentam/vuelta/11/": {
+  "visuals": "father hugging adult sons; horse races on pampas; rural horse racing spectators; gaucho with emotional face outdoors; ranch gathering at dusk",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 11?",
+  "points": "Узнаёт, что умер судья, преследовавший его, и его больше не ищут; На скачках находит двух своих сыновей; Они рассказывают, что мать умерла в страшной нужде",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "emotional, warm, reunion",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/11/": {
+  "visuals": "father hugging adult sons; horse races on pampas; rural horse racing spectators; gaucho with emotional face outdoors; ranch gathering at dusk",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第11章讲了什么？",
+  "points": "他得知追捕他的法官已死，不再有人找他; 在赛马场上他遇见了两个儿子; 他们说母亲在极度贫困中去世",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "emotional, warm, reunion",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/12/": {
+  "visuals": "old prison cell with bars; young man behind bars; old penitentiary building exterior; boy learning to read; metal mate cup on table",
+  "avoid": "modern prison; handcuffs modern; police car; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Что происходит в песни 12?",
+  "points": "Старший сын вспоминает заброшенное детство и неясное обвинение; Его отправляют в тюрьму, где нельзя даже мате; Жалеет, что не научился читать, и хвалит слово",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/12/": {
+  "visuals": "old prison cell with bars; young man behind bars; old penitentiary building exterior; boy learning to read; metal mate cup on table",
+  "avoid": "modern prison; handcuffs modern; police car; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第12章讲了什么？",
+  "points": "长子回忆无依的童年和一桩未澄清的指控; 他被送进监狱，那里连马黛茶都不许喝; 他后悔没学会读书，并赞美语言",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/13/": {
+  "visuals": "young man talking with elder woman; cattle and sheep on pampas; old rural judge desk; guardian and young boy; sheep flock on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 13?",
+  "points": "Тётка вырастила второго сына и оставила ему коров и овец; После её смерти судья говорит, что он слишком молод для хозяйства; Судья назначает ему опекуна",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "wry, rustic, historical",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/13/": {
+  "visuals": "young man talking with elder woman; cattle and sheep on pampas; old rural judge desk; guardian and young boy; sheep flock on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第13章讲了什么？",
+  "points": "姑母养大了次子，并留给他牛羊; 她去世后，法官说他太年轻无法管理; 法官为他指定了监护人",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "wry, rustic, historical",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/14/": {
+  "visuals": "old gaucho in dirty rancho; cold night in poor hut; stern old man at table; young boy shivering by fire; rural poverty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 14?",
+  "points": "Опекун — старый Вискача: хитрый, скупой и неряшливый; Юноша рассказывает о кражах, наказаниях и холодных ночах; Ходит слух, что он убил жену из-за остывшего мате",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "bleak, gritty, rustic",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/14/": {
+  "visuals": "old gaucho in dirty rancho; cold night in poor hut; stern old man at table; young boy shivering by fire; rural poverty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第14章讲了什么？",
+  "points": "监护人是老比斯卡查：狡猾、吝啬又邋遢; 少年讲述偷窃、惩罚和寒冷的夜晚; 传闻他因一杯凉了的马黛茶杀了妻子",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "bleak, gritty, rustic",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/15/": {
+  "visuals": "old man giving advice to boy; mate and bottle on rustic table; rural proverb written on paper; wily old gaucho smiling; gaucho campfire storytelling scene",
+  "avoid": "alcohol abuse; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 15?",
+  "points": "Юноша вспоминает правила, что Вискача давал между глотками; Подружиться с судьёй, не вмешиваться и искать выгоду; Это мораль выживания, противоположная советам Фьерро",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "wry, rustic, firelight",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/15/": {
+  "visuals": "old man giving advice to boy; mate and bottle on rustic table; rural proverb written on paper; wily old gaucho smiling; gaucho campfire storytelling scene",
+  "avoid": "alcohol abuse; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第15章讲了什么？",
+  "points": "少年回忆比斯卡查边喝酒边传授的格言; 与法官交朋友，不惹事，只图方便; 这是生存的道德，与费埃罗的劝诫相反",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "wry, rustic, firelight",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/16/": {
+  "visuals": "old man sick in bed; folk healer with herbs; rural dogs near rancho; dim rancho interior; lone hut in countryside",
+  "avoid": "hospital; modern doctor; blood; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "O que acontece no canto 16?",
+  "points": "Vizcacha adoece gravemente e o rapaz procura curandeiras; Um ouvinte interrompe para corrigir uma palavra e o cantor continua; O velho amaldiçoa os santos e morre no seu rancho",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "somber, dim, rustic",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/16/": {
+  "visuals": "old man sick in bed; folk healer with herbs; rural dogs near rancho; dim rancho interior; lone hut in countryside",
+  "avoid": "hospital; modern doctor; blood; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Что происходит в песни 16?",
+  "points": "Вискача тяжело заболевает, и юноша ищет знахарок; Слушатель перебивает, поправляя слово, и певец продолжает; Старик проклинает святых и умирает в своём доме",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "somber, dim, rustic",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/16/": {
+  "visuals": "old man sick in bed; folk healer with herbs; rural dogs near rancho; dim rancho interior; lone hut in countryside",
+  "avoid": "hospital; modern doctor; blood; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第16章讲了什么？",
+  "points": "比斯卡查病重，少年去找民间医婆; 一位听众打断更正一个词，歌手继续; 老人咒骂圣徒，死在自己的小屋里",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "somber, dim, rustic",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/17/": {
+  "visuals": "old rural tools and saddlery pile; neighbors gathering outside rancho; rural mayor with documents; old leather horse tack; dusty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 17?",
+  "points": "Chega o alcaide com os vizinhos, que lembram as manhas do velho; Entre suas coisas aparece um monte de bugigangas e arreios velhos; O rapaz pensa nas vacas da tia, a herança que lhe cabia",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "dusty, wry, rustic",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/17/": {
+  "visuals": "old rural tools and saddlery pile; neighbors gathering outside rancho; rural mayor with documents; old leather horse tack; dusty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 17?",
+  "points": "Приходит алькальд с соседями, вспоминающими уловки старика; Среди вещей находят кучу хлама и старой сбруи; Юноша думает о коровах тётки, его наследстве",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "dusty, wry, rustic",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/17/": {
+  "visuals": "old rural tools and saddlery pile; neighbors gathering outside rancho; rural mayor with documents; old leather horse tack; dusty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第17章讲了什么？",
+  "points": "镇长带着邻居们到来，他们回忆老人的诡计; 遗物中是一堆杂物和旧马具; 少年想起姑母的牛，那本是他的遗产",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "dusty, wry, rustic",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/18/": {
+  "visuals": "boy alone with dogs at night; wooden cross rosary in hand; lone rancho under moon; boy running across dark field; howling dog on pampas",
+  "avoid": "horror monster; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 18?",
+  "points": "Sozinho com o morto e os cães, o menino põe nele um escapulário; Assustado por uivos e agouros, foge do rancho; Vizcacha é enterrado sem velório e a lembrança deixa pesadelos",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "eerie, dark, lonely",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/18/": {
+  "visuals": "boy alone with dogs at night; wooden cross rosary in hand; lone rancho under moon; boy running across dark field; howling dog on pampas",
+  "avoid": "horror monster; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 18?",
+  "points": "Один с мертвецом и собаками, мальчик надевает ему ладанку; Напуганный воем и дурными знамениями, он бежит из дома; Вискачу хоронят без бдения, а воспоминание рождает кошмары",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "eerie, dark, lonely",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/18/": {
+  "visuals": "boy alone with dogs at night; wooden cross rosary in hand; lone rancho under moon; boy running across dark field; howling dog on pampas",
+  "avoid": "horror monster; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第18章讲了什么？",
+  "points": "少年独自与死者和群狗在一起，给他戴上圣衣; 被嚎叫和凶兆吓坏，他逃离小屋; 比斯卡查无人守灵便下葬，回忆留下噩梦",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "eerie, dark, lonely",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/19/": {
+  "visuals": "young man sadly watching woman; village priest in old church; fortune teller with herbs; old rural church exterior; young man walking to frontier",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 19?",
+  "points": "Apaixona-se por uma viúva que o rejeita; Um adivinho lhe vende remédios absurdos; O padre aconselha o juiz a afastá-lo e o mandam à fronteira",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "wry, wistful, rustic",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/19/": {
+  "visuals": "young man sadly watching woman; village priest in old church; fortune teller with herbs; old rural church exterior; young man walking to frontier",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 19?",
+  "points": "Он влюбляется в вдову, которая его отвергает; Знахарь продаёт ему нелепые лекарства; Священник советует судье удалить его, и его отправляют на границу",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "wry, wistful, rustic",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/19/": {
+  "visuals": "young man sadly watching woman; village priest in old church; fortune teller with herbs; old rural church exterior; young man walking to frontier",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第19章讲了什么？",
+  "points": "他爱上一位寡妇，却被拒绝; 一个占卜者卖给他荒唐的药方; 神父劝法官把他打发走，他被送往边境",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "wry, wistful, rustic",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/20/": {
+  "visuals": "family celebrating reunion by campfire; young man with guitar entering circle; gauchos sharing mate; guitar being passed hand to hand; pampas night gathering",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 20?",
+  "points": "Fierro e os filhos celebram o reencontro; Um jovem desconhecido pede para se juntar e a sua bênção; Apresenta-se só pelo apelido, Picardía, e pega a guitarra",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "warm, expectant, firelight",
+  "category": "music"
+ },
+ "/ru/studentam/vuelta/20/": {
+  "visuals": "family celebrating reunion by campfire; young man with guitar entering circle; gauchos sharing mate; guitar being passed hand to hand; pampas night gathering",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 20?",
+  "points": "Фьерро и сыновья празднуют встречу; Незнакомый юноша просит принять его и благословить; Он называет себя только прозвищем Пикардия и берёт гитару",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "warm, expectant, firelight",
+  "category": "music"
+ },
+ "/zh/xuesheng/vuelta/20/": {
+  "visuals": "family celebrating reunion by campfire; young man with guitar entering circle; gauchos sharing mate; guitar being passed hand to hand; pampas night gathering",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第20章讲了什么？",
+  "points": "费埃罗和儿子们庆祝重逢; 一个陌生青年请求加入并求他祝福; 他只报了绰号“皮卡迪亚”，并拿起吉他",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "warm, expectant, firelight",
+  "category": "music"
+ },
+ "/pt/estudantes/volta/21/": {
+  "visuals": "sheep herd and shepherd boy; traveling circus tightrope walkers; old rural house with aunts; boy kneeling praying comedically; dusty village street",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 21?",
+  "points": "Sua mãe, Inocencia, morreu cedo e ele não conheceu o pai; Cuida de ovelhas para um patrão cruel e vai com uns saltimbancos; Criam-no umas tias, com rezas que acabam em comédia",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "wry, tender, rustic",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/21/": {
+  "visuals": "sheep herd and shepherd boy; traveling circus tightrope walkers; old rural house with aunts; boy kneeling praying comedically; dusty village street",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 21?",
+  "points": "Мать, Иносенсия, рано умерла, отца он не знал; Пасёт овец у жестокого хозяина и уходит с бродячими акробатами; Растят его тётки, молитвы которых кончаются комедией",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "wry, tender, rustic",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/21/": {
+  "visuals": "sheep herd and shepherd boy; traveling circus tightrope walkers; old rural house with aunts; boy kneeling praying comedically; dusty village street",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第21章讲了什么？",
+  "points": "母亲因诺森西亚早逝，他不认识父亲; 他给残酷的雇主放羊，又随杂技艺人离去; 几位姑母养大他，祷告总以笑剧收场",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "wry, tender, rustic",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/22/": {
+  "visuals": "playing cards on wooden table; pulpería card game close up; deck of old playing cards; gamblers in old tavern; hands shuffling cards",
+  "avoid": "casino; slot machine; poker chips; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "O que acontece no canto 22?",
+  "points": "Alistado na Guarda Nacional, aprende a trapacear nas cartas; Associa-se a um pulpero para depenar os incautos; Descreve as trapaças do truco e acaba chamando o jogo de vício",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "wry, smoky, rustic",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/22/": {
+  "visuals": "playing cards on wooden table; pulpería card game close up; deck of old playing cards; gamblers in old tavern; hands shuffling cards",
+  "avoid": "casino; slot machine; poker chips; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Что происходит в песни 22?",
+  "points": "Записанный в Национальную гвардию, учится мошенничать в карты; Объединяется с лавочником, чтобы обирать простаков; Описывает уловки в труко и называет игру пороком",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "wry, smoky, rustic",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/22/": {
+  "visuals": "playing cards on wooden table; pulpería card game close up; deck of old playing cards; gamblers in old tavern; hands shuffling cards",
+  "avoid": "casino; slot machine; poker chips; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第22章讲了什么？",
+  "points": "登记入国民卫队后，他学会了赌牌作弊; 他与杂货店老板合伙宰割轻信的人; 他描述特鲁科牌的诡计，并称赌博为恶习",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "wry, smoky, rustic",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/23/": {
+  "visuals": "card game at rural general store; stern officer in nineteenth century uniform; merchant with goods wagon; public humiliation in village square; old barracks entrance",
+  "avoid": "modern army; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 23?",
+  "points": "Ganha nas cartas a mercadoria de um mascate; Um oficial o ameaça com o quartel porque o jogo era proibido; O oficial exige parte do ganho e depois o ridiculariza em público",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "tense, wry, historical",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/23/": {
+  "visuals": "card game at rural general store; stern officer in nineteenth century uniform; merchant with goods wagon; public humiliation in village square; old barracks entrance",
+  "avoid": "modern army; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 23?",
+  "points": "Выигрывает в карты товар разносчика; Офицер грозит ему казармой, ведь игра была запрещена; Офицер требует долю выигрыша, а потом высмеивает его при всех",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "tense, wry, historical",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/23/": {
+  "visuals": "card game at rural general store; stern officer in nineteenth century uniform; merchant with goods wagon; public humiliation in village square; old barracks entrance",
+  "avoid": "modern army; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第23章讲了什么？",
+  "points": "他赌牌赢了一个小贩的货物; 军官以赌博被禁为由威胁送他进营房; 军官索要部分赢利，随后当众嘲弄他",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "tense, wry, historical",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/24/": {
+  "visuals": "nineteenth century voting ballot box; rural election day crowd; stocks wooden punishment device; officer demanding vote; village square with voters",
+  "avoid": "modern election; voting machine; campaign poster; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "O que acontece no canto 24?",
+  "points": "Nas eleições, o oficial exige que vote no candidato do comitê; Picardía defende seu direito de votar como quiser; Batem-lhe com a espada de plano e o põem no tronco",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "tense, satirical, historical",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/24/": {
+  "visuals": "nineteenth century voting ballot box; rural election day crowd; stocks wooden punishment device; officer demanding vote; village square with voters",
+  "avoid": "modern election; voting machine; campaign poster; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Что происходит в песни 24?",
+  "points": "На выборах офицер требует голосовать за кандидата комитета; Пикардия защищает право голосовать, как хочет; Его бьют плашмя саблей и сажают в колодки",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "tense, satirical, historical",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/24/": {
+  "visuals": "nineteenth century voting ballot box; rural election day crowd; stocks wooden punishment device; officer demanding vote; village square with voters",
+  "avoid": "modern election; voting machine; campaign poster; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第24章讲了什么？",
+  "points": "选举时军官要他投委员会候选人的票; 皮卡迪亚维护按自己意愿投票的权利; 他被刀背打伤，关进了木枷",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "tense, satirical, historical",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/25/": {
+  "visuals": "men being recruited for frontier; mothers pleading with officials; nineteenth century recruitment officer; village square with soldiers; women crying at roadside",
+  "avoid": "modern army; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 25?",
+  "points": "Passadas as eleições, uma patrulha reúne homens para a fronteira; O comandante inventa uma falta para cada um e os anota; Mães, irmãs e esposas imploram, mas o juiz diz que o comandante decide",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "bleak, tense, historical",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/25/": {
+  "visuals": "men being recruited for frontier; mothers pleading with officials; nineteenth century recruitment officer; village square with soldiers; women crying at roadside",
+  "avoid": "modern army; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 25?",
+  "points": "После выборов отряд собирает людей для границы; Комендант придумывает каждому провинность и записывает его; Матери, сёстры и жёны умоляют, но судья говорит, что решает комендант",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "bleak, tense, historical",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/25/": {
+  "visuals": "men being recruited for frontier; mothers pleading with officials; nineteenth century recruitment officer; village square with soldiers; women crying at roadside",
+  "avoid": "modern army; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第25章讲了什么？",
+  "points": "选举过后，一队人为边境征集男人; 指挥官给每人编造一条过错并登记; 母亲、姐妹和妻子哀求，法官却说由指挥官决定",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "bleak, tense, historical",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/26/": {
+  "visuals": "young man reading old document; old family letter by candlelight; gaucho looking at horizon; mother and son memory scene; old rural crossroads",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 26?",
+  "points": "O comandante diz que ele será criminoso como o pai; Picardía descobre que é filho do sargento Cruz; Assim se cumpre o pedido de Cruz",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "emotional, quiet, revelation",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/26/": {
+  "visuals": "young man reading old document; old family letter by candlelight; gaucho looking at horizon; mother and son memory scene; old rural crossroads",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 26?",
+  "points": "Комендант говорит, что он станет преступником, как отец; Пикардия узнаёт, что он сын сержанта Круса; Так исполняется просьба Круса",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "emotional, quiet, revelation",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/26/": {
+  "visuals": "young man reading old document; old family letter by candlelight; gaucho looking at horizon; mother and son memory scene; old rural crossroads",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第26章讲了什么？",
+  "points": "指挥官说他会像父亲一样成为罪犯; 皮卡迪亚查明自己是克鲁斯中士的儿子; 克鲁斯的嘱托就此应验",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "emotional, quiet, revelation",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/27/": {
+  "visuals": "militia soldiers without uniforms; barefoot men in frontier fort; frontier outpost on grassland; soldier on guard at dawn; nineteenth century frontier militia",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 27?",
+  "points": "Conta seu serviço nas milícias de fronteira; Trabalho sem pagamento, sem uniforme, castigos e baixas sem papéis; Pede que o governo pague os homens que convoca",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/27/": {
+  "visuals": "militia soldiers without uniforms; barefoot men in frontier fort; frontier outpost on grassland; soldier on guard at dawn; nineteenth century frontier militia",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 27?",
+  "points": "Рассказывает о службе в пограничной милиции; Работа без платы, без формы, наказания и увольнение без бумаг; Просит правительство платить людям, которых призывает",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/27/": {
+  "visuals": "militia soldiers without uniforms; barefoot men in frontier fort; frontier outpost on grassland; soldier on guard at dawn; nineteenth century frontier militia",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第27章讲了什么？",
+  "points": "讲述他在边境民兵中的服役; 没有报酬，没有军装，有惩罚，退伍没有文件; 请求政府给被征召的人发饷",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/28/": {
+  "visuals": "sacks of food rations in storehouse; officer counting supplies; hungry soldier with empty plate; old army kitchen; supply wagon on dusty road",
+  "avoid": "modern army; fast food; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 28?",
+  "points": "Fornecedores e oficiais ficam com as rações dos soldados; A cada degrau chega menos, até que ao soldado nada resta; Conta-o como ajudante de um oficial apelidado a Bruxa",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "bleak, satirical, gritty",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/28/": {
+  "visuals": "sacks of food rations in storehouse; officer counting supplies; hungry soldier with empty plate; old army kitchen; supply wagon on dusty road",
+  "avoid": "modern army; fast food; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 28?",
+  "points": "Поставщики и офицеры забирают солдатский паёк; На каждой ступени доходит меньше, пока солдату ничего не остаётся; Он рассказывает как помощник офицера по прозвищу Ведьма",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "bleak, satirical, gritty",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/28/": {
+  "visuals": "sacks of food rations in storehouse; officer counting supplies; hungry soldier with empty plate; old army kitchen; supply wagon on dusty road",
+  "avoid": "modern army; fast food; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第28章讲了什么？",
+  "points": "供应商和军官克扣士兵的口粮; 每一级都少一些，到士兵手里什么也不剩; 他讲述自己做绰号“女巫”的军官副手时的所见",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "bleak, satirical, gritty",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/29/": {
+  "visuals": "guitar being picked up by newcomer; gauchos silent around circle; two guitarists facing each other; night gathering under stars; crowd listening at pulpería",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 29?",
+  "points": "Terminado o relato de Picardía, entra um negro e pega a guitarra; Desafia Martín Fierro a payar e Fierro aceita; Todos fazem silêncio",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "tense, musical, firelight",
+  "category": "music"
+ },
+ "/ru/studentam/vuelta/29/": {
+  "visuals": "guitar being picked up by newcomer; gauchos silent around circle; two guitarists facing each other; night gathering under stars; crowd listening at pulpería",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 29?",
+  "points": "Когда рассказ Пикардии окончен, входит чернокожий и берёт гитару; Вызывает Мартина Фьерро на пайаду, и Фьерро соглашается; Все замолкают",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "tense, musical, firelight",
+  "category": "music"
+ },
+ "/zh/xuesheng/vuelta/29/": {
+  "visuals": "guitar being picked up by newcomer; gauchos silent around circle; two guitarists facing each other; night gathering under stars; crowd listening at pulpería",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第29章讲了什么？",
+  "points": "皮卡迪亚讲完后，一个黑人走进来拿起吉他; 他向马丁·费埃罗挑战对歌，费埃罗应战; 众人沉默",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "tense, musical, firelight",
+  "category": "music"
+ },
+ "/pt/estudantes/volta/30/": {
+  "visuals": "two guitarists in singing duel; gauchos listening around fire; night sky over pampas; open book with verses; old pulpería interior with guitar",
+  "avoid": "rap battle; pop concert; microphone studio; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "O que acontece no canto 30?",
+  "points": "Perguntam e respondem sobre o céu, a terra, o mar e a noite; Também cantam sobre o amor, a lei, o tempo e a medida; O Negro diz que a lei é como a teia de aranha",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "musical, tense, firelight",
+  "category": "music"
+ },
+ "/ru/studentam/vuelta/30/": {
+  "visuals": "two guitarists in singing duel; gauchos listening around fire; night sky over pampas; open book with verses; old pulpería interior with guitar",
+  "avoid": "rap battle; pop concert; microphone studio; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Что происходит в песни 30?",
+  "points": "Они спрашивают и отвечают о небе, земле, море и ночи; Поют также о любви, законе, времени и мере; Чернокожий говорит, что закон как паутина",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "musical, tense, firelight",
+  "category": "music"
+ },
+ "/zh/xuesheng/vuelta/30/": {
+  "visuals": "two guitarists in singing duel; gauchos listening around fire; night sky over pampas; open book with verses; old pulpería interior with guitar",
+  "avoid": "rap battle; pop concert; microphone studio; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "第30章讲了什么？",
+  "points": "他们就天空、大地、海洋和黑夜一问一答; 还唱到爱情、法律、时间和尺度; 黑人说法律如同蛛网",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "musical, tense, firelight",
+  "category": "music"
+ },
+ "/pt/estudantes/volta/31/": {
+  "visuals": "men calming a fight; riders resting by stream at night; creek in pampas under moon; poor travelers sleeping outdoors; farewell between father and sons",
+  "avoid": "knife fight; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 31?",
+  "points": "Os presentes impedem a briga; Fierro e os rapazes passam a noite junto a um riacho; A pobreza não os deixa ficar juntos, e decidem se separar",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "tense, tender, night",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/31/": {
+  "visuals": "men calming a fight; riders resting by stream at night; creek in pampas under moon; poor travelers sleeping outdoors; farewell between father and sons",
+  "avoid": "knife fight; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 31?",
+  "points": "Присутствующие не дают начаться драке; Фьерро и юноши проводят ночь у ручья; Нужда не позволяет им остаться вместе, и они решают расстаться",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "tense, tender, night",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/31/": {
+  "visuals": "men calming a fight; riders resting by stream at night; creek in pampas under moon; poor travelers sleeping outdoors; farewell between father and sons",
+  "avoid": "knife fight; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第31章讲了什么？",
+  "points": "在场的人阻止了这场争斗; 费埃罗和年轻人在小溪边过夜; 贫穷使他们无法同住，于是决定分手",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "tense, tender, night",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/32/": {
+  "visuals": "elderly gaucho father talking to sons; campfire on pampas at night; two young men on horseback; handwritten verse on old paper; open old book of poetry",
+  "avoid": "modern family dinner; therapy session; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 32?",
+  "points": "Fierro aconselha seus dois filhos e o filho de Cruz; Fala de amizade, trabalho, prudência, respeito aos velhos e de não brigar por fantasia; Inclui a estrofe mais citada: Os irmãos sejam unidos",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/32/": {
+  "visuals": "elderly gaucho father talking to sons; campfire on pampas at night; two young men on horseback; handwritten verse on old paper; open old book of poetry",
+  "avoid": "modern family dinner; therapy session; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 32?",
+  "points": "Фьерро советует двум своим сыновьям и сыну Круса; Говорит о дружбе, труде, осторожности, уважении к старшим и о драках без причины; Включает самую цитируемую строфу: Братья, будьте едины",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/32/": {
+  "visuals": "elderly gaucho father talking to sons; campfire on pampas at night; two young men on horseback; handwritten verse on old paper; open old book of poetry",
+  "avoid": "modern family dinner; therapy session; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第32章讲了什么？",
+  "points": "费埃罗劝诫两个儿子和克鲁斯的儿子; 谈到友谊、劳动、谨慎、敬老和不为虚荣打斗; 包含最常被引用的一节：兄弟要团结",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/pt/estudantes/volta/33/": {
+  "visuals": "four riders parting on pampas; riders silhouettes at sunset; old school building rural; rural church and school; open book at final page",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "O que acontece no canto 33?",
+  "points": "Os quatro se separam com um segredo que o narrador não revela; Combinam trocar de nome; A voz final pede para o gaúcho casa, escola, igreja e direitos",
+  "cta": "Leia o canto em martinfierro.org",
+  "mood": "epic, hopeful, farewell",
+  "category": "people"
+ },
+ "/ru/studentam/vuelta/33/": {
+  "visuals": "four riders parting on pampas; riders silhouettes at sunset; old school building rural; rural church and school; open book at final page",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Что происходит в песни 33?",
+  "points": "Четверо расстаются с тайной, которую рассказчик не раскрывает; Они договариваются сменить имена; Последний голос просит для гаучо дом, школу, церковь и права",
+  "cta": "Читайте песнь на martinfierro.org",
+  "mood": "epic, hopeful, farewell",
+  "category": "people"
+ },
+ "/zh/xuesheng/vuelta/33/": {
+  "visuals": "four riders parting on pampas; riders silhouettes at sunset; old school building rural; rural church and school; open book at final page",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "第33章讲了什么？",
+  "points": "四人带着叙述者不肯透露的秘密分别; 他们约定改名换姓; 最后的声音为高乔人请求房屋、学校、教堂和权利",
+  "cta": "在 martinfierro.org 阅读本章",
+  "mood": "epic, hopeful, farewell",
+  "category": "people"
  }
 }
