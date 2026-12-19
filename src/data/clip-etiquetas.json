@@ -511,5 +511,572 @@
   "cta": "Read the full article at martinfierro.org",
   "mood": "warm, rustic, firelight",
   "category": "people"
+ },
+ "/de/magazin/mate/": {
+  "visuals": "gourd mate with metal straw bombilla; yerba mate leaves close up; pouring hot water into mate; friends sharing mate outdoors; gaucho tack and saddle on wood",
+  "avoid": "chess checkmate; coffee cup; tea bag; energy drink",
+  "hook": "Mate: Woher kommt das Getränk der Pampa wirklich?",
+  "points": "Die Geschichte des Mate beginnt bei den Guaraní und den Jesuitenmissionen; Dasselbe Gefäß geht in der Runde von Hand zu Hand; In Fierros Versen heißt der bittere Mate noch cimarrón",
+  "cta": "Den ganzen Artikel lesen auf martinfierro.org",
+  "mood": "warm, rustic, friendly",
+  "category": "food"
+ },
+ "/fr/revue/mate/": {
+  "visuals": "gourd mate with metal straw bombilla; yerba mate leaves close up; pouring hot water into mate; friends sharing mate outdoors; gaucho tack and saddle on wood",
+  "avoid": "chess checkmate; coffee cup; tea bag; energy drink",
+  "hook": "D'où vient vraiment le maté de la pampa ?",
+  "points": "Le maté naît chez les Guaranis et traverse les missions jésuites; Un même récipient passe de main en main; Chez Fierro, le maté amer s'appelle encore cimarrón",
+  "cta": "Lisez l'article complet sur martinfierro.org",
+  "mood": "warm, rustic, friendly",
+  "category": "food"
+ },
+ "/pt/revista/chimarrao/": {
+  "visuals": "gourd mate with metal straw bombilla; yerba mate leaves close up; pouring hot water into mate; friends sharing mate outdoors; gaucho tack and saddle on wood",
+  "avoid": "chess checkmate; coffee cup; tea bag; energy drink",
+  "hook": "De onde vem o chimarrão do Pampa?",
+  "points": "O chimarrão começa com os guaranis e passa pelas missões jesuíticas; A mesma cuia passa de mão em mão; Nos versos de Martín Fierro o mate amargo ainda se chama cimarrón",
+  "cta": "Leia o artigo completo em martinfierro.org",
+  "mood": "warm, rustic, friendly",
+  "category": "food"
+ },
+ "/ru/zhurnal/mate/": {
+  "visuals": "gourd mate with metal straw bombilla; yerba mate leaves close up; pouring hot water into mate; friends sharing mate outdoors; gaucho tack and saddle on wood",
+  "avoid": "chess checkmate; coffee cup; tea bag; energy drink",
+  "hook": "Откуда на самом деле мате, напиток пампы?",
+  "points": "История мате начинается с гуарани и иезуитских миссий; Один сосуд передаётся из рук в руки по кругу; В стихах Фьерро горький мате ещё называется cimarrón",
+  "cta": "Полная статья на martinfierro.org",
+  "mood": "warm, rustic, friendly",
+  "category": "food"
+ },
+ "/zh/zazhi/mate/": {
+  "visuals": "gourd mate with metal straw bombilla; yerba mate leaves close up; pouring hot water into mate; friends sharing mate outdoors; gaucho tack and saddle on wood",
+  "avoid": "chess checkmate; coffee cup; tea bag; energy drink",
+  "hook": "马黛茶从哪里来？潘帕斯饮品的故事",
+  "points": "马黛茶的历史从瓜拉尼人开始，经过耶稣会传教区; 同一个容器在人们手中依次传递; 在《马丁·菲耶罗》的诗句里，苦味马黛茶仍叫 cimarrón",
+  "cta": "全文请见 martinfierro.org",
+  "mood": "warm, rustic, friendly",
+  "category": "food"
+ },
+ "/ja/zasshi/mate/": {
+  "visuals": "gourd mate with metal straw bombilla; yerba mate leaves close up; pouring hot water into mate; friends sharing mate outdoors; gaucho tack and saddle on wood",
+  "avoid": "chess checkmate; coffee cup; tea bag; energy drink",
+  "hook": "マテ茶はどこから来たのか？パンパの飲み物",
+  "points": "マテ茶の歴史はグアラニーの人々に始まり伝道村を経る; ひとつの器が人の手から手へと回される; 詩の中で苦いマテ茶はいまもシマロンと呼ばれる",
+  "cta": "全文は martinfierro.org で",
+  "mood": "warm, rustic, friendly",
+  "category": "food"
+ },
+ "/de/jose-hernandez/": {
+  "visuals": "historical portrait nineteenth century argentine writer; old newspaper printing press; handwritten manuscript with quill; Buenos Aires countryside estancia; open old book on desk",
+  "avoid": "modern politician; cartoon; social media; selfie",
+  "hook": "Wer war José Hernández, der Autor von Martín Fierro?",
+  "points": "Geboren am 10. November 1834 in Perdriel, gestorben 1886 in Belgrano; Er war Landwirt, Soldat, Journalist und Politiker; Er schrieb Martín Fierro (1872) und La vuelta (1879)",
+  "cta": "Die ganze Biografie auf martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/fr/jose-hernandez/": {
+  "visuals": "historical portrait nineteenth century argentine writer; old newspaper printing press; handwritten manuscript with quill; Buenos Aires countryside estancia; open old book on desk",
+  "avoid": "modern politician; cartoon; social media; selfie",
+  "hook": "Qui était José Hernández, l'auteur de Martín Fierro ?",
+  "points": "Né le 10 novembre 1834 à Perdriel, mort en 1886 à Belgrano; Homme de la terre, militaire, journaliste et homme politique; Auteur de Martín Fierro (1872) et de La vuelta (1879)",
+  "cta": "Toute la biographie sur martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/it/jose-hernandez/": {
+  "visuals": "historical portrait nineteenth century argentine writer; old newspaper printing press; handwritten manuscript with quill; Buenos Aires countryside estancia; open old book on desk",
+  "avoid": "modern politician; cartoon; social media; selfie",
+  "hook": "Chi era José Hernández, l'autore del Martín Fierro?",
+  "points": "Nato il 10 novembre 1834 a Perdriel, morto nel 1886 a Belgrano; Lavoratore rurale, militare, giornalista e uomo politico; Autore di Martín Fierro (1872) e La vuelta (1879)",
+  "cta": "Tutta la biografia su martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/pt/jose-hernandez/": {
+  "visuals": "historical portrait nineteenth century argentine writer; old newspaper printing press; handwritten manuscript with quill; Buenos Aires countryside estancia; open old book on desk",
+  "avoid": "modern politician; cartoon; social media; selfie",
+  "hook": "Quem foi José Hernández, o autor de Martín Fierro?",
+  "points": "Nasceu em Perdriel em 1834 e morreu em Belgrano em 1886; Trabalhador rural, militar, jornalista e político; Autor de Martín Fierro (1872) e La vuelta (1879)",
+  "cta": "Toda a biografia em martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/ru/jose-hernandez/": {
+  "visuals": "historical portrait nineteenth century argentine writer; old newspaper printing press; handwritten manuscript with quill; Buenos Aires countryside estancia; open old book on desk",
+  "avoid": "modern politician; cartoon; social media; selfie",
+  "hook": "Кто такой Хосе Эрнандес, автор «Мартина Фьерро»?",
+  "points": "Родился 10 ноября 1834 года в Пердьеле, умер в 1886 году в Бельграно; Сельский хозяин, солдат, журналист и политик; Автор «Мартина Фьерро» (1872) и La vuelta (1879)",
+  "cta": "Вся биография на martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/zh/jose-hernandez/": {
+  "visuals": "historical portrait nineteenth century argentine writer; old newspaper printing press; handwritten manuscript with quill; Buenos Aires countryside estancia; open old book on desk",
+  "avoid": "modern politician; cartoon; social media; selfie",
+  "hook": "《马丁·菲耶罗》的作者何塞·埃尔南德斯是谁？",
+  "points": "1834年11月10日生于佩尔迪尔，1886年逝于贝尔格拉诺; 他做过牧场主、军人、记者和政治家; 作品有《马丁·菲耶罗》（1872）和续篇（1879）",
+  "cta": "完整生平请见 martinfierro.org",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/ja/jose-hernandez/": {
+  "visuals": "historical portrait nineteenth century argentine writer; old newspaper printing press; handwritten manuscript with quill; Buenos Aires countryside estancia; open old book on desk",
+  "avoid": "modern politician; cartoon; social media; selfie",
+  "hook": "『マルティン・フィエロ』の作者エルナンデスとは？",
+  "points": "1834年11月10日ペルディエル生まれ、1886年ベルグラーノで没; 牧場主、軍人、ジャーナリスト、政治家だった; 『マルティン・フィエロ』（1872）と続編（1879）を書いた",
+  "cta": "詳しい生涯は martinfierro.org で",
+  "mood": "serious, historical, sepia",
+  "category": "education"
+ },
+ "/de/figuren/": {
+  "visuals": "gaucho singer with guitar at campfire; two gauchos riding together on pampas; old pulpería interior with patrons; woman at rustic rancho door; open old book with verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; modern actors; cartoon",
+  "hook": "Wer ist wer in Martín Fierro?",
+  "points": "Ein flüchtiger Gaucho, ein treuer Freund, zwei Söhne und ein skrupelloser Vormund; Fierro spricht nicht als Hernández selbst: Seine Erzählung verlangt kritisches Lesen; Zu den Figuren gehören Cruz, der alte Vizcacha und Picardía",
+  "cta": "Alle Figuren auf martinfierro.org",
+  "mood": "dramatic, rustic, warm",
+  "category": "people"
+ },
+ "/fr/personnages/": {
+  "visuals": "gaucho singer with guitar at campfire; two gauchos riding together on pampas; old pulpería interior with patrons; woman at rustic rancho door; open old book with verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; modern actors; cartoon",
+  "hook": "Qui est qui dans Martín Fierro ?",
+  "points": "Un gaucho fugitif, un ami loyal, deux fils et un tuteur sans scrupules; Fierro n'est pas Hernández qui parle: son récit demande une lecture critique; Parmi les figures: Cruz, le Vieux Vizcacha et Picardía",
+  "cta": "Tous les personnages sur martinfierro.org",
+  "mood": "dramatic, rustic, warm",
+  "category": "people"
+ },
+ "/pt/personagens/": {
+  "visuals": "gaucho singer with guitar at campfire; two gauchos riding together on pampas; old pulpería interior with patrons; woman at rustic rancho door; open old book with verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; modern actors; cartoon",
+  "hook": "Quem é quem em Martín Fierro?",
+  "points": "Um gaúcho fugitivo, um amigo leal, dois filhos e um tutor irreverente; Fierro não é Hernández falando: o relato pede leitura crítica; Entre as figuras estão Cruz, o Velho Vizcacha e Picardía",
+  "cta": "Todos os personagens em martinfierro.org",
+  "mood": "dramatic, rustic, warm",
+  "category": "people"
+ },
+ "/ru/personazhi/": {
+  "visuals": "gaucho singer with guitar at campfire; two gauchos riding together on pampas; old pulpería interior with patrons; woman at rustic rancho door; open old book with verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; modern actors; cartoon",
+  "hook": "Кто есть кто в «Мартине Фьерро»?",
+  "points": "Беглый гаучо, верный друг, двое сыновей и беззастенчивый опекун; Фьерро — не сам Эрнандес: его рассказ нужно читать критически; Среди персонажей — Крус, старик Вискача и Пикардия",
+  "cta": "Все персонажи на martinfierro.org",
+  "mood": "dramatic, rustic, warm",
+  "category": "people"
+ },
+ "/zh/renwu/": {
+  "visuals": "gaucho singer with guitar at campfire; two gauchos riding together on pampas; old pulpería interior with patrons; woman at rustic rancho door; open old book with verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; modern actors; cartoon",
+  "hook": "《马丁·菲耶罗》里谁是谁？",
+  "points": "一个亡命的高乔人、一位忠实的朋友、两个儿子和一个监护人; 菲耶罗并不是埃尔南德斯本人在说话，需要批判性阅读; 人物还有克鲁斯中士、老比斯卡查和皮卡迪亚",
+  "cta": "全部人物请见 martinfierro.org",
+  "mood": "dramatic, rustic, warm",
+  "category": "people"
+ },
+ "/ja/jinbutsu/": {
+  "visuals": "gaucho singer with guitar at campfire; two gauchos riding together on pampas; old pulpería interior with patrons; woman at rustic rancho door; open old book with verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; modern actors; cartoon",
+  "hook": "『マルティン・フィエロ』の登場人物は？",
+  "points": "お尋ね者のガウチョ、忠実な友、二人の息子、厚かましい後見人; フィエロはエルナンデス本人ではなく、批判的に読む必要がある; クルス軍曹、老ビスカーチャ、ピカルディアも登場する",
+  "cta": "登場人物は martinfierro.org で",
+  "mood": "dramatic, rustic, warm",
+  "category": "people"
+ },
+ "/en/characters/": {
+  "visuals": "gaucho singer with guitar at campfire; two gauchos riding together on pampas; old pulpería interior with patrons; woman at rustic rancho door; open old book with verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; modern actors; cartoon",
+  "hook": "Who is who in Martín Fierro?",
+  "points": "A fugitive gaucho, a loyal friend, two sons and an irreverent guardian; Fierro is not Hernández speaking: his story calls for critical reading; The figures include Sergeant Cruz, Old Vizcacha and Picardía",
+  "cta": "Meet every character at martinfierro.org",
+  "mood": "dramatic, rustic, warm",
+  "category": "people"
+ },
+ "/de/ratschlaege-von-martin-fierro/": {
+  "visuals": "elderly gaucho father talking to sons; open old book of poetry; campfire on pampas at night; two young men on horseback; handwritten verse on old paper",
+  "avoid": "modern family dinner; therapy session; cowboy western; business mentor",
+  "hook": "Welche Ratschläge gab Martín Fierro seinen Söhnen?",
+  "points": "Alle 31 Strophen und 186 Verse von Gesang XXXII; Es sind die meistzitierten Strophen der argentinischen Literatur; Ihr Sinn wächst, wenn man die Fehler des Sprechers bedenkt",
+  "cta": "Den ganzen Gesang lesen auf martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/fr/conseils-de-martin-fierro/": {
+  "visuals": "elderly gaucho father talking to sons; open old book of poetry; campfire on pampas at night; two young men on horseback; handwritten verse on old paper",
+  "avoid": "modern family dinner; therapy session; cowboy western; business mentor",
+  "hook": "Quels conseils Martín Fierro a-t-il donnés à ses fils ?",
+  "points": "Les 31 strophes et 186 vers du chant XXXII; Ce sont les strophes les plus citées de la littérature argentine; Leur sens s'enrichit si l'on se souvient des erreurs de celui qui parle",
+  "cta": "Lisez le chant entier sur martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/pt/conselhos-de-martin-fierro/": {
+  "visuals": "elderly gaucho father talking to sons; open old book of poetry; campfire on pampas at night; two young men on horseback; handwritten verse on old paper",
+  "avoid": "modern family dinner; therapy session; cowboy western; business mentor",
+  "hook": "Que conselhos Martín Fierro deu aos filhos?",
+  "points": "As 31 estrofes e os 186 versos do canto XXXII; São as estrofes mais citadas da literatura argentina; O sentido cresce quando lembramos os erros de quem fala",
+  "cta": "Leia o canto inteiro em martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/ru/sovety-martina-fierro/": {
+  "visuals": "elderly gaucho father talking to sons; open old book of poetry; campfire on pampas at night; two young men on horseback; handwritten verse on old paper",
+  "avoid": "modern family dinner; therapy session; cowboy western; business mentor",
+  "hook": "Какие советы Мартин Фьерро дал сыновьям?",
+  "points": "Все 31 строфа и 186 стихов песни XXXII; Это самые цитируемые строфы аргентинской литературы; Смысл полнее, если помнить об ошибках говорящего",
+  "cta": "Читайте песнь целиком на martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/zh/jiaohui/": {
+  "visuals": "elderly gaucho father talking to sons; open old book of poetry; campfire on pampas at night; two young men on horseback; handwritten verse on old paper",
+  "avoid": "modern family dinner; therapy session; cowboy western; business mentor",
+  "hook": "马丁·菲耶罗给儿子们留下了什么教诲？",
+  "points": "第三十二歌全部31节、186行; 这些诗节是阿根廷文学中被引用最多的; 记住说话人自己犯过的错，意思才完整",
+  "cta": "全歌请见 martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/ja/oshie/": {
+  "visuals": "elderly gaucho father talking to sons; open old book of poetry; campfire on pampas at night; two young men on horseback; handwritten verse on old paper",
+  "avoid": "modern family dinner; therapy session; cowboy western; business mentor",
+  "hook": "マルティン・フィエロは息子たちに何を教えたのか？",
+  "points": "第三十二歌の全31連、186行; アルゼンチン文学でもっとも多く引用される連; 語り手自身の過ちを覚えていてこそ意味は完全になる",
+  "cta": "全文は martinfierro.org で",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/it/che-cose-martin-fierro/": {
+  "visuals": "gaucho ranch at sunset in pampas; nineteenth century frontier fort; gaucho riding horse alone; old book open with candle; gaucho playing guitar by fire",
+  "avoid": "modern soldiers; cowboy western; battlefield; blood",
+  "hook": "Che cos'è Martín Fierro? Il poema del gaucho.",
+  "points": "È un poema di José Hernández in due parti, del 1872 e del 1879; Un uomo canta la perdita della casa, della libertà e del suo posto; Trasforma le durezze della campagna ottocentesca in letteratura",
+  "cta": "Leggi la guida completa su martinfierro.org",
+  "mood": "dramatic, dusty, sepia",
+  "category": "people"
+ },
+ "/it/contesto-storico/": {
+  "visuals": "historical map of Argentina southern frontier; pampas plains with wild horses; nineteenth century rider on horseback; old fort ruins on grassland; vintage map with border lines",
+  "avoid": "cowboys and indians cliche; war paint; feathered headdress; hollywood western; tipi",
+  "hook": "In quale Argentina nasce Martín Fierro?",
+  "points": "Il poema nasce in un paese che costruisce lo Stato e sposta la frontiera; Leva forzata e controllo del lavoro segnano la campagna; Va letto con cautela storica, senza scambiarlo per una cronaca",
+  "cta": "Leggi il contesto su martinfierro.org",
+  "mood": "serious, historical, vast plains",
+  "category": "places"
+ },
+ "/it/il-gaucho/": {
+  "visuals": "gaucho on horseback herding cattle; gaucho lassoing cow in pampas; gaucho playing guitar at sunset; gaucho drinking mate by campfire; leather saddle and tack close up",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; mexican charro; sombrero",
+  "hook": "Chi era davvero il gaucho? Più di un simbolo.",
+  "points": "Uomini a cavallo che lavoravano con il bestiame nel Río de la Plata; La loro vita fu segnata da lavoro duro, leggi mutevoli e poca terra; Da lavoratore divenne simbolo letterario e nazionale",
+  "cta": "Leggi la guida completa su martinfierro.org",
+  "mood": "rustic, warm, open plains",
+  "category": "people"
+ },
+ "/it/le-due-parti/": {
+  "visuals": "gaucho ranch at sunset in pampas; nineteenth century frontier fort; gaucho riding horse alone; old book open with candle; gaucho playing guitar by fire",
+  "avoid": "modern soldiers; cowboy western; battlefield; blood",
+  "hook": "Di che parla Martín Fierro? Le due parti.",
+  "points": "Prima parte, 1872: la distruzione della vita di un gaucho; Seconda parte, 1879: come vivere dopo la perdita; La guida non confonde il narratore con l'autore",
+  "cta": "Leggi il riassunto su martinfierro.org",
+  "mood": "dramatic, dusty, sepia",
+  "category": "people"
+ },
+ "/it/biblioteca/traduzione-testena/": {
+  "visuals": "old Italian translation book open; vintage Buenos Aires street 1919; fountain pen on manuscript; antique printing press; stack of old books",
+  "avoid": "ebook reader; modern library; bookstore sale",
+  "hook": "Qual è la prima traduzione completa del Martín Fierro?",
+  "points": "Folco Testena la pubblicò a Buenos Aires nel 1919, in italiano e in versi; È la prima versione completa in un'altra lingua; È il testo che si legge nel lettore di questa edizione",
+  "cta": "Scopri la scheda su martinfierro.org",
+  "mood": "quiet, scholarly, sepia",
+  "category": "education"
+ },
+ "/it/rivista/giorno-della-tradizione/": {
+  "visuals": "gaucho parade on horseback celebration; folk dancers in traditional gaucho clothing; Argentine flag with gauchos; open poetry book with mate; children at school folk festival",
+  "avoid": "halloween; carnival; mexican festival; cowboy rodeo; sombrero",
+  "hook": "Perché l'Argentina celebra il 10 novembre?",
+  "points": "La data ricorda la nascita di José Hernández; Nel 1939 una festa provinciale diventa legge; Nel 1975 arriva il riconoscimento nazionale",
+  "cta": "Leggi l'articolo su martinfierro.org",
+  "mood": "festive, proud, folk",
+  "category": "people"
+ },
+ "/it/rivista/payada/": {
+  "visuals": "gaucho playing guitar singing outdoors; guitar strings close up; two singers facing each other; old pulpería interior with guitar; open book of poetry on table",
+  "avoid": "rap battle; pop concert; microphone studio; flamenco dancers; mariachi",
+  "hook": "Che cos'è la payada, la sfida cantata dei gaucho?",
+  "points": "Nella payada i cantori usano verso e melodia per raccontare e sfidarsi; La sfida con il Moreno è l'episodio più celebre; È una porta d'ingresso al mondo poetico di Hernández",
+  "cta": "Leggi l'articolo su martinfierro.org",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/it/rivista/pulperie/": {
+  "visuals": "old rural general store in pampas; gaucho drinking at wooden counter; gaucho guitar player in tavern; whitewashed colonial building Argentina; old wooden bridge in countryside",
+  "avoid": "modern supermarket; online shopping; saloon cowboy; bar nightlife; knife fight",
+  "hook": "La pulpería era solo un negozio? No.",
+  "points": "Riuniva vicini, lavoratori itineranti e viaggiatori per notizie, storie e musica; La Blanqueada è una pulpería entrata nel patrimonio; Mostra come si viveva in un paesaggio di grandi distanze",
+  "cta": "Leggi l'articolo su martinfierro.org",
+  "mood": "warm, rustic, folk guitar",
+  "category": "places"
+ },
+ "/en/argentina-national-poem/": {
+  "visuals": "open old book of poetry; Argentine flag waving; gaucho silhouette at sunset; library shelves old books; Buenos Aires monument statue",
+  "avoid": "politician; election; soccer; protest",
+  "hook": "Is Martín Fierro really Argentina's national poem?",
+  "points": "It is widely regarded as a defining work of Argentine literature; National poem is a status built by reading and debate, not an official title; Leopoldo Lugones and 1913 shaped the epic interpretation",
+  "cta": "Read the full guide at martinfierro.org",
+  "mood": "proud, literary, warm",
+  "category": "education"
+ },
+ "/en/gaucho-pants-origin/": {
+  "visuals": "gaucho wearing bombachas on horseback; bombachas de campo trousers close up; chiripá garment gaucho; old gaucho photograph traditional dress; leather belt and boots",
+  "avoid": "ottoman soldiers; harem pants; yoga pants; cowboy jeans; fashion runway",
+  "hook": "Where do gaucho bombachas really come from?",
+  "points": "Bombachas de campo are the loose trousers linked to gauchos; Bombachas and the chiripá are different garments; The often-repeated Ottoman origin needs dated evidence",
+  "cta": "Read the full guide at martinfierro.org",
+  "mood": "rustic, textured, warm",
+  "category": "fashion"
+ },
+ "/en/martin-fierro-english-translation/": {
+  "visuals": "open books translation side by side; stack of books in two languages; hands turning old book pages; library shelf poetry; dictionary and pen on desk",
+  "avoid": "ebook reader; online shopping; bookstore sale; audiobook",
+  "hook": "Is there an English translation of Martín Fierro?",
+  "points": "It does exist in English, and choosing a translation matters; Regional terms and politics cannot all cross languages unchanged; The poem has two publication dates, 1872 and 1879",
+  "cta": "Read the full guide at martinfierro.org",
+  "mood": "quiet, scholarly, warm",
+  "category": "education"
+ },
+ "/en/library/argentine-literature/": {
+  "visuals": "open old book of poetry; stack of old leather books; hand turning book pages; library shelf poetry; fountain pen and notebook on desk",
+  "avoid": "ebook reader; online shopping; bookstore sale; audiobook",
+  "hook": "How did gauchesque poetry lead to Martín Fierro?",
+  "points": "Gauchesque writing shows how the nineteenth century imagined the countryside; Bartolomé Hidalgo and Hilario Ascasubi came before Hernández; Estanislao del Campo and Hernández shaped the tradition",
+  "cta": "Read the full guide at martinfierro.org",
+  "mood": "literary, warm, sepia",
+  "category": "education"
+ },
+ "/en/library/brothers-stay-united/": {
+  "visuals": "elderly gaucho father talking to sons; open old book of poetry; campfire on pampas at night; two young men on horseback; handwritten verse on old paper",
+  "avoid": "modern family dinner; therapy session; cowboy western; business mentor",
+  "hook": "What does Brothers, stay united really mean?",
+  "points": "It is one of the most remembered lines of Martín Fierro; It is an appeal spoken after painful family separation; It comes from Canto XXXII, published in 1879",
+  "cta": "Read the verses at martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/en/library/father-as-a-friend/": {
+  "visuals": "elderly gaucho father talking to sons; open old book of poetry; campfire on pampas at night; two young men on horseback; handwritten verse on old paper",
+  "avoid": "modern family dinner; therapy session; cowboy western; business mentor",
+  "hook": "Is a father who gives advice more than a father?",
+  "points": "Fierro's first words join the roles of father and friend; The next lines turn to danger, uncertainty and hard lessons; The result is tender without being sentimental",
+  "cta": "Read the verses at martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/en/library/gaucho-glossary/": {
+  "visuals": "gaucho on horseback in pampas; yerba mate gourd with bombilla; old dictionary open page; gaucho guitar close up; pampas landscape wide",
+  "avoid": "chess checkmate; cowboy western; rodeo bull; texas ranch",
+  "hook": "16 gaucho words that English cannot fully translate",
+  "points": "Explains 16 key rural and literary Spanish terms; Terms include gaucho, pampas, pulpería, payada and mate; Many words carry a history no single English equivalent reproduces",
+  "cta": "Read the full guide at martinfierro.org",
+  "mood": "rustic, warm, curious",
+  "category": "education"
+ },
+ "/en/library/learning-from-mistakes/": {
+  "visuals": "elderly gaucho father talking to sons; open old book of poetry; campfire on pampas at night; two young men on horseback; handwritten verse on old paper",
+  "avoid": "modern family dinner; therapy session; cowboy western; business mentor",
+  "hook": "Can advice from a flawed father still teach us?",
+  "points": "Fierro says his only school was an unfortunate life; His reflections on knowledge, anger and prudence stand out; Readers know he has not always followed his own standards",
+  "cta": "Read the verses at martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/en/library/old-vizcacha-vs-martin-fierro/": {
+  "visuals": "elderly gaucho father talking to sons; open old book of poetry; campfire on pampas at night; two young men on horseback; handwritten verse on old paper",
+  "avoid": "modern family dinner; therapy session; cowboy western; business mentor",
+  "hook": "Old Vizcacha or Martín Fierro: whose advice is better?",
+  "points": "Both speak in rural sayings and claim the authority of experience; The guide compares them on survival, friendship, prudence and violence; Each voice recommends a different kind of life",
+  "cta": "Read the full guide at martinfierro.org",
+  "mood": "warm, rustic, thoughtful",
+  "category": "people"
+ },
+ "/biblioteca/vizcacha-y-fierro-consejos/": {
+  "visuals": "elderly gaucho father talking to sons; open old book of poetry; campfire on pampas at night; two young men on horseback; handwritten verse on old paper",
+  "avoid": "modern family dinner; therapy session; cowboy western; business mentor",
+  "hook": "Vizcacha y Fierro: dos maneras de aprender de la vida",
+  "points": "Los dos hablan con refranes rurales y reclaman la autoridad de la experiencia; Se comparan en supervivencia, amistad, prudencia y violencia; Cada voz recomienda un tipo de vida distinto",
+  "cta": "Leé la comparación completa en martinfierro.org",
+  "mood": "warm, rustic, thoughtful",
+  "category": "people"
+ },
+ "/en/library/themes-and-analysis/": {
+  "visuals": "gaucho ranch at sunset in pampas; nineteenth century frontier fort; gaucho riding horse alone; old book open with candle; gaucho playing guitar by fire",
+  "avoid": "modern soldiers; cowboy western; battlefield; blood",
+  "hook": "Is Martín Fierro a hero, or an unreliable guide?",
+  "points": "It reads as a story of loss and a critique of rural injustice; Its singer is not always a reliable moral guide; The two parts should be read together",
+  "cta": "Read the full guide at martinfierro.org",
+  "mood": "dramatic, dusty, sepia",
+  "category": "people"
+ },
+ "/temas/amistad-y-lealtad/": {
+  "visuals": "two gauchos riding together at sunset; gaucho and companion at campfire; handshake of two men outdoors; pampas landscape wide; open old book with verses",
+  "avoid": "modern friends selfie; business handshake; cowboy western; cartoon",
+  "hook": "¿Qué prueba la amistad entre Fierro y Cruz?",
+  "points": "La amistad de Fierro y Cruz es uno de los vínculos más recordados; No nace en calma: Cruz decide intervenir en una pelea desigual; Se prueba en decisiones, no en frases abstractas",
+  "cta": "Leé la guía temática en martinfierro.org",
+  "mood": "warm, loyal, rustic",
+  "category": "people"
+ },
+ "/temas/consejos-y-sabiduria/": {
+  "visuals": "elderly gaucho father talking to sons; open old book of poetry; campfire on pampas at night; two young men on horseback; handwritten verse on old paper",
+  "avoid": "modern family dinner; therapy session; cowboy western; business mentor",
+  "hook": "¿Son los consejos de Fierro una verdad infalible?",
+  "points": "Los consejos ocupan el canto XXXII de La vuelta; Expresan reglas de conducta nacidas de lo vivido; Son un legado de experiencia, no una verdad infalible",
+  "cta": "Leé la guía temática en martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/temas/familia-y-regreso/": {
+  "visuals": "gaucho family at rustic rancho; father and sons reunited outdoors; empty rancho ruins on pampas; woman and children at rancho door; open old book with verses",
+  "avoid": "modern family photo; wedding; cowboy western; cartoon",
+  "hook": "¿Reencontrarse es recuperar el pasado?",
+  "points": "La separación inicial desarma la vida doméstica de Fierro; Los relatos posteriores dan voz a los hijos; Reencontrarse no significa recuperar el pasado",
+  "cta": "Leé la guía temática en martinfierro.org",
+  "mood": "nostalgic, quiet, warm",
+  "category": "people"
+ },
+ "/temas/frontera/": {
+  "visuals": "nineteenth century frontier fort in pampas; wattle and daub hut close up; old wooden palisade fort; soldiers on horseback in grassland; lone rancho on pampas plain",
+  "avoid": "modern military; castle; war battle; weapons; blood",
+  "hook": "¿Cómo era de verdad la frontera de Fierro?",
+  "points": "Fierro es enviado al servicio militar y relata abusos y precariedad; Es una experiencia central de La ida; La frontera real incluye reclutamiento, fortines y territorios indígenas",
+  "cta": "Leé la guía temática en martinfierro.org",
+  "mood": "dusty, austere, historical",
+  "category": "places"
+ },
+ "/temas/justicia-y-autoridad/": {
+  "visuals": "old courthouse door nineteenth century; gaucho in custody of soldiers; scales of justice antique; rural police on horseback; old law book open",
+  "avoid": "modern courtroom; lawyer; police car; gavel",
+  "hook": "¿Qué pasa cuando quien debe proteger, persigue?",
+  "points": "El poema pregunta qué ocurre cuando la autoridad persigue o abandona; La crítica a los abusos convive con la violencia del propio Fierro; La ley tiene contradicciones: coerción, violencia y responsabilidad",
+  "cta": "Leé la guía temática en martinfierro.org",
+  "mood": "serious, tense, historical",
+  "category": "people"
+ },
+ "/temas/vida-gaucha/": {
+  "visuals": "gaucho on horseback herding cattle; gaucho lassoing cow in pampas; gaucho playing guitar at sunset; gaucho drinking mate by campfire; leather saddle and tack close up",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; mexican charro; sombrero",
+  "hook": "¿Es la vida gaucha de Fierro un retrato neutral?",
+  "points": "Aparece como trabajo, vínculos familiares y saberes de la campaña; El recuerdo de Fierro no retrata neutralmente a todos los habitantes; Incluye trabajo, frontera y encuentro con los pueblos indígenas",
+  "cta": "Leé la guía temática en martinfierro.org",
+  "mood": "rustic, warm, open plains",
+  "category": "people"
+ },
+ "/en/themes/advice-and-wisdom/": {
+  "visuals": "elderly gaucho father talking to sons; open old book of poetry; campfire on pampas at night; two young men on horseback; handwritten verse on old paper",
+  "avoid": "modern family dinner; therapy session; cowboy western; business mentor",
+  "hook": "Is Fierro's last counsel a moral certificate?",
+  "points": "Fierro's last counsel gains meaning from earlier suffering and mistakes; The wisdom of Canto 32 is not a simple certificate of moral authority; Each page offers a primary-text passage and a discussion question",
+  "cta": "Read the theme guide at martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/en/themes/family-and-return/": {
+  "visuals": "gaucho family at rustic rancho; father and sons reunited outdoors; empty rancho ruins on pampas; woman and children at rancho door; open old book with verses",
+  "avoid": "modern family photo; wedding; cowboy western; cartoon",
+  "hook": "Does a reunion undo the lost years?",
+  "points": "Fierro's household story expands into his sons' independent voices; The reunion does not restore the family as it was; Each page offers a primary-text passage and a discussion question",
+  "cta": "Read the theme guide at martinfierro.org",
+  "mood": "nostalgic, quiet, warm",
+  "category": "people"
+ },
+ "/en/themes/friendship-and-loyalty/": {
+  "visuals": "two gauchos riding together at sunset; gaucho and companion at campfire; handshake of two men outdoors; pampas landscape wide; open old book with verses",
+  "avoid": "modern friends selfie; business handshake; cowboy western; cartoon",
+  "hook": "What makes Cruz's choice reshape two destinies?",
+  "points": "Cruz's intervention reshapes both men's destinies; Solidarity appears in action rather than abstract maxims; Each page offers a primary-text passage and a discussion question",
+  "cta": "Read the theme guide at martinfierro.org",
+  "mood": "warm, loyal, rustic",
+  "category": "people"
+ },
+ "/en/themes/gaucho-life/": {
+  "visuals": "gaucho on horseback herding cattle; gaucho lassoing cow in pampas; gaucho playing guitar at sunset; gaucho drinking mate by campfire; leather saddle and tack close up",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; mexican charro; sombrero",
+  "hook": "Was gaucho life work, home or memory?",
+  "points": "The remembered countryside is a working world and a home transformed by loss; The horse, livestock and rural work supply the language of Fierro's identity; Each page offers a primary-text passage and a discussion question",
+  "cta": "Read the theme guide at martinfierro.org",
+  "mood": "rustic, warm, open plains",
+  "category": "people"
+ },
+ "/en/themes/justice-and-authority/": {
+  "visuals": "old courthouse door nineteenth century; gaucho in custody of soldiers; scales of justice antique; rural police on horseback; old law book open",
+  "avoid": "modern courtroom; lawyer; police car; gavel",
+  "hook": "What is justice when institutions cause harm?",
+  "points": "The poem asks what justice means when institutions become instruments of harm; Fierro protests persecution while the narrative recounts his own violence; Each page offers a primary-text passage and a discussion question",
+  "cta": "Read the theme guide at martinfierro.org",
+  "mood": "serious, tense, historical",
+  "category": "people"
+ },
+ "/en/themes/the-frontier/": {
+  "visuals": "nineteenth century frontier fort in pampas; wattle and daub hut close up; old wooden palisade fort; soldiers on horseback in grassland; lone rancho on pampas plain",
+  "avoid": "modern military; castle; war battle; weapons; blood",
+  "hook": "Was the frontier a place of heroism or loss?",
+  "points": "Recruitment makes the frontier a place of dispossession, not easy heroism; Fierro's account challenges coercive recruitment and neglect; Each page offers a primary-text passage and a discussion question",
+  "cta": "Read the theme guide at martinfierro.org",
+  "mood": "dusty, austere, historical",
+  "category": "places"
+ },
+ "/exegesis/": {
+  "visuals": "open old book of poetry; stack of old leather books; hand turning book pages; library shelf poetry; fountain pen and notebook on desk",
+  "avoid": "ebook reader; online shopping; bookstore sale; audiobook",
+  "hook": "¿El autor es el narrador de Martín Fierro?",
+  "points": "El autor no es el narrador: son voces distintas; Se leen de cerca catorce estrofas de las dos partes; Pregunta clave: ¿denuncia social o construcción de un héroe?",
+  "cta": "Leé el estudio completo en martinfierro.org",
+  "mood": "literary, serious, sepia",
+  "category": "education"
+ },
+ "/exegesis/la-vuelta/": {
+  "visuals": "open old book of poetry; stack of old leather books; hand turning book pages; library shelf poetry; fountain pen and notebook on desk",
+  "avoid": "ebook reader; online shopping; bookstore sale; audiobook",
+  "hook": "¿Qué pasa en los 33 cantos de La vuelta?",
+  "points": "Recorre canto por canto el regreso, los hijos y Picardía; Incluye el contrapunto con el Moreno y los consejos finales; El final no cancela las contradicciones del principio",
+  "cta": "Leé la exégesis completa en martinfierro.org",
+  "mood": "literary, serious, sepia",
+  "category": "education"
+ },
+ "/en/exegesis/": {
+  "visuals": "open old book of poetry; stack of old leather books; hand turning book pages; library shelf poetry; fountain pen and notebook on desk",
+  "avoid": "ebook reader; online shopping; bookstore sale; audiobook",
+  "hook": "Who speaks in Martín Fierro: author or narrator?",
+  "points": "The author is not the narrator; Its speakers remember, defend themselves and contradict one another; Selected passages show both the words and the reading",
+  "cta": "Read the full study at martinfierro.org",
+  "mood": "literary, serious, sepia",
+  "category": "education"
+ },
+ "/en/exegesis/la-vuelta/": {
+  "visuals": "open old book of poetry; stack of old leather books; hand turning book pages; library shelf poetry; fountain pen and notebook on desk",
+  "avoid": "ebook reader; online shopping; bookstore sale; audiobook",
+  "hook": "What do the 33 cantos of La vuelta mean?",
+  "points": "It offers 33 critical readings of the poem's second part; Themes include exile, the sons, Picardía and the Moreno; Every quotation comes from the site's original Spanish corpus",
+  "cta": "Read the full study at martinfierro.org",
+  "mood": "literary, serious, sepia",
+  "category": "education"
+ },
+ "/archivo/": {
+  "visuals": "old handwritten letter nineteenth century; antique manuscript with ink; first edition book cover vintage; old library archive shelves; magnifying glass over old document",
+  "avoid": "modern office; scanner; laptop; cartoon",
+  "hook": "¿Cómo eran los manuscritos y primeras ediciones de Martín Fierro?",
+  "points": "Antes de ser clásico, fue letra manuscrita, folleto y libro; Reúne imágenes de documentos auténticos con fechas e instituciones custodias; Incluye una carta de Hernández a José Victorica",
+  "cta": "Visitá el archivo en martinfierro.org",
+  "mood": "quiet, scholarly, sepia",
+  "category": "education"
+ },
+ "/en/archive/": {
+  "visuals": "old handwritten letter nineteenth century; antique manuscript with ink; first edition book cover vintage; old library archive shelves; magnifying glass over old document",
+  "avoid": "modern office; scanner; laptop; cartoon",
+  "hook": "What do Martín Fierro's original documents show?",
+  "points": "Authentic sources are shown with clear provenance; The archive separates an original document from its reproduction; It covers letters, notebooks and early editions",
+  "cta": "Visit the archive at martinfierro.org",
+  "mood": "quiet, scholarly, sepia",
+  "category": "education"
  }
 }
