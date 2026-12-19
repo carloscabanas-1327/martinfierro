@@ -1987,5 +1987,833 @@
   "cta": "読み始めるなら martinfierro.org",
   "mood": "rustic, warm, open plains",
   "category": "people"
+ },
+ "/en/students/canto-1/": {
+  "visuals": "gaucho playing guitar at campfire; vihuela guitar close up; gaucho singer under starry sky; lone bird on pampas branch; old open book of verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 1 of the first part?",
+  "points": "Fierro opens by presenting himself as a singer who endures suffering through song; He calls on heavenly help and shows his skill; He asks us to listen to a gaucho others consider an outlaw",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/it/lettore/andata/1/": {
+  "visuals": "gaucho playing guitar at campfire; vihuela guitar close up; gaucho singer under starry sky; lone bird on pampas branch; old open book of verses",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 1 nella traduzione di Testena",
+  "points": "Fierro si presenta come cantore che sopporta le pene con il canto; Invoca l'aiuto del cielo e mostra la sua abilità; Chiede di ascoltare un gaucho che molti considerano un fuorilegge",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/en/students/canto-2/": {
+  "visuals": "gaucho family at rustic rancho; mate and kettle at sunrise; horses grazing on pampas; gaucho work cattle at dawn; village festival with guitar",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 2 of the first part?",
+  "points": "He remembers happy rural life: work, family, horses and festivals; Mate at dawn is part of that lost paradise; Memory idealizes it and signals that the misfortunes are only beginning",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "nostalgic, warm, golden light",
+  "category": "people"
+ },
+ "/it/lettore/andata/2/": {
+  "visuals": "gaucho family at rustic rancho; mate and kettle at sunrise; horses grazing on pampas; gaucho work cattle at dawn; village festival with guitar",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 2 nella traduzione di Testena",
+  "points": "Ricorda la vita felice in campagna: lavoro, famiglia, cavalli e feste; Il mate all'alba fa parte di quel paradiso perduto; La memoria lo idealizza e annuncia che le sventure sono appena cominciate",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "nostalgic, warm, golden light",
+  "category": "people"
+ },
+ "/en/students/canto-3/": {
+  "visuals": "gaucho family saying goodbye at rancho; soldiers escorting gaucho on horseback; nineteenth century frontier fort; pampas plain at dusk; village justice of the peace office",
+  "avoid": "modern military; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 3 of the first part?",
+  "points": "The justice of the peace sends him by force to the frontier; The abuses of military service begin there; The clashes with Indigenous people are seen through his hostile gaze",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "tense, dusty, historical",
+  "category": "people"
+ },
+ "/it/lettore/andata/3/": {
+  "visuals": "gaucho family saying goodbye at rancho; soldiers escorting gaucho on horseback; nineteenth century frontier fort; pampas plain at dusk; village justice of the peace office",
+  "avoid": "modern military; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 3 nella traduzione di Testena",
+  "points": "Il giudice di pace lo manda con la forza alla frontiera; Lì iniziano gli abusi del servizio militare; Gli scontri con gli indigeni sono visti con il suo sguardo ostile",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "tense, dusty, historical",
+  "category": "people"
+ },
+ "/en/students/canto-4/": {
+  "visuals": "ragged soldiers at frontier fort; old general store counter goods; empty pockets worn clothes; nineteenth century frontier outpost; soldiers waiting in line",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 4 of the first part?",
+  "points": "The soldiers go unpaid and wear rags; A storekeeper friendly with the commander trades them goods for debts; When pay arrives, Fierro is told he is not on the list",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/it/lettore/andata/4/": {
+  "visuals": "ragged soldiers at frontier fort; old general store counter goods; empty pockets worn clothes; nineteenth century frontier outpost; soldiers waiting in line",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 4 nella traduzione di Testena",
+  "points": "I soldati non ricevono la paga e vestono di stracci; Un pulpero amico del comandante scambia vizi con vestiti; Quando arriva la paga, Fierro non è nella lista",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/en/students/canto-5/": {
+  "visuals": "soldiers working on cattle ranch; night sentry at fort; stakes and rawhide ropes closeup; gaucho resting after hard labor; frontier outpost at night",
+  "avoid": "blood; weapons; torture; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "What happens in Canto 5 of the first part?",
+  "points": "Officers use the soldiers as laborers on their own ranches; A drunken foreign sentry shoots at him and Fierro is staked out; The canto ends with mockery of foreign recruits",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "bleak, dark, austere",
+  "category": "people"
+ },
+ "/it/lettore/andata/5/": {
+  "visuals": "soldiers working on cattle ranch; night sentry at fort; stakes and rawhide ropes closeup; gaucho resting after hard labor; frontier outpost at night",
+  "avoid": "blood; weapons; torture; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Leggi il canto 5 nella traduzione di Testena",
+  "points": "I capi usano i soldati come braccianti nelle proprie tenute; Una notte una sentinella straniera ubriaca gli spara e Fierro viene punito; Il canto si chiude con scherni contro le reclute straniere",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "bleak, dark, austere",
+  "category": "people"
+ },
+ "/en/students/canto-6/": {
+  "visuals": "gaucho deserting on horseback at night; abandoned ruined rancho in pampas; empty rancho door at dusk; lonely gaucho looking at ruins; overgrown pampas grass field",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 6 of the first part?",
+  "points": "He deserts during a night of gambling and drinking by the officers; Three years later he finds his home in ruins; Cattle sold, sons hired out and his wife gone, perhaps from hunger",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "lonely, melancholy, dusk",
+  "category": "places"
+ },
+ "/it/lettore/andata/6/": {
+  "visuals": "gaucho deserting on horseback at night; abandoned ruined rancho in pampas; empty rancho door at dusk; lonely gaucho looking at ruins; overgrown pampas grass field",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 6 nella traduzione di Testena",
+  "points": "Approfitta di una notte di gioco e bevute dei capi per disertare; Tre anni dopo trova la casa ridotta in rovina; Bestiame venduto, figli a servizio e la moglie partita, forse per fame",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "lonely, melancholy, dusk",
+  "category": "places"
+ },
+ "/en/students/canto-7/": {
+  "visuals": "rural dance with guitar music; gaucho dancers in dusty hall; old pulpería at night; lone gaucho riding away; gaucho guitar and lantern",
+  "avoid": "knife fight; blood; weapons; violence; cowboy hat western; rodeo bull",
+  "hook": "What happens in Canto 7 of the first part?",
+  "points": "Drunk at a dance, he provokes a Black woman and her companion; They fight with knives and Fierro kills him; The canto makes us read Fierro as perpetrator as well as victim",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "tense, somber, night",
+  "category": "people"
+ },
+ "/it/lettore/andata/7/": {
+  "visuals": "rural dance with guitar music; gaucho dancers in dusty hall; old pulpería at night; lone gaucho riding away; gaucho guitar and lantern",
+  "avoid": "knife fight; blood; weapons; violence; cowboy hat western; rodeo bull",
+  "hook": "Leggi il canto 7 nella traduzione di Testena",
+  "points": "A un ballo, ubriaco, provoca con versi razzisti una donna e il suo compagno; Combattono con il coltello e Fierro lo uccide; Il canto obbliga a leggere Fierro anche come autore di violenza",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "tense, somber, night",
+  "category": "people"
+ },
+ "/en/students/canto-8/": {
+  "visuals": "old pulpería interior with patrons; gaucho riding alone at dawn; rural law officer on horseback; gaucho at wooden counter; empty pampas road",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "What happens in Canto 8 of the first part?",
+  "points": "In a pulpería he meets a quarrelsome gaucho protected by the commander; He kills him in a duel and flees; His complaint: the gaucho is hunted and has no protection",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "tense, dusty, somber",
+  "category": "people"
+ },
+ "/it/lettore/andata/8/": {
+  "visuals": "old pulpería interior with patrons; gaucho riding alone at dawn; rural law officer on horseback; gaucho at wooden counter; empty pampas road",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Leggi il canto 8 nella traduzione di Testena",
+  "points": "In una pulpería incontra un gaucho attaccabrighe protetto dal comandante; Lo uccide in duello e fugge; La sua protesta: il gaucho è perseguitato e senza protezione",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "tense, dusty, somber",
+  "category": "people"
+ },
+ "/en/students/canto-9/": {
+  "visuals": "gaucho sleeping in open field; two gauchos riding together; campfire under stars on pampas; rural police patrol on horseback; saddle used as pillow",
+  "avoid": "blood; weapons; gunfight; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "What happens in Canto 9 of the first part?",
+  "points": "A police patrol surrounds him as he sleeps in the open; He fights alone until Sergeant Cruz takes his side; Cruz refuses to let a brave man be killed this way",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "tense, loyal, night",
+  "category": "people"
+ },
+ "/it/lettore/andata/9/": {
+  "visuals": "gaucho sleeping in open field; two gauchos riding together; campfire under stars on pampas; rural police patrol on horseback; saddle used as pillow",
+  "avoid": "blood; weapons; gunfight; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Leggi il canto 9 nella traduzione di Testena",
+  "points": "Da fuorilegge dorme all'aperto e una pattuglia di polizia lo circonda; Combatte da solo contro tutti finché il sergente Cruz si schiera con lui; Cruz non accetta che si uccida così un uomo coraggioso",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "tense, loyal, night",
+  "category": "people"
+ },
+ "/en/students/canto-10/": {
+  "visuals": "two gauchos talking by campfire; gaucho remembering with guitar; woman at rustic rancho door; old rural village houses; lone rider on pampas",
+  "avoid": "blood; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 10 of the first part?",
+  "points": "The voice changes: Cruz tells his own story; He recalls the woman he loved and the commander who abused his post; He ends up killing a man and begins life as a fugitive",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "reflective, somber, firelight",
+  "category": "people"
+ },
+ "/it/lettore/andata/10/": {
+  "visuals": "two gauchos talking by campfire; gaucho remembering with guitar; woman at rustic rancho door; old rural village houses; lone rider on pampas",
+  "avoid": "blood; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 10 nella traduzione di Testena",
+  "points": "Cambia la voce: Cruz racconta la sua storia; Ricorda la donna che amava e il comandante che abusava del suo ruolo; Finisce per uccidere un uomo e inizia la vita da ricercato",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "reflective, somber, firelight",
+  "category": "people"
+ },
+ "/en/students/canto-11/": {
+  "visuals": "gaucho guitar player at rural dance; guitar strings close up; dark rural dance hall; gaucho riding into the night; pampas road under moon",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "What happens in Canto 11 of the first part?",
+  "points": "At a party, a guitarist sings verses Cruz takes as an insult; Cruz cuts the strings, puts out the light and wounds him gravely; He flees to the countryside and reflects bitterly on the authorities",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "tense, dark, moonlit",
+  "category": "music"
+ },
+ "/it/lettore/andata/11/": {
+  "visuals": "gaucho guitar player at rural dance; guitar strings close up; dark rural dance hall; gaucho riding into the night; pampas road under moon",
+  "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Leggi il canto 11 nella traduzione di Testena",
+  "points": "A una festa un chitarrista canta strofe che Cruz prende come offesa; Cruz taglia le corde, spegne la luce e lo ferisce gravemente; Fugge in campagna e riflette con amarezza sulle autorità",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "tense, dark, moonlit",
+  "category": "music"
+ },
+ "/en/students/canto-12/": {
+  "visuals": "rural village main square nineteenth century; two gauchos in conversation; railway tracks in pampas; telegraph poles on grassland; old rural courthouse",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 12 of the first part?",
+  "points": "A friend reconciles him with the judge, who makes him police sergeant; Cruz says he never liked the post and quit it; He criticizes colony and railway projects while the gaucho suffers",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "reflective, wry, historical",
+  "category": "people"
+ },
+ "/it/lettore/andata/12/": {
+  "visuals": "rural village main square nineteenth century; two gauchos in conversation; railway tracks in pampas; telegraph poles on grassland; old rural courthouse",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 12 nella traduzione di Testena",
+  "points": "Un amico lo riconcilia con il giudice, che lo nomina sergente; Cruz dice che l'incarico non gli piacque mai e lo lasciò; Critica i progetti di colonie e ferrovie mentre il gaucho soffre",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "reflective, wry, historical",
+  "category": "people"
+ },
+ "/en/students/canto-13/": {
+  "visuals": "gaucho breaking guitar on ground; two riders herding horses at sunset; riders crossing pampas toward horizon; vast desert plain at dusk; frontier fort ruins on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 13 of the first part?",
+  "points": "Fierro proposes to Cruz crossing the frontier to seek refuge among the Indigenous; He breaks the guitar and they herd horses into the desert; The ending stays open until 1879",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "epic, melancholy, horizon",
+  "category": "places"
+ },
+ "/it/lettore/andata/13/": {
+  "visuals": "gaucho breaking guitar on ground; two riders herding horses at sunset; riders crossing pampas toward horizon; vast desert plain at dusk; frontier fort ruins on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 13 nella traduzione di Testena",
+  "points": "Fierro propone a Cruz di attraversare la frontiera e cercare rifugio tra gli indigeni; Spezza la chitarra e i due portano una mandria nel deserto; Il finale resta aperto fino al 1879",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "epic, melancholy, horizon",
+  "category": "places"
+ },
+ "/en/students/vuelta-canto-1/": {
+  "visuals": "gaucho singer with guitar returning; old man with guitar outdoors; open book of poetry on table; gaucho at campfire singing; pampas landscape at sunrise",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 1 of La vuelta?",
+  "points": "He asks for silence because the story was left unfinished; He sings again, though he had broken his guitar; He says gaucho song deserves as much attention as learned poets",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/it/lettore/ritorno/1/": {
+  "visuals": "gaucho singer with guitar returning; old man with guitar outdoors; open book of poetry on table; gaucho at campfire singing; pampas landscape at sunrise",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 1 nella traduzione di Testena",
+  "points": "Chiede silenzio perché la storia è rimasta incompiuta; Torna a cantare, benché avesse spezzato la chitarra; Dice che il canto gaucho merita l'attenzione dei poeti colti",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "warm, musical, rustic",
+  "category": "music"
+ },
+ "/en/students/vuelta-canto-2/": {
+  "visuals": "two riders approaching tent camp; leather tents on grassland; horses herd on open plain; wide pampas under cloudy sky; old map of southern frontier",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "What happens in Canto 2 of La vuelta?",
+  "points": "Fierro and Cruz reach the toldos while a raid is being debated; They are taken for spies and their horses are taken; An interpreter says a chief let them live to trade them for captives",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "tense, wary, vast plains",
+  "category": "places"
+ },
+ "/it/lettore/ritorno/2/": {
+  "visuals": "two riders approaching tent camp; leather tents on grassland; horses herd on open plain; wide pampas under cloudy sky; old map of southern frontier",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "Leggi il canto 2 nella traduzione di Testena",
+  "points": "Fierro e Cruz arrivano alle tolderías mentre si discute un'incursione; Li scambiano per spie e prendono loro i cavalli; Un interprete spiega che un cacico li ha lasciati vivere per scambiarli con prigionieri",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "tense, wary, vast plains",
+  "category": "places"
+ },
+ "/en/students/vuelta-canto-3/": {
+  "visuals": "two men sharing leather hut; open grassland with horses; hide tent on plains; riders on horseback at distance; lonely camp at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "What happens in Canto 3 of La vuelta?",
+  "points": "They are kept apart and watched for nearly two years; Then the chief lets them live together in a hide tent; The captivity is told through Fierro's prejudices about Indigenous people",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "lonely, quiet, vast plains",
+  "category": "places"
+ },
+ "/it/lettore/ritorno/3/": {
+  "visuals": "two men sharing leather hut; open grassland with horses; hide tent on plains; riders on horseback at distance; lonely camp at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "Leggi il canto 3 nella traduzione di Testena",
+  "points": "Li tengono separati e sorvegliati per quasi due anni; Poi il cacico li lascia vivere insieme in una tenda di cuoio; La prigionia è raccontata con i pregiudizi di Fierro verso gli indigeni",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "lonely, quiet, vast plains",
+  "category": "places"
+ },
+ "/en/students/vuelta-canto-4/": {
+  "visuals": "horse riders galloping on pampas; horse herd running on grassland; leather riding gear close up; open plain with dust cloud; horseman silhouette at sunset",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; weapons",
+  "hook": "What happens in Canto 4 of La vuelta?",
+  "points": "He describes Indigenous riders, their weapons and how raids are prepared; The description slides from observation into dehumanizing generalizations; Those generalizations belong to the narrator",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "dynamic, dusty, vast plains",
+  "category": "places"
+ },
+ "/it/lettore/ritorno/4/": {
+  "visuals": "horse riders galloping on pampas; horse herd running on grassland; leather riding gear close up; open plain with dust cloud; horseman silhouette at sunset",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; weapons",
+  "hook": "Leggi il canto 4 nella traduzione di Testena",
+  "points": "Descrive i cavalieri indigeni, le loro armi e la preparazione delle incursioni; La descrizione scivola dall'osservazione a generalizzazioni disumanizzanti; Quelle generalizzazioni appartengono al narratore",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "dynamic, dusty, vast plains",
+  "category": "places"
+ },
+ "/en/students/vuelta-canto-5/": {
+  "visuals": "cattle herd on open plains; leather and woven textiles close up; camp life on grassland; horses with saddlebags; sunset over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "What happens in Canto 5 of La vuelta?",
+  "points": "He tells of raiders returning with cattle and dividing the spoils; He criticizes the lives of Indigenous women; Everything passes through the filter of a narrator judging another culture",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "dusty, quiet, vast plains",
+  "category": "places"
+ },
+ "/it/lettore/ritorno/5/": {
+  "visuals": "cattle herd on open plains; leather and woven textiles close up; camp life on grassland; horses with saddlebags; sunset over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
+  "hook": "Leggi il canto 5 nella traduzione di Testena",
+  "points": "Racconta il ritorno delle incursioni con il bestiame e la spartizione del bottino; Critica la vita delle donne indigene; Tutto passa dal filtro di un narratore che giudica un'altra cultura",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "dusty, quiet, vast plains",
+  "category": "places"
+ },
+ "/en/students/vuelta-canto-6/": {
+  "visuals": "lone cross grave on pampas; sick man resting in hut; two friends sitting together outdoors; wooden cross on grassland; grey sky over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; hospital",
+  "hook": "What happens in Canto 6 of La vuelta?",
+  "points": "A smallpox epidemic strikes the camp; Fierro and Cruz care for the man who had protected them; Cruz falls ill and asks Fierro to find the son he left",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "somber, quiet, mourning",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/6/": {
+  "visuals": "lone cross grave on pampas; sick man resting in hut; two friends sitting together outdoors; wooden cross on grassland; grey sky over open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; hospital",
+  "hook": "Leggi il canto 6 nella traduzione di Testena",
+  "points": "Un'epidemia di vaiolo colpisce l'accampamento; Fierro e Cruz curano l'uomo che li aveva protetti; Cruz si ammala e chiede a Fierro di cercare il figlio che ha lasciato",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "somber, quiet, mourning",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-7/": {
+  "visuals": "wooden cross on grave in pampas; gaucho kneeling by grave; lonely tomb on grassland; open plain at dusk; frightened woman on open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "What happens in Canto 7 of La vuelta?",
+  "points": "Fierro buries his friend under a cross and keeps returning to the grave; One day he hears screams and finds a badly wounded Christian captive; Beside her stands a man with a bloodied whip",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "somber, lonely, dusk",
+  "category": "places"
+ },
+ "/it/lettore/ritorno/7/": {
+  "visuals": "wooden cross on grave in pampas; gaucho kneeling by grave; lonely tomb on grassland; open plain at dusk; frightened woman on open plain",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "Leggi il canto 7 nella traduzione di Testena",
+  "points": "Fierro seppellisce l'amico sotto una croce e torna spesso alla tomba; Un giorno sente grida e trova una prigioniera cristiana gravemente ferita; Accanto a lei c'è un uomo con il frustino insanguinato",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "somber, lonely, dusk",
+  "category": "places"
+ },
+ "/en/students/vuelta-canto-8/": {
+  "visuals": "woman sitting alone on open plain; rawhide ropes and cart; grey sky over grassland; woman walking across pampas; lone hut at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "What happens in Canto 8 of La vuelta?",
+  "points": "The woman says she was seized in a raid that killed her husband; She has endured two years of labor and beatings; Accused of witchcraft, she is punished and her child is killed",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/8/": {
+  "visuals": "woman sitting alone on open plain; rawhide ropes and cart; grey sky over grassland; woman walking across pampas; lone hut at dusk",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "Leggi il canto 8 nella traduzione di Testena",
+  "points": "La donna racconta che fu rapita in un'incursione in cui uccisero suo marito; Da due anni subisce fatiche e percosse; Accusata di stregoneria, viene punita e suo figlio viene ucciso",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-9/": {
+  "visuals": "two riders on plain at dusk; boleadoras close up; pampas grass moving in wind; horse standing in grassland; woman and rider walking together",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "What happens in Canto 9 of La vuelta?",
+  "points": "Fierro fights the man armed with boleadoras; He falls and nearly dies, but the captive holds the attacker; Fierro gets up and kills him",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "tense, dusty, dramatic",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/9/": {
+  "visuals": "two riders on plain at dusk; boleadoras close up; pampas grass moving in wind; horse standing in grassland; woman and rider walking together",
+  "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
+  "hook": "Leggi il canto 9 nella traduzione di Testena",
+  "points": "Fierro combatte con l'uomo armato di boleadoras; Cade e rischia di morire, ma la prigioniera trattiene l'aggressore; Fierro si rialza e lo uccide",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "tense, dusty, dramatic",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-10/": {
+  "visuals": "rider and woman fleeing on horses; stars over open pampas at night; compass sun and stars navigation; hungry travelers resting on plain; distant ranch house at dawn",
+  "avoid": "blood; violence; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 10 of La vuelta?",
+  "points": "Fierro and the captive escape on the Indigenous people's horses; They travel by night, go hungry and navigate by sun and stars; They reach a ranch, where they part",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "tense, night, relief",
+  "category": "places"
+ },
+ "/it/lettore/ritorno/10/": {
+  "visuals": "rider and woman fleeing on horses; stars over open pampas at night; compass sun and stars navigation; hungry travelers resting on plain; distant ranch house at dawn",
+  "avoid": "blood; violence; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 10 nella traduzione di Testena",
+  "points": "Fierro e la prigioniera fuggono con i cavalli degli indigeni; Viaggiano di notte, soffrono la fame e si orientano con sole e stelle; Arrivano a una tenuta, dove si separano",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "tense, night, relief",
+  "category": "places"
+ },
+ "/en/students/vuelta-canto-11/": {
+  "visuals": "father hugging adult sons; horse races on pampas; rural horse racing spectators; gaucho with emotional face outdoors; ranch gathering at dusk",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 11 of La vuelta?",
+  "points": "He learns the judge who pursued him died and no one looks for him; At some horse races he finds his two sons; They tell him their mother died after great misery",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "emotional, warm, reunion",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/11/": {
+  "visuals": "father hugging adult sons; horse races on pampas; rural horse racing spectators; gaucho with emotional face outdoors; ranch gathering at dusk",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 11 nella traduzione di Testena",
+  "points": "Scopre che il giudice che lo inseguiva è morto e nessuno lo cerca; A delle corse di cavalli ritrova i suoi due figli; Gli raccontano che la madre è morta dopo molta miseria",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "emotional, warm, reunion",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-12/": {
+  "visuals": "old prison cell with bars; young man behind bars; old penitentiary building exterior; boy learning to read; metal mate cup on table",
+  "avoid": "modern prison; handcuffs modern; police car; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "What happens in Canto 12 of La vuelta?",
+  "points": "The elder son recalls an abandoned childhood and an unresolved accusation; He is sent to the Penitentiary, where even mate is forbidden; He regrets never learning to read and praises words and friendship",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/12/": {
+  "visuals": "old prison cell with bars; young man behind bars; old penitentiary building exterior; boy learning to read; metal mate cup on table",
+  "avoid": "modern prison; handcuffs modern; police car; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Leggi il canto 12 nella traduzione di Testena",
+  "points": "Il figlio maggiore ricorda un'infanzia abbandonata e un'accusa mai chiarita; Lo mandano al Penitenziario, dove è vietato perfino il mate; Rimpiange di non aver imparato a leggere ed elogia la parola",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "somber, bleak, grey",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-13/": {
+  "visuals": "young man talking with elder woman; cattle and sheep on pampas; old rural judge desk; guardian and young boy; sheep flock on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 13 of La vuelta?",
+  "points": "An aunt raised the second son and left him her cows and sheep; When she dies, the judge says he is too young to manage them; The judge appoints him a guardian",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "wry, rustic, historical",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/13/": {
+  "visuals": "young man talking with elder woman; cattle and sheep on pampas; old rural judge desk; guardian and young boy; sheep flock on grassland",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 13 nella traduzione di Testena",
+  "points": "Una zia ha cresciuto il secondo figlio e gli ha lasciato mucche e pecore; Quando muore, il giudice dice che è troppo giovane per amministrarle; Il giudice gli nomina un tutore",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "wry, rustic, historical",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-14/": {
+  "visuals": "old gaucho in dirty rancho; cold night in poor hut; stern old man at table; young boy shivering by fire; rural poverty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 14 of La vuelta?",
+  "points": "The guardian is Old Vizcacha: sly, stingy and careless; The boy tells of thefts, punishments and cold nights; It is told as rumor that he killed his wife over cold mate",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "bleak, gritty, rustic",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/14/": {
+  "visuals": "old gaucho in dirty rancho; cold night in poor hut; stern old man at table; young boy shivering by fire; rural poverty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 14 nella traduzione di Testena",
+  "points": "Il tutore è il vecchio Vizcacha: furbo, avaro e trascurato; Il ragazzo racconta furti, punizioni e notti di freddo; Si dice per sentito dire che uccise la moglie per un mate freddo",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "bleak, gritty, rustic",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-15/": {
+  "visuals": "old man giving advice to boy; mate and bottle on rustic table; rural proverb written on paper; wily old gaucho smiling; gaucho campfire storytelling scene",
+  "avoid": "alcohol abuse; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 15 of La vuelta?",
+  "points": "The boy recalls the maxims Vizcacha gave him between drinks; Befriend the judge, stay out of trouble and seek advantage; It is a survival morality, opposed to Fierro's counsel",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "wry, rustic, firelight",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/15/": {
+  "visuals": "old man giving advice to boy; mate and bottle on rustic table; rural proverb written on paper; wily old gaucho smiling; gaucho campfire storytelling scene",
+  "avoid": "alcohol abuse; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 15 nella traduzione di Testena",
+  "points": "Il ragazzo ricorda le massime che Vizcacha gli dava tra un sorso e l'altro; Farsi amico del giudice, non immischiarsi e cercare il proprio vantaggio; È una morale di sopravvivenza, opposta ai consigli di Fierro",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "wry, rustic, firelight",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-16/": {
+  "visuals": "old man sick in bed; folk healer with herbs; rural dogs near rancho; dim rancho interior; lone hut in countryside",
+  "avoid": "hospital; modern doctor; blood; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "What happens in Canto 16 of La vuelta?",
+  "points": "Vizcacha falls gravely ill and the boy looks for healers; A listener interrupts to correct a word and the singer continues; The old man curses the saints and dies in his rancho",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "somber, dim, rustic",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/16/": {
+  "visuals": "old man sick in bed; folk healer with herbs; rural dogs near rancho; dim rancho interior; lone hut in countryside",
+  "avoid": "hospital; modern doctor; blood; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Leggi il canto 16 nella traduzione di Testena",
+  "points": "Vizcacha si ammala gravemente e il ragazzo cerca guaritrici; Un ascoltatore interrompe per correggere una parola e il cantore prosegue; Il vecchio maledice i santi e muore nel suo rancho",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "somber, dim, rustic",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-17/": {
+  "visuals": "old rural tools and saddlery pile; neighbors gathering outside rancho; rural mayor with documents; old leather horse tack; dusty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 17 of La vuelta?",
+  "points": "The mayor arrives with neighbors, who recall the old man's tricks; Among his things is a heap of junk and old tack; The boy thinks of his aunt's cows, the inheritance he was owed",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "dusty, wry, rustic",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/17/": {
+  "visuals": "old rural tools and saddlery pile; neighbors gathering outside rancho; rural mayor with documents; old leather horse tack; dusty rancho interior",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 17 nella traduzione di Testena",
+  "points": "Arriva l'alcalde con i vicini, che ricordano le furberie del vecchio; Tra le sue cose c'è un mucchio di cianfrusaglie e vecchi finimenti; Il ragazzo pensa alle mucche della zia, l'eredità che gli spettava",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "dusty, wry, rustic",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-18/": {
+  "visuals": "boy alone with dogs at night; wooden cross rosary in hand; lone rancho under moon; boy running across dark field; howling dog on pampas",
+  "avoid": "horror monster; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 18 of La vuelta?",
+  "points": "Alone with the dead man and the dogs, the boy prays; Frightened by howls and omens, he flees the rancho; Vizcacha is buried without a wake and the memory brings nightmares",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "eerie, dark, lonely",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/18/": {
+  "visuals": "boy alone with dogs at night; wooden cross rosary in hand; lone rancho under moon; boy running across dark field; howling dog on pampas",
+  "avoid": "horror monster; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 18 nella traduzione di Testena",
+  "points": "Solo con il morto e i cani, il ragazzo prega; Spaventato da ululati e presagi, fugge dal rancho; Vizcacha è sepolto senza veglia e il ricordo gli lascia incubi",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "eerie, dark, lonely",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-19/": {
+  "visuals": "young man sadly watching woman; village priest in old church; fortune teller with herbs; old rural church exterior; young man walking to frontier",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 19 of La vuelta?",
+  "points": "He falls in love with a widow who rejects him; A fortune-teller sells him absurd remedies; The priest advises the judge to send him away, to the frontier",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "wry, wistful, rustic",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/19/": {
+  "visuals": "young man sadly watching woman; village priest in old church; fortune teller with herbs; old rural church exterior; young man walking to frontier",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 19 nella traduzione di Testena",
+  "points": "Si innamora di una vedova che lo respinge; Un indovino gli vende rimedi assurdi; Il parroco consiglia al giudice di allontanarlo e lo mandano alla frontiera",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "wry, wistful, rustic",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-20/": {
+  "visuals": "family celebrating reunion by campfire; young man with guitar entering circle; gauchos sharing mate; guitar being passed hand to hand; pampas night gathering",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 20 of La vuelta?",
+  "points": "Fierro and his sons celebrate the reunion; An unknown young man asks to join and for a blessing; He gives only his nickname, Picardía, and takes the guitar",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "warm, expectant, firelight",
+  "category": "music"
+ },
+ "/it/lettore/ritorno/20/": {
+  "visuals": "family celebrating reunion by campfire; young man with guitar entering circle; gauchos sharing mate; guitar being passed hand to hand; pampas night gathering",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 20 nella traduzione di Testena",
+  "points": "Fierro e i figli festeggiano il ritrovarsi; Un giovane sconosciuto chiede di unirsi e una benedizione; Si presenta solo con il soprannome, Picardía, e prende la chitarra",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "warm, expectant, firelight",
+  "category": "music"
+ },
+ "/en/students/vuelta-canto-21/": {
+  "visuals": "sheep herd and shepherd boy; traveling circus tightrope walkers; old rural house with aunts; boy kneeling praying comedically; dusty village street",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 21 of La vuelta?",
+  "points": "His mother, Inocencia, died young and he never knew his father; He tends sheep for a cruel master and leaves with acrobats; Aunts raise him, with prayers that end in comedy",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "wry, tender, rustic",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/21/": {
+  "visuals": "sheep herd and shepherd boy; traveling circus tightrope walkers; old rural house with aunts; boy kneeling praying comedically; dusty village street",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 21 nella traduzione di Testena",
+  "points": "Sua madre, Inocencia, morì presto e non conobbe suo padre; Bada alle pecore per un padrone crudele e se ne va con degli acrobati; Lo crescono delle zie, con preghiere che finiscono in commedia",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "wry, tender, rustic",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-22/": {
+  "visuals": "playing cards on wooden table; pulpería card game close up; deck of old playing cards; gamblers in old tavern; hands shuffling cards",
+  "avoid": "casino; slot machine; poker chips; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "What happens in Canto 22 of La vuelta?",
+  "points": "Enrolled in the National Guard, he learns to cheat at cards; He partners with a storekeeper to fleece the unwary; He describes truco swindles and ends by calling gambling a vice",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "wry, smoky, rustic",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/22/": {
+  "visuals": "playing cards on wooden table; pulpería card game close up; deck of old playing cards; gamblers in old tavern; hands shuffling cards",
+  "avoid": "casino; slot machine; poker chips; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Leggi il canto 22 nella traduzione di Testena",
+  "points": "Iscritto alla Guardia Nazionale, impara a barare alle carte; Si associa a un pulpero per spennare gli ingenui; Descrive i trucchi del truco e conclude che il gioco è un vizio",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "wry, smoky, rustic",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-23/": {
+  "visuals": "card game at rural general store; stern officer in nineteenth century uniform; merchant with goods wagon; public humiliation in village square; old barracks entrance",
+  "avoid": "modern army; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 23 of La vuelta?",
+  "points": "He wins a peddler's merchandise at cards; An officer threatens him with the barracks because gambling was banned; The officer demands part of the winnings, then mocks him publicly",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "tense, wry, historical",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/23/": {
+  "visuals": "card game at rural general store; stern officer in nineteenth century uniform; merchant with goods wagon; public humiliation in village square; old barracks entrance",
+  "avoid": "modern army; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 23 nella traduzione di Testena",
+  "points": "Vince alle carte la merce di un venditore ambulante; Un ufficiale lo minaccia con la caserma perché il gioco era proibito; L'ufficiale pretende parte della vincita e poi lo ridicolizza in pubblico",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "tense, wry, historical",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-24/": {
+  "visuals": "nineteenth century voting ballot box; rural election day crowd; stocks wooden punishment device; officer demanding vote; village square with voters",
+  "avoid": "modern election; voting machine; campaign poster; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "What happens in Canto 24 of La vuelta?",
+  "points": "At the elections, the officer demands he vote for the committee's candidate; Picardía defends his right to vote as he wishes; They beat him with sabers and put him in the stocks",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "tense, satirical, historical",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/24/": {
+  "visuals": "nineteenth century voting ballot box; rural election day crowd; stocks wooden punishment device; officer demanding vote; village square with voters",
+  "avoid": "modern election; voting machine; campaign poster; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Leggi il canto 24 nella traduzione di Testena",
+  "points": "Alle elezioni l'ufficiale pretende che voti il candidato del comitato; Picardía difende il diritto di votare come vuole; Lo colpiscono con le sciabole e lo mettono nel ceppo",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "tense, satirical, historical",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-25/": {
+  "visuals": "men being recruited for frontier; mothers pleading with officials; nineteenth century recruitment officer; village square with soldiers; women crying at roadside",
+  "avoid": "modern army; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 25 of La vuelta?",
+  "points": "After the elections, a patrol gathers men for the frontier; The commander invents a fault for each man and enlists him; Mothers, sisters and wives plead, but the judge says the commander decides",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "bleak, tense, historical",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/25/": {
+  "visuals": "men being recruited for frontier; mothers pleading with officials; nineteenth century recruitment officer; village square with soldiers; women crying at roadside",
+  "avoid": "modern army; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 25 nella traduzione di Testena",
+  "points": "Dopo le elezioni una pattuglia raccoglie uomini per la frontiera; Il comandante inventa una colpa a ciascuno e lo iscrive; Madri, sorelle e mogli implorano, ma il giudice dice che decide il comandante",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "bleak, tense, historical",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-26/": {
+  "visuals": "young man reading old document; old family letter by candlelight; gaucho looking at horizon; mother and son memory scene; old rural crossroads",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 26 of La vuelta?",
+  "points": "The commander tells him he will be a criminal like his father; Picardía finds out he is the son of Sergeant Cruz; So Cruz's request is fulfilled",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "emotional, quiet, revelation",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/26/": {
+  "visuals": "young man reading old document; old family letter by candlelight; gaucho looking at horizon; mother and son memory scene; old rural crossroads",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 26 nella traduzione di Testena",
+  "points": "Il comandante gli dice che sarà un criminale come suo padre; Picardía scopre di essere il figlio del sergente Cruz; Così si compie la richiesta di Cruz",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "emotional, quiet, revelation",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-27/": {
+  "visuals": "militia soldiers without uniforms; barefoot men in frontier fort; frontier outpost on grassland; soldier on guard at dawn; nineteenth century frontier militia",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 27 of La vuelta?",
+  "points": "He recounts his service in the frontier militias; Work without pay, without uniform, punishments and discharges without papers; He asks that the government pay the men it summons",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/27/": {
+  "visuals": "militia soldiers without uniforms; barefoot men in frontier fort; frontier outpost on grassland; soldier on guard at dawn; nineteenth century frontier militia",
+  "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 27 nella traduzione di Testena",
+  "points": "Racconta il suo servizio nelle milizie di frontiera; Lavoro senza paga, senza divisa, punizioni e congedi senza documenti; Chiede che il governo paghi gli uomini che convoca",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "bleak, dusty, austere",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-28/": {
+  "visuals": "sacks of food rations in storehouse; officer counting supplies; hungry soldier with empty plate; old army kitchen; supply wagon on dusty road",
+  "avoid": "modern army; fast food; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 28 of La vuelta?",
+  "points": "Suppliers and officers keep the soldiers' rations; At each level less arrives, until the soldier has nothing left; He tells it as aide to an officer nicknamed the Witch",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "bleak, satirical, gritty",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/28/": {
+  "visuals": "sacks of food rations in storehouse; officer counting supplies; hungry soldier with empty plate; old army kitchen; supply wagon on dusty road",
+  "avoid": "modern army; fast food; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 28 nella traduzione di Testena",
+  "points": "Fornitori e ufficiali si tengono le razioni dei soldati; A ogni livello ne arriva meno, finché al soldato non resta nulla; Lo racconta come aiutante di un ufficiale soprannominato la Strega",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "bleak, satirical, gritty",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-29/": {
+  "visuals": "guitar being picked up by newcomer; gauchos silent around circle; two guitarists facing each other; night gathering under stars; crowd listening at pulpería",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 29 of La vuelta?",
+  "points": "When Picardía finishes, a Black man enters and takes the guitar; He challenges Martín Fierro to a payada and Fierro accepts; Everyone falls silent",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "tense, musical, firelight",
+  "category": "music"
+ },
+ "/it/lettore/ritorno/29/": {
+  "visuals": "guitar being picked up by newcomer; gauchos silent around circle; two guitarists facing each other; night gathering under stars; crowd listening at pulpería",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 29 nella traduzione di Testena",
+  "points": "Finito il racconto di Picardía, entra un uomo nero e prende la chitarra; Sfida Martín Fierro a una payada e Fierro accetta; Tutti fanno silenzio",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "tense, musical, firelight",
+  "category": "music"
+ },
+ "/en/students/vuelta-canto-30/": {
+  "visuals": "two guitarists in singing duel; gauchos listening around fire; night sky over pampas; open book with verses; old pulpería interior with guitar",
+  "avoid": "rap battle; pop concert; microphone studio; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "What happens in Canto 30 of La vuelta?",
+  "points": "They ask and answer each other about sky, earth, sea and night; They also sing of love, law, time and measure; The Moreno says the law is like a spider's web",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "musical, tense, firelight",
+  "category": "music"
+ },
+ "/it/lettore/ritorno/30/": {
+  "visuals": "two guitarists in singing duel; gauchos listening around fire; night sky over pampas; open book with verses; old pulpería interior with guitar",
+  "avoid": "rap battle; pop concert; microphone studio; cowboy hat western; rodeo bull; texas ranch",
+  "hook": "Leggi il canto 30 nella traduzione di Testena",
+  "points": "Si domandano e rispondono su cielo, terra, mare e notte; Cantano anche di amore, legge, tempo e misura; Il Moreno dice che la legge è come una tela di ragno",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "musical, tense, firelight",
+  "category": "music"
+ },
+ "/en/students/vuelta-canto-31/": {
+  "visuals": "men calming a fight; riders resting by stream at night; creek in pampas under moon; poor travelers sleeping outdoors; farewell between father and sons",
+  "avoid": "knife fight; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 31 of La vuelta?",
+  "points": "Those present prevent the fight; Fierro and the young men spend the night by a stream; Poverty keeps them from staying together, so they decide to part",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "tense, tender, night",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/31/": {
+  "visuals": "men calming a fight; riders resting by stream at night; creek in pampas under moon; poor travelers sleeping outdoors; farewell between father and sons",
+  "avoid": "knife fight; blood; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 31 nella traduzione di Testena",
+  "points": "I presenti impediscono lo scontro; Fierro e i ragazzi passano la notte vicino a un ruscello; La povertà non permette di restare insieme, così decidono di separarsi",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "tense, tender, night",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-32/": {
+  "visuals": "elderly gaucho father talking to sons; campfire on pampas at night; two young men on horseback; handwritten verse on old paper; open old book of poetry",
+  "avoid": "modern family dinner; therapy session; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 32 of La vuelta?",
+  "points": "Fierro advises his two sons and Cruz's son; He speaks of friendship, work, prudence, respect for elders and avoiding fights; It includes the most quoted stanza: brothers should be united",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/32/": {
+  "visuals": "elderly gaucho father talking to sons; campfire on pampas at night; two young men on horseback; handwritten verse on old paper; open old book of poetry",
+  "avoid": "modern family dinner; therapy session; cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 32 nella traduzione di Testena",
+  "points": "Fierro consiglia i suoi due figli e il figlio di Cruz; Parla di amicizia, lavoro, prudenza, rispetto per gli anziani e di evitare le risse; Include la strofa più citata: i fratelli siano uniti",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "warm, reflective, sepia",
+  "category": "people"
+ },
+ "/en/students/vuelta-canto-33/": {
+  "visuals": "four riders parting on pampas; riders silhouettes at sunset; old school building rural; rural church and school; open book at final page",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "What happens in Canto 33 of La vuelta?",
+  "points": "The four part with a secret the narrator does not reveal; They agree to change their names; The final voice asks for the gaucho a home, school, church and rights",
+  "cta": "Read the canto guide at martinfierro.org",
+  "mood": "epic, hopeful, farewell",
+  "category": "people"
+ },
+ "/it/lettore/ritorno/33/": {
+  "visuals": "four riders parting on pampas; riders silhouettes at sunset; old school building rural; rural church and school; open book at final page",
+  "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
+  "hook": "Leggi il canto 33 nella traduzione di Testena",
+  "points": "I quattro si separano con un segreto che il narratore non rivela; Concordano di cambiare nome; La voce finale chiede per il gaucho casa, scuola, chiesa e diritti",
+  "cta": "Leggi il canto su martinfierro.org",
+  "mood": "epic, hopeful, farewell",
+  "category": "people"
  }
 }
