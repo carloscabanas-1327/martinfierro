@@ -1262,7 +1262,7 @@
  "/estudiantes/ida/11/": {
   "visuals": "gaucho guitar player at rural dance; guitar strings close up; dark rural dance hall; gaucho riding into the night; pampas road under moon",
   "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
-  "hook": "¿Qué pasa en el canto 11 de La ida?",
+  "hook": "¿Por qué Cruz le corta las cuerdas al guitarrero?",
   "points": "En una fiesta, un guitarrero canta coplas que Cruz toma como ofensa; Cruz le corta las cuerdas, apaga la luz y lo hiere de gravedad; Huye al campo y reflexiona con amargura sobre las autoridades",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "tense, dark, moonlit",
@@ -1271,7 +1271,7 @@
  "/leer/ida/11/": {
   "visuals": "gaucho guitar player at rural dance; guitar strings close up; dark rural dance hall; gaucho riding into the night; pampas road under moon",
   "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
-  "hook": "Leé el canto 11 de La ida, verso por verso",
+  "hook": "Coplas tomadas como ofensa: una fiesta que termina en herida",
   "points": "En una fiesta, un guitarrero canta coplas que Cruz toma como ofensa; Cruz le corta las cuerdas, apaga la luz y lo hiere de gravedad; Huye al campo y reflexiona con amargura sobre las autoridades",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "tense, dark, moonlit",
@@ -1280,7 +1280,7 @@
  "/estudiantes/ida/12/": {
   "visuals": "rural village main square nineteenth century; two gauchos in conversation; railway tracks in pampas; telegraph poles on grassland; old rural courthouse",
   "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "¿Qué pasa en el canto 12 de La ida?",
+  "hook": "¿Cómo llegó Cruz a sargento sin quererlo?",
   "points": "Un amigo lo reconcilia con el juez, que lo nombra sargento de policía; Cruz dice que nunca le gustó el cargo y que lo dejó; Critica los proyectos de colonias y ferrocarriles mientras el gaucho sufre",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "reflective, wry, historical",
@@ -1289,7 +1289,7 @@
  "/leer/ida/12/": {
   "visuals": "rural village main square nineteenth century; two gauchos in conversation; railway tracks in pampas; telegraph poles on grassland; old rural courthouse",
   "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "Leé el canto 12 de La ida, verso por verso",
+  "hook": "Cruz critica colonias y ferrocarriles mientras el gaucho sufre",
   "points": "Un amigo lo reconcilia con el juez, que lo nombra sargento de policía; Cruz dice que nunca le gustó el cargo y que lo dejó; Critica los proyectos de colonias y ferrocarriles mientras el gaucho sufre",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "reflective, wry, historical",
@@ -1298,7 +1298,7 @@
  "/estudiantes/ida/13/": {
   "visuals": "gaucho breaking guitar on ground; two riders herding horses at sunset; riders crossing pampas toward horizon; vast desert plain at dusk; frontier fort ruins on grassland",
   "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "¿Qué pasa en el canto 13 de La ida?",
+  "hook": "¿Por qué Fierro rompe la guitarra y cruza la frontera?",
   "points": "Fierro propone a Cruz cruzar la frontera y buscar refugio entre los indios; Rompe la guitarra y los dos arrean una tropilla y desaparecen en el desierto; El final queda abierto hasta 1879",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "epic, melancholy, horizon",
@@ -1307,7 +1307,7 @@
  "/leer/ida/13/": {
   "visuals": "gaucho breaking guitar on ground; two riders herding horses at sunset; riders crossing pampas toward horizon; vast desert plain at dusk; frontier fort ruins on grassland",
   "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "Leé el canto 13 de La ida, verso por verso",
+  "hook": "Dos gauchos arrean una tropilla y desaparecen en el desierto",
   "points": "Fierro propone a Cruz cruzar la frontera y buscar refugio entre los indios; Rompe la guitarra y los dos arrean una tropilla y desaparecen en el desierto; El final queda abierto hasta 1879",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "epic, melancholy, horizon",
@@ -1316,7 +1316,7 @@
  "/estudiantes/vuelta/1/": {
   "visuals": "gaucho singer with guitar returning; old man with guitar outdoors; open book of poetry on table; gaucho at campfire singing; pampas landscape at sunrise",
   "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "¿Qué pasa en el canto 1 de La vuelta?",
+  "hook": "¿Por qué Fierro vuelve a cantar con la guitarra rota?",
   "points": "Pide silencio porque la historia quedó inconclusa; Vuelve a cantar, aunque había roto la guitarra; Dice que el canto gaucho merece tanta atención como el de los letrados",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "warm, musical, rustic",
@@ -1325,7 +1325,7 @@
  "/leer/vuelta/1/": {
   "visuals": "gaucho singer with guitar returning; old man with guitar outdoors; open book of poetry on table; gaucho at campfire singing; pampas landscape at sunrise",
   "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "Leé el canto 1 de La vuelta, verso por verso",
+  "hook": "El canto gaucho merece tanta atención como el letrado",
   "points": "Pide silencio porque la historia quedó inconclusa; Vuelve a cantar, aunque había roto la guitarra; Dice que el canto gaucho merece tanta atención como el de los letrados",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "warm, musical, rustic",
@@ -1334,7 +1334,7 @@
  "/estudiantes/vuelta/2/": {
   "visuals": "two riders approaching tent camp; leather tents on grassland; horses herd on open plain; wide pampas under cloudy sky; old map of southern frontier",
   "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
-  "hook": "¿Qué pasa en el canto 2 de La vuelta?",
+  "hook": "¿Por qué toman a Fierro y Cruz por espías?",
   "points": "Fierro y Cruz llegan a los toldos mientras se discute un malón; Los toman por espías y les quitan los caballos; Un lenguaraz les explica que un cacique los dejó vivir para canjearlos por cautivos",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "tense, wary, vast plains",
@@ -1343,7 +1343,7 @@
  "/leer/vuelta/2/": {
   "visuals": "two riders approaching tent camp; leather tents on grassland; horses herd on open plain; wide pampas under cloudy sky; old map of southern frontier",
   "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
-  "hook": "Leé el canto 2 de La vuelta, verso por verso",
+  "hook": "Un cacique los dejó vivir para canjearlos por cautivos",
   "points": "Fierro y Cruz llegan a los toldos mientras se discute un malón; Los toman por espías y les quitan los caballos; Un lenguaraz les explica que un cacique los dejó vivir para canjearlos por cautivos",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "tense, wary, vast plains",
@@ -1352,7 +1352,7 @@
  "/estudiantes/vuelta/3/": {
   "visuals": "two men sharing leather hut; open grassland with horses; hide tent on plains; riders on horseback at distance; lonely camp at dusk",
   "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
-  "hook": "¿Qué pasa en el canto 3 de La vuelta?",
+  "hook": "¿Cuánto tiempo mantienen separados a Fierro y Cruz?",
   "points": "Los mantienen separados y vigilados cerca de dos años; Después el cacique les deja vivir juntos en un toldo de cueros; El cautiverio se cuenta con los prejuicios de Fierro sobre los indios",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "lonely, quiet, vast plains",
@@ -1361,7 +1361,7 @@
  "/leer/vuelta/3/": {
   "visuals": "two men sharing leather hut; open grassland with horses; hide tent on plains; riders on horseback at distance; lonely camp at dusk",
   "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
-  "hook": "Leé el canto 3 de La vuelta, verso por verso",
+  "hook": "Dos años de cautiverio, contados con los prejuicios de Fierro",
   "points": "Los mantienen separados y vigilados cerca de dos años; Después el cacique les deja vivir juntos en un toldo de cueros; El cautiverio se cuenta con los prejuicios de Fierro sobre los indios",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "lonely, quiet, vast plains",
@@ -1370,7 +1370,7 @@
  "/estudiantes/vuelta/4/": {
   "visuals": "horse riders galloping on pampas; horse herd running on grassland; leather riding gear close up; open plain with dust cloud; horseman silhouette at sunset",
   "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; weapons",
-  "hook": "¿Qué pasa en el canto 4 de La vuelta?",
+  "hook": "¿Cómo describe Fierro a los indios jinetes y sus malones?",
   "points": "Describe jinetes indios, sus armas y la preparación de los malones; La descripción pasa de la observación a generalizaciones deshumanizantes; Esas generalizaciones pertenecen al narrador",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "dynamic, dusty, vast plains",
@@ -1379,7 +1379,7 @@
  "/leer/vuelta/4/": {
   "visuals": "horse riders galloping on pampas; horse herd running on grassland; leather riding gear close up; open plain with dust cloud; horseman silhouette at sunset",
   "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; weapons",
-  "hook": "Leé el canto 4 de La vuelta, verso por verso",
+  "hook": "Del jinete al prejuicio: cómo mira Fierro a los indios",
   "points": "Describe jinetes indios, sus armas y la preparación de los malones; La descripción pasa de la observación a generalizaciones deshumanizantes; Esas generalizaciones pertenecen al narrador",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "dynamic, dusty, vast plains",
@@ -1388,7 +1388,7 @@
  "/estudiantes/vuelta/5/": {
   "visuals": "cattle herd on open plains; leather and woven textiles close up; camp life on grassland; horses with saddlebags; sunset over open plain",
   "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
-  "hook": "¿Qué pasa en el canto 5 de La vuelta?",
+  "hook": "¿Qué hacían los indios con el botín de los malones?",
   "points": "Cuenta el regreso de los malones con hacienda y el reparto del botín; Critica la vida de las mujeres indias; Todo pasa por el filtro de un narrador que juzga a otra cultura",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "dusty, quiet, vast plains",
@@ -1397,7 +1397,7 @@
  "/leer/vuelta/5/": {
   "visuals": "cattle herd on open plains; leather and woven textiles close up; camp life on grassland; horses with saddlebags; sunset over open plain",
   "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; cowboy hat western",
-  "hook": "Leé el canto 5 de La vuelta, verso por verso",
+  "hook": "El regreso del malón: hacienda y reparto del botín",
   "points": "Cuenta el regreso de los malones con hacienda y el reparto del botín; Critica la vida de las mujeres indias; Todo pasa por el filtro de un narrador que juzga a otra cultura",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "dusty, quiet, vast plains",
@@ -1406,7 +1406,7 @@
  "/estudiantes/vuelta/6/": {
   "visuals": "lone cross grave on pampas; sick man resting in hut; two friends sitting together outdoors; wooden cross on grassland; grey sky over open plain",
   "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; hospital",
-  "hook": "¿Qué pasa en el canto 6 de La vuelta?",
+  "hook": "¿Cómo muere Cruz durante la epidemia de viruela?",
   "points": "Una epidemia de viruela azota los toldos; Fierro y Cruz cuidan al indio que los había protegido; Cruz enferma y le pide a Fierro que busque al hijo que dejó",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "somber, quiet, mourning",
@@ -1415,7 +1415,7 @@
  "/leer/vuelta/6/": {
   "visuals": "lone cross grave on pampas; sick man resting in hut; two friends sitting together outdoors; wooden cross on grassland; grey sky over open plain",
   "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; hospital",
-  "hook": "Leé el canto 6 de La vuelta, verso por verso",
+  "hook": "Cruz pide a Fierro que busque a su hijo",
   "points": "Una epidemia de viruela azota los toldos; Fierro y Cruz cuidan al indio que los había protegido; Cruz enferma y le pide a Fierro que busque al hijo que dejó",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "somber, quiet, mourning",
@@ -1424,7 +1424,7 @@
  "/estudiantes/vuelta/7/": {
   "visuals": "wooden cross on grave in pampas; gaucho kneeling by grave; lonely tomb on grassland; open plain at dusk; frightened woman on open plain",
   "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
-  "hook": "¿Qué pasa en el canto 7 de La vuelta?",
+  "hook": "¿A quién encuentra Fierro junto a la tumba de Cruz?",
   "points": "Fierro entierra a su amigo bajo una cruz y vuelve a su tumba; Un día oye gritos y encuentra a una cautiva cristiana malherida; Junto a ella hay un indio con el rebenque ensangrentado",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "somber, lonely, dusk",
@@ -1433,7 +1433,7 @@
  "/leer/vuelta/7/": {
   "visuals": "wooden cross on grave in pampas; gaucho kneeling by grave; lonely tomb on grassland; open plain at dusk; frightened woman on open plain",
   "avoid": "feathered headdress; war paint; hollywood western; tipi; cowboys and indians; blood",
-  "hook": "Leé el canto 7 de La vuelta, verso por verso",
+  "hook": "Gritos junto a la tumba: una cautiva malherida",
   "points": "Fierro entierra a su amigo bajo una cruz y vuelve a su tumba; Un día oye gritos y encuentra a una cautiva cristiana malherida; Junto a ella hay un indio con el rebenque ensangrentado",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "somber, lonely, dusk",
