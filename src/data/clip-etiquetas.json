@@ -1082,7 +1082,7 @@
  "/estudiantes/ida/1/": {
   "visuals": "gaucho playing guitar at campfire; vihuela guitar close up; gaucho singer under starry sky; lone bird on pampas branch; old open book of verses",
   "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "¿Qué pasa en el canto 1 de La ida?",
+  "hook": "¿Quién es el gaucho que muchos creen bandido?",
   "points": "Fierro abre el poema como cantor y pide ayuda a los santos; Muestra que domina el oficio de la payada; Pide que escuchen a un gaucho al que muchos tienen por bandido",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "warm, musical, rustic",
@@ -1091,7 +1091,7 @@
  "/leer/ida/1/": {
   "visuals": "gaucho playing guitar at campfire; vihuela guitar close up; gaucho singer under starry sky; lone bird on pampas branch; old open book of verses",
   "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "Leé el canto 1 de La ida, verso por verso",
+  "hook": "¿Cómo arranca Fierro su canto? Pidiendo ayuda a los santos.",
   "points": "Fierro abre el poema como cantor y pide ayuda a los santos; Muestra que domina el oficio de la payada; Pide que escuchen a un gaucho al que muchos tienen por bandido",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "warm, musical, rustic",
@@ -1100,7 +1100,7 @@
  "/estudiantes/ida/2/": {
   "visuals": "gaucho family at rustic rancho; mate and kettle at sunrise; horses grazing on pampas; gaucho work cattle at dawn; village festival with guitar",
   "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "¿Qué pasa en el canto 2 de La ida?",
+  "hook": "¿Cómo era la vida de Fierro antes de la desgracia?",
   "points": "Recuerda la vida feliz en la estancia: trabajo, familia, caballos y fiestas; El mate cimarrón al amanecer es parte de ese paraíso perdido; La memoria lo idealiza y anuncia que las desgracias recién empiezan",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "nostalgic, warm, golden light",
@@ -1109,7 +1109,7 @@
  "/leer/ida/2/": {
   "visuals": "gaucho family at rustic rancho; mate and kettle at sunrise; horses grazing on pampas; gaucho work cattle at dawn; village festival with guitar",
   "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "Leé el canto 2 de La ida, verso por verso",
+  "hook": "El mate cimarrón al amanecer: el paraíso que Fierro perdió",
   "points": "Recuerda la vida feliz en la estancia: trabajo, familia, caballos y fiestas; El mate cimarrón al amanecer es parte de ese paraíso perdido; La memoria lo idealiza y anuncia que las desgracias recién empiezan",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "nostalgic, warm, golden light",
@@ -1118,7 +1118,7 @@
  "/estudiantes/ida/3/": {
   "visuals": "gaucho family saying goodbye at rancho; soldiers escorting gaucho on horseback; nineteenth century frontier fort; pampas plain at dusk; village justice of the peace office",
   "avoid": "modern military; cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "¿Qué pasa en el canto 3 de La ida?",
+  "hook": "¿Quién manda a Fierro a la frontera por la fuerza?",
   "points": "El juez de paz lo manda por la fuerza a la frontera; Allí empiezan los abusos del servicio militar; Los choques con los indios se ven desde su mirada hostil",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "tense, dusty, historical",
@@ -1127,7 +1127,7 @@
  "/leer/ida/3/": {
   "visuals": "gaucho family saying goodbye at rancho; soldiers escorting gaucho on horseback; nineteenth century frontier fort; pampas plain at dusk; village justice of the peace office",
   "avoid": "modern military; cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "Leé el canto 3 de La ida, verso por verso",
+  "hook": "Mujer, hijos y hacienda: nada lo salvó de la leva",
   "points": "El juez de paz lo manda por la fuerza a la frontera; Allí empiezan los abusos del servicio militar; Los choques con los indios se ven desde su mirada hostil",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "tense, dusty, historical",
@@ -1136,7 +1136,7 @@
  "/estudiantes/ida/4/": {
   "visuals": "ragged soldiers at frontier fort; old general store counter goods; empty pockets worn clothes; nineteenth century frontier outpost; soldiers waiting in line",
   "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "¿Qué pasa en el canto 4 de La ida?",
+  "hook": "¿Por qué a Fierro no le pagan en el fortín?",
   "points": "Los soldados no cobran y andan en harapos; Un pulpero amigo del comandante les cambia vicios por prendas; Cuando llega la paga, a Fierro le dicen que no figura en la lista",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "bleak, dusty, austere",
@@ -1145,7 +1145,7 @@
  "/leer/ida/4/": {
   "visuals": "ragged soldiers at frontier fort; old general store counter goods; empty pockets worn clothes; nineteenth century frontier outpost; soldiers waiting in line",
   "avoid": "modern military; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "Leé el canto 4 de La ida, verso por verso",
+  "hook": "Harapos y deudas con el pulpero: así vivían los soldados",
   "points": "Los soldados no cobran y andan en harapos; Un pulpero amigo del comandante les cambia vicios por prendas; Cuando llega la paga, a Fierro le dicen que no figura en la lista",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "bleak, dusty, austere",
@@ -1154,7 +1154,7 @@
  "/estudiantes/ida/5/": {
   "visuals": "soldiers working on cattle ranch; night sentry at fort; stakes and rawhide ropes closeup; gaucho resting after hard labor; frontier outpost at night",
   "avoid": "blood; weapons; torture; cowboy hat western; rodeo bull; texas ranch",
-  "hook": "¿Qué pasa en el canto 5 de La ida?",
+  "hook": "¿Cómo termina Fierro estaqueado por un centinela borracho?",
   "points": "Los jefes usan a los soldados como peones de sus estancias; Una noche un centinela gringo borracho le dispara y Fierro termina estaqueado; El canto cierra con burlas contra los reclutas extranjeros",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "bleak, dark, austere",
@@ -1163,7 +1163,7 @@
  "/leer/ida/5/": {
   "visuals": "soldiers working on cattle ranch; night sentry at fort; stakes and rawhide ropes closeup; gaucho resting after hard labor; frontier outpost at night",
   "avoid": "blood; weapons; torture; cowboy hat western; rodeo bull; texas ranch",
-  "hook": "Leé el canto 5 de La ida, verso por verso",
+  "hook": "Los jefes usaban a los soldados como peones de estancia",
   "points": "Los jefes usan a los soldados como peones de sus estancias; Una noche un centinela gringo borracho le dispara y Fierro termina estaqueado; El canto cierra con burlas contra los reclutas extranjeros",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "bleak, dark, austere",
@@ -1172,7 +1172,7 @@
  "/estudiantes/ida/6/": {
   "visuals": "gaucho deserting on horseback at night; abandoned ruined rancho in pampas; empty rancho door at dusk; lonely gaucho looking at ruins; overgrown pampas grass field",
   "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "¿Qué pasa en el canto 6 de La ida?",
+  "hook": "¿Qué encontró Fierro al volver de la frontera?",
   "points": "Aprovecha una noche de juego y bebida de los jefes para desertar; Tres años después encuentra su rancho convertido en tapera; Hacienda vendida, hijos conchabados y la mujer ida, quizá por hambre",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "lonely, melancholy, dusk",
@@ -1181,7 +1181,7 @@
  "/leer/ida/6/": {
   "visuals": "gaucho deserting on horseback at night; abandoned ruined rancho in pampas; empty rancho door at dusk; lonely gaucho looking at ruins; overgrown pampas grass field",
   "avoid": "cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "Leé el canto 6 de La ida, verso por verso",
+  "hook": "Un rancho hecho tapera: por qué Fierro se hace matrero",
   "points": "Aprovecha una noche de juego y bebida de los jefes para desertar; Tres años después encuentra su rancho convertido en tapera; Hacienda vendida, hijos conchabados y la mujer ida, quizá por hambre",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "lonely, melancholy, dusk",
@@ -1190,7 +1190,7 @@
  "/estudiantes/ida/7/": {
   "visuals": "rural dance with guitar music; gaucho dancers in dusty hall; old pulpería at night; lone gaucho riding away; gaucho guitar and lantern",
   "avoid": "knife fight; blood; weapons; violence; cowboy hat western; rodeo bull",
-  "hook": "¿Qué pasa en el canto 7 de La ida?",
+  "hook": "¿Por qué Fierro mata al moreno en el baile?",
   "points": "En un baile, borracho, provoca con versos racistas a una morena y su compañero; Pelean a cuchillo y Fierro lo mata; El canto obliga a leer a Fierro como victimario además de víctima",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "tense, somber, night",
@@ -1199,7 +1199,7 @@
  "/leer/ida/7/": {
   "visuals": "rural dance with guitar music; gaucho dancers in dusty hall; old pulpería at night; lone gaucho riding away; gaucho guitar and lantern",
   "avoid": "knife fight; blood; weapons; violence; cowboy hat western; rodeo bull",
-  "hook": "Leé el canto 7 de La ida, verso por verso",
+  "hook": "Un baile, vino y versos racistas: una pelea a cuchillo",
   "points": "En un baile, borracho, provoca con versos racistas a una morena y su compañero; Pelean a cuchillo y Fierro lo mata; El canto obliga a leer a Fierro como victimario además de víctima",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "tense, somber, night",
@@ -1208,7 +1208,7 @@
  "/estudiantes/ida/8/": {
   "visuals": "old pulpería interior with patrons; gaucho riding alone at dawn; rural law officer on horseback; gaucho at wooden counter; empty pampas road",
   "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
-  "hook": "¿Qué pasa en el canto 8 de La ida?",
+  "hook": "¿Por qué el gaucho solo sirve para votar, según Fierro?",
   "points": "En una pulpería se cruza con un gaucho pendenciero protegido por el comandante; Lo mata en duelo y huye; Su queja: el gaucho es perseguido y no tiene amparo",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "tense, dusty, somber",
@@ -1217,7 +1217,7 @@
  "/leer/ida/8/": {
   "visuals": "old pulpería interior with patrons; gaucho riding alone at dawn; rural law officer on horseback; gaucho at wooden counter; empty pampas road",
   "avoid": "knife fight; blood; weapons; cowboy hat western; rodeo bull; texas ranch",
-  "hook": "Leé el canto 8 de La ida, verso por verso",
+  "hook": "Duelo en la pulpería y queja contra el gobierno",
   "points": "En una pulpería se cruza con un gaucho pendenciero protegido por el comandante; Lo mata en duelo y huye; Su queja: el gaucho es perseguido y no tiene amparo",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "tense, dusty, somber",
@@ -1226,7 +1226,7 @@
  "/estudiantes/ida/9/": {
   "visuals": "gaucho sleeping in open field; two gauchos riding together; campfire under stars on pampas; rural police patrol on horseback; saddle used as pillow",
   "avoid": "blood; weapons; gunfight; cowboy hat western; rodeo bull; texas ranch",
-  "hook": "¿Qué pasa en el canto 9 de La ida?",
+  "hook": "¿Por qué el sargento Cruz cambia de bando?",
   "points": "Matrero, duerme a campo abierto y una partida policial lo rodea; Pelea solo contra todos hasta que el sargento Cruz se pone de su lado; Cruz no consiente que maten así a un valiente",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "tense, loyal, night",
@@ -1235,7 +1235,7 @@
  "/leer/ida/9/": {
   "visuals": "gaucho sleeping in open field; two gauchos riding together; campfire under stars on pampas; rural police patrol on horseback; saddle used as pillow",
   "avoid": "blood; weapons; gunfight; cowboy hat western; rodeo bull; texas ranch",
-  "hook": "Leé el canto 9 de La ida, verso por verso",
+  "hook": "Fierro pelea solo contra la partida hasta que llega Cruz",
   "points": "Matrero, duerme a campo abierto y una partida policial lo rodea; Pelea solo contra todos hasta que el sargento Cruz se pone de su lado; Cruz no consiente que maten así a un valiente",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "tense, loyal, night",
@@ -1244,7 +1244,7 @@
  "/estudiantes/ida/10/": {
   "visuals": "two gauchos talking by campfire; gaucho remembering with guitar; woman at rustic rancho door; old rural village houses; lone rider on pampas",
   "avoid": "blood; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "¿Qué pasa en el canto 10 de La ida?",
+  "hook": "¿Qué hizo el comandante para que Cruz fuera perseguido?",
   "points": "Cambia la voz: Cruz cuenta su historia; Recuerda a la mujer que amaba y al comandante que abusaba de su cargo; Termina matando a otro hombre y empieza su vida de perseguido",
   "cta": "Leé la guía del canto en martinfierro.org",
   "mood": "reflective, somber, firelight",
@@ -1253,7 +1253,7 @@
  "/leer/ida/10/": {
   "visuals": "two gauchos talking by campfire; gaucho remembering with guitar; woman at rustic rancho door; old rural village houses; lone rider on pampas",
   "avoid": "blood; weapons; cowboy hat western; rodeo bull; texas ranch; cartoon",
-  "hook": "Leé el canto 10 de La ida, verso por verso",
+  "hook": "Cruz cuenta su historia: la mujer y el comandante abusivo",
   "points": "Cambia la voz: Cruz cuenta su historia; Recuerda a la mujer que amaba y al comandante que abusaba de su cargo; Termina matando a otro hombre y empieza su vida de perseguido",
   "cta": "Leé el canto completo en martinfierro.org",
   "mood": "reflective, somber, firelight",
